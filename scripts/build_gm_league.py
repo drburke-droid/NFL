@@ -62,6 +62,19 @@ def main():
         for key in json.loads(s_[s_.index("{"):s_.rindex("}") + 1])["keepers"]:
             k = norm(key.split("|")[0]); kept_years[k] = kept_years.get(k, 0) + 1
 
+    # ---- salaries: this season's auction, not ESPN's keeperValue ----
+    # ESPN's keeperValue is not what a player costs: Javonte Williams read $13 against the $49 he went
+    # for, D'Andre Swift $11 against $21 (owner, 2026-12-02). A drafted player's salary is his bid at
+    # this season's auction -- a kept player's bid is his keeper price -- and a traded player carries
+    # it with him (league rule). A waiver add is $1 by league rule and is priced that way downstream.
+    # keeperValue stays only as the fallback for a player missing from the draft file.
+    bid_now = {norm(r["player"]): float(r["bid"] or 0) for r in drafts if int(r.get("season", 0)) == int(season)}
+
+    def salary(e):
+        if str(e.get("acq") or "").upper() != "ADD" and norm(e["name"]) in bid_now:
+            return bid_now[norm(e["name"])], "auction"
+        return float(e.get("keeper_price") or 0), "espn_keeper_value"
+
     # ---- scoring ----
     per_stat, unmapped = {}, {}
     for si in lg["scoring_raw"]:
@@ -89,7 +102,7 @@ def main():
         for e in (by_id.get(t["team_id"], {}) or {}).get("roster", []):
             rost.append({"player_id": str(e["espn_id"]), "name": e["name"], "pos": e["pos"],
                          "nfl_team": e["team"], "slot": e["slot"], "acquired": e.get("acq"),
-                         "keeper_cost": {"price": e.get("keeper_price") or 0},
+                         "keeper_cost": dict(zip(("price", "source"), salary(e))),
                          "injury": e.get("inj"),
                          "times_kept": kept_years.get(norm(e["name"]), 0)})
         teams.append({"team_id": str(t["team_id"]), "name": t["name"], "owner": t["owner"],
@@ -162,6 +175,9 @@ def main():
     print(f"  regular weeks {reg[0]}-{reg[-1]}, playoffs {po}, {n_po} teams, {byes} bye(s)")
     print(f"  scoring decoded: {per_stat}")
     print(f"  undecoded non-zero statIds (K/DST/misc): {sorted(unmapped, key=int)}")
+    src = [e["keeper_cost"].get("source") for t in teams for e in t["roster"]]
+    print(f"  salaries: {src.count('auction')} from this season's auction, {src.count('espn_keeper_value')} from ESPN's keeperValue"
+          + ("" if bid_now else f"  [no {season} picks in espn_drafts.json yet: every salary is ESPN's keeperValue]"))
     print(f"  keeper clock: {sum(1 for t in teams for e in t['roster'] if e['times_kept'])} "
           f"roster spots carry a keeper year")
     print(f"  expiring next year (at {c.raw['keepers']['max_times_kept']-1} keeps): "

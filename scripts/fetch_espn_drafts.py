@@ -50,7 +50,7 @@ def main():
         print("No ESPN cookies. Set ESPN_S2/ESPN_SWID env or data/espn_cookies.json (see ESPN_SETUP.md).")
         sys.exit(1)
     ck = {"espn_s2": s2, "SWID": swid}
-    rows = []
+    rows, fetched = [], set()
     for season in YEARS:
         url = f"https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/{season}/segments/0/leagues/{LEAGUE_ID}"
         r = requests.get(url, params=[("view", "mDraftDetail"), ("view", "mTeam")], cookies=ck,
@@ -67,6 +67,9 @@ def main():
             print(f"  {season}: no draft picks found (draft not run / not in history)"); continue
         pm = player_map(season, ck)
         auction = any(p.get("bidAmount") for p in picks)
+        if sum(1 for p in picks if pm.get(p.get("playerId"))) < 0.9 * len(picks):
+            print(f"  {season}: player names did not resolve -- keeping the saved {season} picks"); continue
+        fetched.add(season)
         for p in picks:
             nm, pos = pm.get(p.get("playerId"), (str(p.get("playerId")), "?"))
             tm = team.get(p.get("teamId"), {})
@@ -77,6 +80,11 @@ def main():
               + (f", names matched {sum(1 for p in picks if pm.get(p.get('playerId')))}/{len(picks)}" if pm else " (no name map)"))
     if not rows:
         print("No draft data pulled."); sys.exit(1)
+    # Merge, never truncate: a season replaces its saved picks only if it came back whole (above), and
+    # every season not fetched this time is kept. The league's price curve reads the 2023-25 picks, and
+    # the weekly refresh now also pulls the current season's -- a half-failed run must not erase history.
+    if os.path.exists(OUT_JSON):
+        rows += [r for r in json.load(open(OUT_JSON)) if int(r["season"]) not in fetched]
     rows.sort(key=lambda r: (r["season"], r["overall_pick"] or 0))
     cols = ["season", "overall_pick", "round", "round_pick", "team", "owner", "player", "pos", "bid", "keeper"]
     with open(OUT_CSV, "w", newline="", encoding="utf-8") as f:
