@@ -112,7 +112,10 @@ def main():
     step("espn", lambda: all([
         run("espn rosters", [py, "scripts/fetch_espn.py", league, str(S), "5"]),
         run("espn league state", [py, "scripts/fetch_espn_league_state.py", league, "2023", "2024", "2025", str(S)]),
-        run("espn standings", [py, "scripts/fetch_espn_standings.py", league, "2023", "2024", "2025"])]))
+        run("espn standings", [py, "scripts/fetch_espn_standings.py", league, "2023", "2024", "2025"]),
+        # this season's auction: the real salary of every drafted player (ESPN's keeperValue is not it --
+        # Javonte Williams read $13 against a $49 bid) and this season's keeper flags for the keeper clock
+        run("espn drafts", [py, "scripts/fetch_espn_drafts.py", league, str(S)])]))
 
     def pastes():
         ok = True
