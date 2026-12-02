@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 10,
- "current_week": 12,
+ "current_week": 13,
  "stale": true,
  "league": "Kuhn and Friends",
  "scoring": {
@@ -62,6 +62,18 @@
    ],
    "free": [
     {
+     "name": "Aaron Rodgers",
+     "pos": "QB",
+     "team": "PIT",
+     "n": "aaron rodgers",
+     "pts": 20.5,
+     "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
+    },
+    {
      "name": "Drew Lock",
      "pos": "QB",
      "team": "SEA",
@@ -74,35 +86,11 @@
      "match": ""
     },
     {
-     "name": "Geno Smith",
-     "pos": "QB",
-     "team": "NYJ",
-     "n": "geno smith",
-     "pts": 17.92,
-     "inj": "NA",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
-    },
-    {
      "name": "Jacoby Brissett",
      "pos": "QB",
      "team": "BAL",
      "n": "jacoby brissett",
      "pts": 16.18,
-     "inj": "NA",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
-    },
-    {
-     "name": "Deshaun Watson",
-     "pos": "QB",
-     "team": "CLE",
-     "n": "deshaun watson",
-     "pts": 16.07,
      "inj": "NA",
      "out": false,
      "rostered": false,
@@ -204,6 +192,18 @@
      "rostered": false,
      "owner": "",
      "match": ""
+    },
+    {
+     "name": "Jameis Winston",
+     "pos": "QB",
+     "team": "NYG",
+     "n": "jameis winston",
+     "pts": 2.34,
+     "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
     }
    ],
    "worst_of_mine": 25.73
@@ -260,6 +260,18 @@
     }
    ],
    "free": [
+    {
+     "name": "Rachaad White",
+     "pos": "RB",
+     "team": "WAS",
+     "n": "rachaad white",
+     "pts": 10.46,
+     "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
+    },
     {
      "name": "Corey Kiner",
      "pos": "RB",
@@ -391,18 +403,6 @@
      "rostered": false,
      "owner": "",
      "match": ""
-    },
-    {
-     "name": "Kyle Juszczyk",
-     "pos": "RB",
-     "team": "SF",
-     "n": "kyle juszczyk",
-     "pts": 3.72,
-     "inj": "NA",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
     }
    ],
    "worst_of_mine": 8.18
@@ -468,18 +468,6 @@
      "rostered": true,
      "owner": "Glass Joe",
      "match": "name"
-    },
-    {
-     "name": "Xavier Hutchinson",
-     "pos": "WR",
-     "team": "HOU",
-     "n": "xavier hutchinson",
-     "pts": 7.43,
-     "inj": "NA",
-     "out": false,
-     "rostered": true,
-     "owner": "Glass Joe",
-     "match": "name"
     }
    ],
    "free": [
@@ -496,11 +484,11 @@
      "match": ""
     },
     {
-     "name": "Germie Bernard",
+     "name": "Tutu Atwell",
      "pos": "WR",
-     "team": "PIT",
-     "n": "germie bernard",
-     "pts": 10.32,
+     "team": "LAR",
+     "n": "tutu atwell",
+     "pts": 8.59,
      "inj": "NA",
      "out": false,
      "rostered": false,
@@ -508,11 +496,11 @@
      "match": ""
     },
     {
-     "name": "Tutu Atwell",
+     "name": "Tre Tucker",
      "pos": "WR",
-     "team": "LAR",
-     "n": "tutu atwell",
-     "pts": 8.59,
+     "team": "LVR",
+     "n": "tre tucker",
+     "pts": 8.53,
      "inj": "NA",
      "out": false,
      "rostered": false,
@@ -580,6 +568,18 @@
      "match": ""
     },
     {
+     "name": "Xavier Hutchinson",
+     "pos": "WR",
+     "team": "HOU",
+     "n": "xavier hutchinson",
+     "pts": 7.43,
+     "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
+    },
+    {
      "name": "Laquon Treadwell",
      "pos": "WR",
      "team": "IND",
@@ -614,21 +614,9 @@
      "rostered": false,
      "owner": "",
      "match": ""
-    },
-    {
-     "name": "Treylon Burks",
-     "pos": "WR",
-     "team": "WAS",
-     "n": "treylon burks",
-     "pts": 6.31,
-     "inj": "NA",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
     }
    ],
-   "worst_of_mine": 7.43
+   "worst_of_mine": 9.06
   },
   "TE": {
    "mine": [
@@ -707,6 +695,18 @@
      "match": ""
     },
     {
+     "name": "Pat Freiermuth",
+     "pos": "TE",
+     "team": "PIT",
+     "n": "pat freiermuth",
+     "pts": 7.91,
+     "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
+    },
+    {
      "name": "Tyler Higbee",
      "pos": "TE",
      "team": "LAR",
@@ -777,18 +777,6 @@
      "rostered": false,
      "owner": "",
      "match": ""
-    },
-    {
-     "name": "Brevyn Spann-Ford",
-     "pos": "TE",
-     "team": "DAL",
-     "n": "brevyn spannford",
-     "pts": 6.34,
-     "inj": "NA",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
     }
    ],
    "worst_of_mine": 17.1
@@ -796,11 +784,11 @@
   "K": {
    "mine": [
     {
-     "name": "Chris Boswell",
+     "name": "Evan McPherson",
      "pos": "K",
-     "team": "PIT",
-     "n": "chris boswell",
-     "pts": 9.24,
+     "team": "CIN",
+     "n": "evan mcpherson",
+     "pts": 8.9,
      "inj": "NA",
      "out": false,
      "rostered": true,
@@ -809,6 +797,18 @@
     }
    ],
    "free": [
+    {
+     "name": "Chris Boswell",
+     "pos": "K",
+     "team": "PIT",
+     "n": "chris boswell",
+     "pts": 9.24,
+     "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
+    },
     {
      "name": "Brandon McManus",
      "pos": "K",
@@ -846,18 +846,6 @@
      "match": ""
     },
     {
-     "name": "Evan McPherson",
-     "pos": "K",
-     "team": "CIN",
-     "n": "evan mcpherson",
-     "pts": 8.9,
-     "inj": "NA",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
-    },
-    {
      "name": "Jake Moody",
      "pos": "K",
      "team": "ATL",
@@ -875,6 +863,18 @@
      "team": "CLE",
      "n": "andre szmyt",
      "pts": 8.43,
+     "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
+    },
+    {
+     "name": "Cameron Dicker",
+     "pos": "K",
+     "team": "LAC",
+     "n": "cameron dicker",
+     "pts": 8.21,
      "inj": "NA",
      "out": false,
      "rostered": false,
@@ -940,21 +940,9 @@
      "rostered": false,
      "owner": "",
      "match": ""
-    },
-    {
-     "name": "Zane Gonzalez",
-     "pos": "K",
-     "team": "MIA",
-     "n": "zane gonzalez",
-     "pts": 7.44,
-     "inj": "NA",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
     }
    ],
-   "worst_of_mine": 9.24
+   "worst_of_mine": 8.9
   }
  }
 }
