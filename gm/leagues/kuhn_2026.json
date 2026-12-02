@@ -169,7 +169,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 6
+      "price": 6.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -182,7 +183,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 23
+      "price": 31.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -195,7 +197,8 @@
      "slot": "K",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 3
+      "price": 2.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -208,7 +211,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 11
+      "price": 21.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -221,7 +225,8 @@
      "slot": "FLEX",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 1
+      "price": 21.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -234,7 +239,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 13
+      "price": 49.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -247,7 +253,8 @@
      "slot": "QB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 3
+      "price": 2.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -260,7 +267,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 7
+      "price": 9.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -273,7 +281,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 19
+      "price": 19.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -286,7 +295,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 0
@@ -299,7 +309,8 @@
      "slot": "TE",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 17
+      "price": 17.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -312,7 +323,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 13
+      "price": 13.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -325,7 +337,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": "OUT",
      "times_kept": 0
@@ -338,7 +351,8 @@
      "slot": "WR",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 15
+      "price": 15.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -351,7 +365,8 @@
      "slot": "DST",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 1
+      "price": 1.0,
+      "source": "espn_keeper_value"
      },
      "injury": null,
      "times_kept": 0
@@ -364,7 +379,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -393,7 +409,8 @@
      "slot": "TE",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 11
+      "price": 11.0,
+      "source": "auction"
      },
      "injury": "OUT",
      "times_kept": 1
@@ -406,7 +423,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 25
+      "price": 25.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -419,7 +437,8 @@
      "slot": "FLEX",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 11
+      "price": 11.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -432,7 +451,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 68
+      "price": 69.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -445,7 +465,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 37
+      "price": 43.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -458,7 +479,8 @@
      "slot": "QB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 5
+      "price": 5.0,
+      "source": "auction"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 0
@@ -471,7 +493,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 10
+      "price": 15.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -484,7 +507,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 17
+      "price": 2.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -497,7 +521,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 22
+      "price": 6.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -510,7 +535,8 @@
      "slot": "K",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -523,7 +549,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 5
+      "price": 5.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -536,7 +563,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 8
+      "price": 8.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -549,7 +577,8 @@
      "slot": "DST",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": null,
      "times_kept": 0
@@ -562,7 +591,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -575,7 +605,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -588,7 +619,8 @@
      "slot": "RB",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 7
+      "price": 7.0,
+      "source": "espn_keeper_value"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 0
@@ -617,7 +649,8 @@
      "slot": "TE",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 4
+      "price": 4.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -630,7 +663,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 14
+      "price": 14.0,
+      "source": "auction"
      },
      "injury": "INJURY_RESERVE",
      "times_kept": 3
@@ -643,7 +677,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 36
+      "price": 36.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 2
@@ -656,7 +691,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 34
+      "price": 55.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -669,7 +705,8 @@
      "slot": "QB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 14
+      "price": 14.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -682,7 +719,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 19
+      "price": 31.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -695,7 +733,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 24
+      "price": 24.0,
+      "source": "auction"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 0
@@ -708,7 +747,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 2
+      "price": 2.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -721,7 +761,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 5
+      "price": 5.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -734,7 +775,8 @@
      "slot": "FLEX",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 1
+      "price": 1.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -747,7 +789,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 18
+      "price": 18.0,
+      "source": "espn_keeper_value"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 0
@@ -760,7 +803,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 7
+      "price": 7.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -773,7 +817,8 @@
      "slot": "WR",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 15
+      "price": 15.0,
+      "source": "espn_keeper_value"
      },
      "injury": "DOUBTFUL",
      "times_kept": 0
@@ -786,7 +831,8 @@
      "slot": "K",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -799,7 +845,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -812,7 +859,8 @@
      "slot": "DST",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": null,
      "times_kept": 0
@@ -841,7 +889,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 45
+      "price": 45.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 3
@@ -854,7 +903,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 8
+      "price": 8.0,
+      "source": "auction"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 1
@@ -867,7 +917,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 6
+      "price": 6.0,
+      "source": "auction"
      },
      "injury": "OUT",
      "times_kept": 1
@@ -880,7 +931,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 38
+      "price": 38.0,
+      "source": "auction"
      },
      "injury": "INJURY_RESERVE",
      "times_kept": 0
@@ -893,7 +945,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 21
+      "price": 31.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -906,7 +959,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 10
+      "price": 2.0,
+      "source": "auction"
      },
      "injury": "OUT",
      "times_kept": 0
@@ -919,7 +973,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 10
+      "price": 10.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -932,7 +987,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 12
+      "price": 27.0,
+      "source": "auction"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 1
@@ -945,7 +1001,8 @@
      "slot": "FLEX",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 17
+      "price": 6.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -958,7 +1015,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 3
+      "price": 3.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -971,7 +1029,8 @@
      "slot": "TE",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 4
+      "price": 4.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 2
@@ -984,7 +1043,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 2
+      "price": 2.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -997,7 +1057,8 @@
      "slot": "DST",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": null,
      "times_kept": 0
@@ -1010,7 +1071,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 10
+      "price": 10.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1023,7 +1085,8 @@
      "slot": "K",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1036,7 +1099,8 @@
      "slot": "QB",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1065,7 +1129,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 61
+      "price": 61.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 2
@@ -1078,7 +1143,8 @@
      "slot": "FLEX",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 32
+      "price": 32.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 2
@@ -1091,7 +1157,8 @@
      "slot": "QB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 6
+      "price": 6.0,
+      "source": "auction"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 1
@@ -1104,7 +1171,8 @@
      "slot": "TE",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 24
+      "price": 18.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1117,7 +1185,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 1
+      "price": 34.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -1130,7 +1199,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 5
+      "price": 1.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1143,7 +1213,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 10
+      "price": 10.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1156,7 +1227,8 @@
      "slot": "RB",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 11
+      "price": 11.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1169,7 +1241,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 30
+      "price": 30.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1182,7 +1255,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 1
+      "price": 1.0,
+      "source": "espn_keeper_value"
      },
      "injury": null,
      "times_kept": 0
@@ -1195,7 +1269,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 12
+      "price": 12.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -1208,7 +1283,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": "OUT",
      "times_kept": 0
@@ -1221,7 +1297,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 21
+      "price": 21.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1234,7 +1311,8 @@
      "slot": "DST",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": null,
      "times_kept": 0
@@ -1247,7 +1325,8 @@
      "slot": "K",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 3
+      "price": 3.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1260,7 +1339,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 32
+      "price": 32.0,
+      "source": "espn_keeper_value"
      },
      "injury": "INJURY_RESERVE",
      "times_kept": 0
@@ -1289,7 +1369,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 16
+      "price": 16.0,
+      "source": "auction"
      },
      "injury": "INJURY_RESERVE",
      "times_kept": 3
@@ -1302,7 +1383,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 6
+      "price": 6.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -1315,7 +1397,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 19
+      "price": 19.0,
+      "source": "auction"
      },
      "injury": "OUT",
      "times_kept": 2
@@ -1328,7 +1411,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 49
+      "price": 56.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -1341,7 +1425,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 13
+      "price": 31.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -1354,7 +1439,8 @@
      "slot": "QB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 4
+      "price": 5.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1367,7 +1453,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 10
+      "price": 10.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1380,7 +1467,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 26
+      "price": 19.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1393,7 +1481,8 @@
      "slot": "FLEX",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 5
+      "price": 17.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1406,7 +1495,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 6
+      "price": 5.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -1419,7 +1509,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 10
+      "price": 2.0,
+      "source": "auction"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 0
@@ -1432,7 +1523,8 @@
      "slot": "TE",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 1
+      "price": 1.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1445,7 +1537,8 @@
      "slot": "K",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 2
+      "price": 2.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1458,7 +1551,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 0
@@ -1471,7 +1565,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": null,
      "times_kept": 0
@@ -1484,7 +1579,8 @@
      "slot": "DST",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 10
+      "price": 10.0,
+      "source": "espn_keeper_value"
      },
      "injury": null,
      "times_kept": 0
@@ -1513,7 +1609,8 @@
      "slot": "TE",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 13
+      "price": 13.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -1526,7 +1623,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 45
+      "price": 45.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -1539,7 +1637,8 @@
      "slot": "QB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 17
+      "price": 13.0,
+      "source": "auction"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 1
@@ -1552,7 +1651,8 @@
      "slot": "FLEX",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 16
+      "price": 16.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1565,7 +1665,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 13
+      "price": 13.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1578,7 +1679,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 48
+      "price": 44.0,
+      "source": "auction"
      },
      "injury": "INJURY_RESERVE",
      "times_kept": 0
@@ -1591,7 +1693,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 12
+      "price": 12.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1604,7 +1707,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 1
+      "price": 18.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1617,7 +1721,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 9
+      "price": 9.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1630,7 +1735,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 1
+      "price": 1.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1643,7 +1749,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 6
+      "price": 6.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 2
@@ -1656,7 +1763,8 @@
      "slot": "K",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 2
+      "price": 2.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1669,7 +1777,8 @@
      "slot": "DST",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": null,
      "times_kept": 0
@@ -1682,7 +1791,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 9
+      "price": 9.0,
+      "source": "espn_keeper_value"
      },
      "injury": null,
      "times_kept": 0
@@ -1695,7 +1805,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1708,7 +1819,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1737,7 +1849,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 12
+      "price": 12.0,
+      "source": "auction"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 3
@@ -1750,7 +1863,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 9
+      "price": 9.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 2
@@ -1763,7 +1877,8 @@
      "slot": "TE",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 9
+      "price": 9.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 3
@@ -1776,7 +1891,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 52
+      "price": 52.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -1789,7 +1905,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 66
+      "price": 47.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1802,7 +1919,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 56
+      "price": 17.0,
+      "source": "auction"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 0
@@ -1815,7 +1933,8 @@
      "slot": "FLEX",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 20
+      "price": 23.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 2
@@ -1828,7 +1947,8 @@
      "slot": "K",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 1
+      "price": 1.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1841,7 +1961,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 11
+      "price": 1.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1854,7 +1975,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 20
+      "price": 20.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1867,7 +1989,8 @@
      "slot": "QB",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 15
+      "price": 15.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1880,7 +2003,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1893,7 +2017,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": null,
      "times_kept": 0
@@ -1906,7 +2031,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 2
+      "price": 2.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -1919,7 +2045,8 @@
      "slot": "DST",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 2
+      "price": 2.0,
+      "source": "espn_keeper_value"
      },
      "injury": null,
      "times_kept": 0
@@ -1932,7 +2059,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": "INJURY_RESERVE",
      "times_kept": 0
@@ -1961,7 +2089,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 34
+      "price": 34.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 2
@@ -1974,7 +2103,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 22
+      "price": 22.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 2
@@ -1987,7 +2117,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 20
+      "price": 20.0,
+      "source": "auction"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 1
@@ -2000,7 +2131,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 3
+      "price": 3.0,
+      "source": "auction"
      },
      "injury": null,
      "times_kept": 0
@@ -2013,7 +2145,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 11
+      "price": 11.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -2026,7 +2159,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 15
+      "price": 19.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2039,7 +2173,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 1
+      "price": 1.0,
+      "source": "auction"
      },
      "injury": "INJURY_RESERVE",
      "times_kept": 0
@@ -2052,7 +2187,8 @@
      "slot": "FLEX",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 4
+      "price": 39.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -2065,7 +2201,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 24
+      "price": 24.0,
+      "source": "auction"
      },
      "injury": "INJURY_RESERVE",
      "times_kept": 0
@@ -2078,7 +2215,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 1
+      "price": 1.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2091,7 +2229,8 @@
      "slot": "QB",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 9
+      "price": 9.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2104,7 +2243,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 5
+      "price": 5.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2117,7 +2257,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": "DOUBTFUL",
      "times_kept": 0
@@ -2130,7 +2271,8 @@
      "slot": "K",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 1
+      "price": 1.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2143,7 +2285,8 @@
      "slot": "DST",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": null,
      "times_kept": 0
@@ -2156,7 +2299,8 @@
      "slot": "TE",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 1
+      "price": 1.0,
+      "source": "espn_keeper_value"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 0
@@ -2185,7 +2329,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 12
+      "price": 12.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -2198,7 +2343,8 @@
      "slot": "FLEX",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 25
+      "price": 25.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -2211,7 +2357,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 34
+      "price": 34.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 3
@@ -2224,7 +2371,8 @@
      "slot": "K",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 1
+      "price": 1.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2237,7 +2385,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 61
+      "price": 51.0,
+      "source": "auction"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 1
@@ -2250,7 +2399,8 @@
      "slot": "QB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 4
+      "price": 4.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2263,7 +2413,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 8
+      "price": 24.0,
+      "source": "auction"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 0
@@ -2276,7 +2427,8 @@
      "slot": "TE",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 5
+      "price": 5.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2289,7 +2441,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 14
+      "price": 27.0,
+      "source": "auction"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 0
@@ -2302,7 +2455,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 2
+      "price": 2.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2315,7 +2469,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 4
+      "price": 4.0,
+      "source": "espn_keeper_value"
      },
      "injury": null,
      "times_kept": 0
@@ -2328,7 +2483,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 2
+      "price": 2.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2341,7 +2497,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 10
+      "price": 10.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2354,7 +2511,8 @@
      "slot": "DST",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 3
+      "price": 3.0,
+      "source": "espn_keeper_value"
      },
      "injury": null,
      "times_kept": 0
@@ -2367,7 +2525,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 1
+      "price": 1.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -2396,7 +2555,8 @@
      "slot": "FLEX",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 6
+      "price": 6.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 2
@@ -2409,7 +2569,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 13
+      "price": 13.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 3
@@ -2422,7 +2583,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 32
+      "price": 32.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -2435,7 +2597,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 65
+      "price": 50.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -2448,7 +2611,8 @@
      "slot": "QB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 27
+      "price": 26.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2461,7 +2625,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 15
+      "price": 2.0,
+      "source": "auction"
      },
      "injury": null,
      "times_kept": 0
@@ -2474,7 +2639,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 18
+      "price": 4.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2487,7 +2653,8 @@
      "slot": "TE",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 16
+      "price": 16.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -2500,7 +2667,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 15
+      "price": 7.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2513,7 +2681,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 2
+      "price": 2.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2526,7 +2695,8 @@
      "slot": "K",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 9
+      "price": 9.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2539,7 +2709,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 16
+      "price": 16.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2552,7 +2723,8 @@
      "slot": "DST",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 5
+      "price": 5.0,
+      "source": "espn_keeper_value"
      },
      "injury": null,
      "times_kept": 0
@@ -2565,7 +2737,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 15
+      "price": 15.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2578,7 +2751,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 7
+      "price": 7.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2591,7 +2765,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 2
+      "price": 2.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2620,7 +2795,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 36
+      "price": 36.0,
+      "source": "auction"
      },
      "injury": "INJURY_RESERVE",
      "times_kept": 1
@@ -2633,7 +2809,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 26
+      "price": 26.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -2646,7 +2823,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 53
+      "price": 53.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 2
@@ -2659,7 +2837,8 @@
      "slot": "FLEX",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 3
+      "price": 29.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2672,7 +2851,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 7
+      "price": 7.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2685,7 +2865,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 3
+      "price": 1.0,
+      "source": "auction"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 0
@@ -2698,7 +2879,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 2
+      "price": 5.0,
+      "source": "auction"
      },
      "injury": "QUESTIONABLE",
      "times_kept": 0
@@ -2711,7 +2893,8 @@
      "slot": "TE",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 7
+      "price": 7.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2724,7 +2907,8 @@
      "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 11
+      "price": 8.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2737,7 +2921,8 @@
      "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 18
+      "price": 7.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2750,7 +2935,8 @@
      "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 17
+      "price": 9.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2763,7 +2949,8 @@
      "slot": "QB",
      "acquired": "DRAFT",
      "keeper_cost": {
-      "price": 2
+      "price": 1.0,
+      "source": "auction"
      },
      "injury": "ACTIVE",
      "times_kept": 1
@@ -2776,7 +2963,8 @@
      "slot": "DST",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 3
+      "price": 3.0,
+      "source": "espn_keeper_value"
      },
      "injury": null,
      "times_kept": 0
@@ -2789,7 +2977,8 @@
      "slot": "K",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 0
+      "price": 0.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2802,7 +2991,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 5
+      "price": 5.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0
@@ -2815,7 +3005,8 @@
      "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
-      "price": 18
+      "price": 18.0,
+      "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
      "times_kept": 0

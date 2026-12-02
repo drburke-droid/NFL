@@ -36,7 +36,8 @@
    "points_against": 1604.92,
    "playoff_seed": 7,
    "faab_spent": 62,
-   "acquisitions": 30
+   "acquisitions": 30,
+   "trades": 1
   },
   {
    "team_id": 2,
@@ -50,7 +51,8 @@
    "points_against": 1710.54,
    "playoff_seed": 12,
    "faab_spent": 0,
-   "acquisitions": 9
+   "acquisitions": 9,
+   "trades": 1
   },
   {
    "team_id": 3,
@@ -64,7 +66,8 @@
    "points_against": 1593.96,
    "playoff_seed": 4,
    "faab_spent": 66,
-   "acquisitions": 18
+   "acquisitions": 18,
+   "trades": 1
   },
   {
    "team_id": 4,
@@ -78,7 +81,8 @@
    "points_against": 1651.86,
    "playoff_seed": 8,
    "faab_spent": 7,
-   "acquisitions": 26
+   "acquisitions": 26,
+   "trades": 0
   },
   {
    "team_id": 5,
@@ -92,7 +96,8 @@
    "points_against": 1744.86,
    "playoff_seed": 5,
    "faab_spent": 100,
-   "acquisitions": 30
+   "acquisitions": 30,
+   "trades": 0
   },
   {
    "team_id": 7,
@@ -106,7 +111,8 @@
    "points_against": 1680.04,
    "playoff_seed": 11,
    "faab_spent": 100,
-   "acquisitions": 22
+   "acquisitions": 22,
+   "trades": 1
   },
   {
    "team_id": 8,
@@ -120,7 +126,8 @@
    "points_against": 1658.94,
    "playoff_seed": 6,
    "faab_spent": 79,
-   "acquisitions": 20
+   "acquisitions": 20,
+   "trades": 1
   },
   {
    "team_id": 9,
@@ -134,7 +141,8 @@
    "points_against": 1628.08,
    "playoff_seed": 9,
    "faab_spent": 5,
-   "acquisitions": 4
+   "acquisitions": 4,
+   "trades": 0
   },
   {
    "team_id": 10,
@@ -148,7 +156,8 @@
    "points_against": 1559.3,
    "playoff_seed": 1,
    "faab_spent": 0,
-   "acquisitions": 7
+   "acquisitions": 7,
+   "trades": 0
   },
   {
    "team_id": 11,
@@ -162,7 +171,8 @@
    "points_against": 1699.28,
    "playoff_seed": 10,
    "faab_spent": 10,
-   "acquisitions": 6
+   "acquisitions": 6,
+   "trades": 0
   },
   {
    "team_id": 12,
@@ -176,7 +186,8 @@
    "points_against": 1626.96,
    "playoff_seed": 3,
    "faab_spent": 100,
-   "acquisitions": 22
+   "acquisitions": 22,
+   "trades": 1
   },
   {
    "team_id": 13,
@@ -190,7 +201,8 @@
    "points_against": 1726.48,
    "playoff_seed": 2,
    "faab_spent": 100,
-   "acquisitions": 20
+   "acquisitions": 20,
+   "trades": 0
   }
  ],
  "games": [
