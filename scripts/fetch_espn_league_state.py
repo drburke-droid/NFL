@@ -44,6 +44,39 @@ def cookies():
     return s2, swid
 
 
+# ESPN's transaction types for trades. An accepted trade sits as TRADE_ACCEPT (status PENDING) through
+# the league's review window before the players move, so a roster pull alone cannot see it: on
+# 2026-12-02 the owner asked about "the most recent accepted trade" and no roster carried a TRADE player.
+TRADE_TYPES = ["TRADE_PROPOSAL", "TRADE_ACCEPT", "TRADE_UPHOLD", "TRADE_VETO", "TRADE_DECLINE"]
+
+
+def fetch_trades(season, s2, swid):
+    """This season's trade transactions, newest first: [{id, type, status, proposed_ms, processed_ms,
+    team_id, items: [{player_id, from_team_id, to_team_id}]}]. Best effort -- the caller keeps going
+    without it. Raw response in data/espn/transactions_<season>.json."""
+    url = (f"https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/{season}"
+           f"/segments/0/leagues/{LEAGUE_ID}")
+    filt = {"transactions": {"filterType": {"value": TRADE_TYPES}}}
+    r = requests.get(url, params=[("view", "mTransactions2")], cookies={"espn_s2": s2, "SWID": swid},
+                     headers={"User-Agent": "Mozilla/5.0", "x-fantasy-filter": json.dumps(filt)}, timeout=30)
+    if r.status_code != 200:
+        raise RuntimeError(f"HTTP {r.status_code}")
+    data = r.json()
+    json.dump(data, open(os.path.join(RAW, f"transactions_{season}.json"), "w"), indent=1)
+    out = []
+    for t in data.get("transactions", []) or []:
+        if not str(t.get("type", "")).startswith("TRADE"):
+            continue
+        out.append({"id": t.get("id"), "type": t.get("type"), "status": t.get("status"),
+                    "proposed_ms": t.get("proposedDate"), "processed_ms": t.get("processDate"),
+                    "team_id": t.get("teamId"), "related_id": t.get("relatedTransactionId"),
+                    "items": [{"player_id": i.get("playerId"), "from_team_id": i.get("fromTeamId"),
+                               "to_team_id": i.get("toTeamId"), "type": i.get("type")}
+                              for i in t.get("items", []) or []]})
+    out.sort(key=lambda x: -(x["proposed_ms"] or 0))
+    return out
+
+
 def fetch(season, s2, swid):
     url = (f"https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/{season}"
            f"/segments/0/leagues/{LEAGUE_ID}")
@@ -78,6 +111,7 @@ def fetch(season, s2, swid):
             "playoff_seed": t.get("playoffSeed"),
             "faab_spent": tc.get("acquisitionBudgetSpent"),
             "acquisitions": tc.get("acquisitions"),
+            "trades": tc.get("trades"),
         })
 
     # ESPN keys games by matchupPeriodId. In a league whose playoff rounds span two scoring
@@ -117,6 +151,13 @@ def fetch(season, s2, swid):
         "teams": teams,
         "games": games,
     }
+    if season == CURRENT:
+        try:
+            out["trades"] = fetch_trades(season, s2, swid)
+            print(f"  trade transactions             : {len(out['trades'])}")
+        except Exception as e:
+            out["trades"] = None
+            print(f"  trade transactions             : not fetched ({str(e)[:80]})")
     json.dump(out, open(out_path(season), "w"), indent=1)
     if season == CURRENT:
         json.dump(out, open(os.path.join(ROOT, "outputs", "espn_league_state.json"), "w"), indent=1)
