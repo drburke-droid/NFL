@@ -114,3 +114,35 @@ def test_the_league_price_curve_on_the_real_league_prices_qbs_below_the_model():
         assert list(ys) == sorted(ys), pos
     if "QB" in c:                                  # this league pays little for quarterbacks
         assert kp.dollars_at(c, "QB", 22) < kp.dollars_at(kp.dollar_curve(), "QB", 22)
+
+
+def _snaps(rows, team="NYJ", pos="RB"):
+    snaps = pd.DataFrame([{"season": 2026, "game_type": "REG", "pfr_player_id": p, "player": p, "position": pos,
+                           "team": team, "week": w, "offense_pct": pct} for p, w, pct in rows])
+    ids = pd.DataFrame({"pfr_id": sorted({p for p, _, _ in rows}), "gsis_id": sorted({p for p, _, _ in rows})})
+    return snaps, ids
+
+
+def test_a_backup_who_starts_while_the_starter_is_hurt_is_flagged_until_the_starter_returns():
+    # Braelon Allen and Breece Hall, 2026: a split, Hall hurt weeks 4-8, the split again
+    hall = [("hall", w, v) for w, v in ((1, .58), (2, .65), (3, .48), (9, .43), (10, .58), (11, .63), (12, .35))]
+    allen = [("allen", w, v) for w, v in ((1, .40), (2, .31), (3, .52), (4, .94), (5, .86), (6, .87), (7, .78), (8, .83),
+                                          (9, .59), (10, .48), (11, .37), (12, .61))]
+    snaps, ids = _snaps(hall + allen)
+    f = V.fill_in_games(None, 2026, snaps, ids)
+    assert f["allen"]["weeks"] == [4, 5, 6, 7, 8] and f["allen"]["for"] == ["hall"] and not f["allen"]["current"]
+    assert "hall" not in f
+
+
+def test_more_snaps_with_a_lesser_teammate_out_is_not_filling_in():
+    wr1 = [("wr1", w, v) for w, v in ((1, .72), (2, .70), (3, .95), (4, .74), (5, .93))]
+    wr3 = [("wr3", w, v) for w, v in ((1, .60), (2, .58), (4, .61))] + [("wr3", 6, .6)]
+    snaps, ids = _snaps(wr1 + wr3 + [("wr1", 6, .73)], pos="WR")
+    assert "wr1" not in V.fill_in_games(None, 2026, snaps, ids)
+
+
+def test_a_backup_who_keeps_the_job_after_the_starter_returns_is_not_flagged():
+    vet = [("vet", w, .6) for w in (1, 2, 3, 7, 8)]
+    kid = [("kid", w, v) for w, v in ((1, .3), (2, .3), (3, .3), (4, .8), (5, .8), (6, .8), (7, .7), (8, .75))]
+    snaps, ids = _snaps(vet + kid)
+    assert "kid" not in V.fill_in_games(None, 2026, snaps, ids)
