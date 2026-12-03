@@ -80,8 +80,8 @@
    "points_for": 1550.84,
    "points_against": 1329.8,
    "playoff_seed": 2,
-   "faab_spent": 65,
-   "acquisitions": 11,
+   "faab_spent": 68,
+   "acquisitions": 13,
    "trades": 0
   },
   {
@@ -125,8 +125,8 @@
    "points_for": 1179.84,
    "points_against": 1566.08,
    "playoff_seed": 12,
-   "faab_spent": 64,
-   "acquisitions": 13,
+   "faab_spent": 65,
+   "acquisitions": 14,
    "trades": 0
   },
   {
@@ -141,7 +141,7 @@
    "points_against": 1408.08,
    "playoff_seed": 7,
    "faab_spent": 64,
-   "acquisitions": 12,
+   "acquisitions": 13,
    "trades": 1
   },
   {
@@ -155,8 +155,8 @@
    "points_for": 1183.54,
    "points_against": 1493.64,
    "playoff_seed": 11,
-   "faab_spent": 0,
-   "acquisitions": 9,
+   "faab_spent": 10,
+   "acquisitions": 10,
    "trades": 0
   },
   {
@@ -170,8 +170,8 @@
    "points_for": 1480.72,
    "points_against": 1420.98,
    "playoff_seed": 4,
-   "faab_spent": 45,
-   "acquisitions": 20,
+   "faab_spent": 48,
+   "acquisitions": 21,
    "trades": 0
   },
   {
@@ -185,8 +185,8 @@
    "points_for": 1724.68,
    "points_against": 1359.7,
    "playoff_seed": 5,
-   "faab_spent": 69,
-   "acquisitions": 9,
+   "faab_spent": 78,
+   "acquisitions": 11,
    "trades": 1
   },
   {
@@ -964,6 +964,51 @@
   }
  ],
  "trades": [
+  {
+   "id": "1f245983-cdb2-4ffd-9a2b-ec507063eb89",
+   "type": "TRADE_PROPOSAL",
+   "status": "CANCELED",
+   "proposed_ms": 1796231073352,
+   "processed_ms": null,
+   "team_id": 5,
+   "related_id": "cdc54550-79c3-4865-b0b0-1283898ad743",
+   "items": [
+    {
+     "player_id": 4426385,
+     "from_team_id": 5,
+     "to_team_id": 2,
+     "type": "TRADE"
+    },
+    {
+     "player_id": 4701936,
+     "from_team_id": 5,
+     "to_team_id": 2,
+     "type": "TRADE"
+    },
+    {
+     "player_id": 4430807,
+     "from_team_id": 2,
+     "to_team_id": 5,
+     "type": "TRADE"
+    },
+    {
+     "player_id": 4426502,
+     "from_team_id": 2,
+     "to_team_id": 5,
+     "type": "TRADE"
+    }
+   ]
+  },
+  {
+   "id": "f28f05a1-e1eb-4009-8816-5c1d4061752a",
+   "type": "TRADE_UPHOLD",
+   "status": "EXECUTED",
+   "proposed_ms": 1796187875613,
+   "processed_ms": null,
+   "team_id": 13,
+   "related_id": "16048785-ae38-42d8-84be-f7082b0705c4",
+   "items": []
+  },
   {
    "id": "cdc54550-79c3-4865-b0b0-1283898ad743",
    "type": "TRADE_PROPOSAL",
