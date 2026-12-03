@@ -314,11 +314,19 @@ function kvFor(name, team) {    // keeper value if `team` owns him: its own expe
   const w = Math.min(Math.max((BUMP[team] - LAB.bump_missed) / (LAB.bump_play - LAB.bump_missed), 0), 1);
   return p.k_miss + w * (p.k_play - p.k_miss);
 }
+function oddsAt(team, perWk) {   // title & playoff odds if the team's lineup moves perWk points a week
+  const c = LAB.odds && LAB.odds[team]; if (!c) return null;
+  const xs = LAB.odds_shifts, x = Math.min(Math.max(perWk, xs[0]), xs.at(-1));
+  let i = 0; while (i < xs.length - 2 && x > xs[i + 1]) i++;
+  const f = (x - xs[i]) / (xs[i + 1] - xs[i]), L = (a) => a[i] + f * (a[i + 1] - a[i]);
+  return { title: L(c.title), playoffs: L(c.playoffs), title0: c.title[xs.indexOf(0)], playoffs0: c.playoffs[xs.indexOf(0)] };
+}
 const topKeep = (ps, team) => ps.map(p => kvFor(p.name, team)).sort((a, b) => b - a).slice(0, R.max_keepers).filter(v => v > 0).reduce((a, b) => a + b, 0);
 const DED = LAB ? Object.fromEntries(LAB.slots) : {};
-function autoCuts(ps) {          // simulate.forced_cuts: lowest weekly value that does not empty a starting slot
+function autoCuts(ps, team) {    // simulate.forced_cuts: lowest weekly value + keeper value, never emptying a starting slot
   const n = ps.length - LAB.capacity; if (n <= 0) return [];
-  const order = [...ps].sort((a, b) => a.ev - b.ev), cnt = {}, cuts = [];
+  const hold = p => Math.max(kvFor(p.name, team), 0) / LAB.dollars_per_point / LAB.weeks.length;
+  const order = [...ps].sort((a, b) => (a.ev + hold(a)) - (b.ev + hold(b))), cnt = {}, cuts = [];
   ps.forEach(p => cnt[p.pos] = (cnt[p.pos] || 0) + 1);
   for (const p of order) { if (cuts.length === n) break; if (cnt[p.pos] - 1 < (DED[p.pos] || 0)) continue; cnt[p.pos]--; cuts.push(p); }
   for (const p of order) { if (cuts.length === n) break; if (!cuts.includes(p)) cuts.push(p); }
@@ -342,7 +350,7 @@ function renderLab() {
     $("labB").onchange = e => { LS.b = e.target.value; LS.sB.clear(); LS.cutB = ""; labDraw(); };
     $("labHow").innerHTML = `<b>Pick two teams and tick what each one SENDS.</b> Each side is scored on one scale, points over working the waiver wire:
       <b>NOW</b> is the change in its expected starting-lineup points for weeks ${LAB.weeks[0]}-${LAB.weeks.at(-1)} (byes, and each player's chance of sitting a week, drawn ${N_DRAWS.toLocaleString()} times, so a bench player is worth only the weeks he fills in; the best waiver player at each position is always available, so a player who only matches the wire adds nothing; a team over the ${LAB.capacity}-man limit must cut someone, and the cut counts).
-      <b>FUTURE</b> is the change in its best-${R.max_keepers} keeper value at league prices, priced at the receiving team's own inflation (+$${LAB.bump_play} after a playoff season, +$${LAB.bump_missed} after a miss, weighted by its playoff odds), converted at $${LAB.dollars_per_point} per point. The same model as <code>scripts/trade_score.py</code>; title odds need the full simulator (<code>--sims</code>).`;
+      <b>FUTURE</b> is the change in its best-${R.max_keepers} keeper value at league prices, priced at the receiving team's own inflation (+$${LAB.bump_play} after a playoff season, +$${LAB.bump_missed} after a miss, weighted by its playoff odds), converted at $${LAB.dollars_per_point} per point. <b>TITLE / PLAYOFFS</b>: the season simulator (${(LAB.odds_sims || 0).toLocaleString()} seasons) re-run with the team's lineup shifted by its NOW points a week, which tracks a full trade simulation within about a point. The same model as <code>scripts/trade_score.py</code>.`;
   }
   $("labA").value = LS.a; $("labB").value = LS.b; labDraw();
 }
@@ -355,7 +363,7 @@ function labList(team, set, el) {
 function sideAfter(team, sent, got, cutSel) {
   const ps = [...(labRoster[team] || []).filter(p => !sent.has(p.id)), ...got];
   const n = ps.length - LAB.capacity;
-  let cuts = autoCuts(ps);
+  let cuts = autoCuts(ps, team);
   if (n === 1 && cutSel) { const c = ps.find(p => p.id === cutSel); if (c) cuts = [c]; }
   return { ps: ps.filter(p => !cuts.includes(p)), cuts, n, pool: ps };
 }
@@ -369,7 +377,7 @@ function labDraw() {
     const s = aft[t];
     if (s.n <= 0) { $(el).innerHTML = ""; continue; }
     if (s.n > 1) { $(el).innerHTML = `<span class="flag">Over the roster limit: cuts ${s.cuts.map(c => esc(c.name)).join(", ")}</span>`; continue; }
-    const opts = [...s.pool].sort((a, b) => a.ev - b.ev).map(p => `<option value="${p.id}" ${s.cuts[0] === p ? "selected" : ""}>${esc(p.name)} (${p.pos}, ${f1(p.mean)}/wk${kvFor(p.name, t) > 0.5 ? ", keep " + money(kvFor(p.name, t)) : ""})</option>`).join("");
+    const opts = [...s.pool].sort((a, b) => a.ev - b.ev || a.name.localeCompare(b.name)).map(p => `<option value="${p.id}" ${s.cuts[0] === p ? "selected" : ""}>${esc(p.name)} (${p.pos}, ${f1(p.mean)}/wk${kvFor(p.name, t) > 0.5 ? ", keep " + money(kvFor(p.name, t)) : ""})</option>`).join("");
     $(el).innerHTML = `<label class="flag">Must drop one: <select data-k="${k}">${opts}</select></label>`;
     $(el).querySelector("select").onchange = e => { LS[e.target.dataset.k] = e.target.value; labDraw(); };
   }
@@ -402,7 +410,9 @@ function labDraw() {
   const card = t => { const r = res[t]; return `<div class="card"><h3>${esc(owner(t))} <small class="mut">${r.pp == null ? "" : Math.round(100 * r.pp) + "% playoffs · " + r.role} · keeper bump +$${f1(BUMP[t])}</small></h3>
     <div class="big">${sg(r.value)} <small class="mut" style="font-size:13px">pts of value</small></div>
     <div class="line"><b>NOW</b> ${sg(r.now)} pts (${sg(r.now / W)}/wk) over working the wire${r.cuts.length ? ` · cuts ${r.cuts.map(c => esc(c.name)).join(", ")}` : ""}</div>
-    <div class="line"><b>FUTURE</b> ${sg(r.fut)} pts · best-${R.max_keepers} keepers ${money(r.kb)} → ${money(r.ka)}</div></div>`; };
+    <div class="line"><b>FUTURE</b> ${sg(r.fut)} pts · best-${R.max_keepers} keepers ${money(r.kb)} → ${money(r.ka)}</div>
+    ${(o => o ? `<div class="line"><b>TITLE</b> ${pct(o.title0)} → <b>${pct(o.title)}</b> (${sg(100 * (o.title - o.title0))} pts) · <b>PLAYOFFS</b> ${pct(o.playoffs0)} → ${pct(o.playoffs)}</div>` : "")(oddsAt(t, r.now / W))}</div>`; };
+  const pct = v => (100 * v).toFixed(v < 0.1 ? 1 : 0) + "%";
   const winner = gap > 0 ? A : B;
   $("labOut").innerHTML = `<div class="verdict"><b>${verdict}.</b> ${Math.abs(gap) < 0.5 ? "Dead even." : `${esc(owner(winner))} comes out ${f1(Math.abs(gap))} pts ahead (${f1(perWk)}/wk).`}</div>
     ${flags.map(f => `<div class="flag">⚑ ${f}</div>`).join("")}

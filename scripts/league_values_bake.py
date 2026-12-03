@@ -137,7 +137,32 @@ def trade_lab(cfg, est, bump_play, bump_missed):
             "waiver": {pos: round(float(v["mean"] * v["p_play"]), 2) for (t, pos), v in est.items() if str(t) == "FA"},
             "dollars_per_point": fx.DOLLARS_PER_POINT, "contender": fx.CONTENDER,
             "bump_play": bump_play, "bump_missed": bump_missed,
-            "cols": ["team", "id", "name", "pos", "mean", "p_play", "bye"], "roster": roster}
+            "cols": ["team", "id", "name", "pos", "mean", "p_play", "bye"], "roster": roster,
+            **odds_curves(cfg, est)}
+
+
+ODDS_SHIFTS = [-15, -10, -7, -5, -3, -2, -1, 0, 1, 2, 3, 5, 7, 10, 15]
+
+
+def odds_curves(cfg, est, n_sims=20000, seed=0):
+    """Each team's playoff and title odds if its lineup scored X more (or fewer) points a week, for
+    the Trade Lab. A trade's effect on a team is, to a close approximation, a shift in its weekly
+    score: the lab measures that shift (NOW per week) and reads the odds off this curve. Same
+    player draws for every shift, so the curve is smooth. Checked against simulate.evaluate_trade on
+    the Sack/Ugh trade: Ugh +5.5/wk reads 33.8% here, 34.1% simulated in full."""
+    need, _ = sim.weeks_needed(cfg)
+    base = sim.player_team_scores(cfg, est, n_sims, need, rng=np.random.default_rng(seed),
+                                  common_seed=seed, weeks=sim.week_columns(cfg))
+    order = [t["team_id"] for t in cfg.teams]
+    out = {}
+    for ti, tid in enumerate(order):
+        title, playoffs = [], []
+        for d in ODDS_SHIFTS:
+            sc = base.copy(); sc[:, ti, :] += d
+            r = sim.run(cfg, sc)["teams"][tid]
+            title.append(round(float(r["p_title"]), 4)); playoffs.append(round(float(r["p_playoffs"]), 4))
+        out[str(tid)] = {"title": title, "playoffs": playoffs}
+    return {"odds_shifts": ODDS_SHIFTS, "odds": out, "odds_sims": n_sims}
 
 
 def main():

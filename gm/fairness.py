@@ -130,9 +130,13 @@ def score_trade(cfg, est, moves, kval=None, p_playoffs=None, n=2000, max_keepers
     weeks = sim.week_columns(cfg)
     cap, starters = sim.roster_capacity(cfg), sim.dedicated_starters(cfg)
     waiver = {pos: v for (t, pos), v in est.items() if t == "FA"}
-    after = sim.apply_trade(est, [(str(p), str(a), str(b)) for p, a, b in moves], cap, starters)
     kval = kval or {}
     _kv = kval if callable(kval) else (lambda n, t: kval.get(n, 0.0))
+    # a manager cutting to make room keeps his keepers: hold = keeper value in points a week left
+    dest = {str(p): str(b) for p, _, b in moves}
+    est = {k: dict(v, hold=max(_kv(v["name"], dest.get(k[1], k[0])), 0.0) / dollars_per_point / max(len(weeks), 1))
+           for k, v in est.items()}
+    after = sim.apply_trade(est, [(str(p), str(a), str(b)) for p, a, b in moves], cap, starters)
     teams = sorted({str(m[1]) for m in moves} | {str(m[2]) for m in moves})
     out = {"weeks": list(weeks), "teams": {}, "players": []}
 
