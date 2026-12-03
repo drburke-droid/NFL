@@ -51,3 +51,11 @@ def test_only_three_keepers_count():
 def test_verdict_bands_are_per_week():
     assert fx.verdict(5, 5) == "even" and fx.verdict(-15, 5) == "leans one way"
     assert fx.verdict(30, 5) == "lopsided" and fx.verdict(60, 5) == "very lopsided"
+
+
+def test_keeper_value_follows_the_new_owners_inflation():
+    players = [{"n": "x", "kval": 10.0, "k_miss": 12.0, "k_play": 10.0}]
+    teams = [{"id": "1", "bump": 3.0}, {"id": "2", "bump": 5.0}, {"id": "3", "bump": 4.0}]
+    f = fx.keeper_by_owner(players, teams)
+    assert f("x", "1") == 12.0 and f("x", "2") == 10.0 and abs(f("x", "3") - 11.0) < 1e-9
+    assert fx.top_keepers(["x"], f, team="1") > fx.top_keepers(["x"], f, team="2")

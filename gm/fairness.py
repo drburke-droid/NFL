@@ -96,9 +96,30 @@ def _roster(est, team):
     return [dict(v, key=f"{p}") for (t, p), v in est.items() if t == team]
 
 
-def top_keepers(names, kval, k=3):
-    vals = sorted((kval.get(n, 0.0) for n in names), reverse=True)
+def top_keepers(names, kval, k=3, team=None):
+    """Best-k keeper value. kval: {name: $} or a function (name, team) -> $, because a keeper's cost
+    depends on where his OWNER finishes (+$5 after a playoff season, +$3 after a miss)."""
+    get = kval if callable(kval) else (lambda n, t: kval.get(n, 0.0))
+    vals = sorted((get(n, team) for n in names), reverse=True)
     return float(sum(v for v in vals[:k] if v > 0))
+
+
+def keeper_by_owner(players, teams):
+    """kval(name, team) from the League Values board: each player's value at the missed-playoffs and
+    playoff bumps, interpolated to the team's expected bump (its playoff odds)."""
+    pv = {p["n"]: p for p in players}
+    bump = {str(t["id"]): t.get("bump") for t in teams}
+
+    def f(name, team):
+        p = pv.get(name)
+        if p is None:
+            return 0.0
+        if "k_miss" not in p or team is None or bump.get(str(team)) is None:
+            return float(p.get("kval") or 0.0)
+        b_miss, b_play = 3.0, 5.0
+        w = min(max((bump[str(team)] - b_miss) / (b_play - b_miss), 0.0), 1.0)
+        return float(p["k_miss"] + w * (p["k_play"] - p["k_miss"]))
+    return f
 
 
 def score_trade(cfg, est, moves, kval=None, p_playoffs=None, n=2000, max_keepers=3,
@@ -111,6 +132,7 @@ def score_trade(cfg, est, moves, kval=None, p_playoffs=None, n=2000, max_keepers
     waiver = {pos: v for (t, pos), v in est.items() if t == "FA"}
     after = sim.apply_trade(est, [(str(p), str(a), str(b)) for p, a, b in moves], cap, starters)
     kval = kval or {}
+    _kv = kval if callable(kval) else (lambda n, t: kval.get(n, 0.0))
     teams = sorted({str(m[1]) for m in moves} | {str(m[2]) for m in moves})
     out = {"weeks": list(weeks), "teams": {}, "players": []}
 
@@ -124,8 +146,8 @@ def score_trade(cfg, est, moves, kval=None, p_playoffs=None, n=2000, max_keepers
         kept = {x["key"] for x in aft}
         cut = [v for v in before + incoming if v["key"] not in kept and v["key"] not in sent]
         now = float(np.mean(pts(aft) - pts(before)))
-        kb = top_keepers([v["name"] for v in before], kval, max_keepers)
-        ka = top_keepers([v["name"] for v in aft], kval, max_keepers)
+        kb = top_keepers([v["name"] for v in before], kval, max_keepers, t)
+        ka = top_keepers([v["name"] for v in aft], kval, max_keepers, t)
         fut_d = ka - kb
         fut = fut_d / dollars_per_point
         pp = (p_playoffs or {}).get(t)
@@ -148,13 +170,13 @@ def score_trade(cfg, est, moves, kval=None, p_playoffs=None, n=2000, max_keepers
             x["key"] == p for x in recv) else 0.0
         out["players"].append({"name": v["name"], "pos": v["pos"], "from": a, "to": b,
                                "over_waiver": raw, "to_old_team": to_old, "to_new_team": to_new,
-                               "keeper_value": kval.get(v["name"], 0.0)})
+                               "keeper_value": _kv(v["name"], a), "keeper_value_new": _kv(v["name"], b)})
 
     if len(teams) == 2:
         x, y = (out["teams"][t] for t in teams)
         gap = x["value"] - y["value"]
         moved = sum(abs(q["over_waiver"]) for q in out["players"]) + sum(
-            abs(q["keeper_value"]) / dollars_per_point for q in out["players"])
+            abs(q["keeper_value_new"]) / dollars_per_point for q in out["players"])
         out["gap"] = gap
         out["winner"] = teams[0] if gap > 0 else teams[1]
         out["gap_share"] = abs(gap) / moved if moved else 0.0

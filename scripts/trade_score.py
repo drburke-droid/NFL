@@ -22,9 +22,8 @@ def load_values(path=VALUES):
         return {}, {}
     s = open(path, encoding="utf-8").read()
     d = json.loads(s[s.index("{"):s.rindex("}") + 1])
-    kval = {p["n"]: float(p.get("kval") or 0.0) for p in d["players"]}
     pp = {str(t["id"]): t.get("p_playoffs") for t in d["teams"]}
-    return kval, pp
+    return fx.keeper_by_owner(d["players"], d["teams"]), pp
 
 
 def parse_side(arg, teams):
@@ -59,11 +58,11 @@ def main():
     W = len(r["weeks"])
     print(f"Weeks {r['weeks'][0]}-{r['weeks'][-1]} ({W} left). Points are starting-lineup points over working the wire;")
     print(f"keeper $ convert at ${fx.DOLLARS_PER_POINT}/point (what this league pays per season point over waiver).\n")
-    print("PLAYERS                       pos  raw over wire | to the team giving him | to the team getting him | keeper value")
+    print("PLAYERS                       pos  raw over wire | to the team giving him | to the team getting him | keeper value (old -> new owner)")
     for q in r["players"]:
         role = "bench" if q["to_new_team"] < 0.25 * max(q["over_waiver"], 1) else "starts"
         print(f"  {q['name'][:22]:22s} -> {name[q['to']][:14]:14s} {q['pos']:3s} {q['over_waiver']:+6.1f}"
-              f"        | {q['to_old_team']:+6.1f}                 | {q['to_new_team']:+6.1f} ({role})        | ${q['keeper_value']:.0f}")
+              f"        | {q['to_old_team']:+6.1f}                 | {q['to_new_team']:+6.1f} ({role})        | ${q['keeper_value']:.0f} -> ${q['keeper_value_new']:.0f}")
     print()
     for t, x in r["teams"].items():
         print(f"{name[t]}  ({'playoff odds ' + format(x['p_playoffs'], '.0%') if x['p_playoffs'] is not None else ''}, {x['role'] or '?'})")
