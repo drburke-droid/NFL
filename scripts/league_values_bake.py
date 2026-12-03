@@ -122,6 +122,24 @@ def lineup(cfg, levels):
     return used
 
 
+def trade_lab(cfg, est, bump_play, bump_missed):
+    """Everything the Trade Lab (docs/values.html) needs to score a trade in the browser the way
+    gm/fairness.py does: every rostered player's rest-of-season estimate (K and D/ST included, so
+    forced cuts never empty a slot), the waiver line, the weeks left and the lineup shape."""
+    from gm import fairness as fx
+    flex = cfg.raw["roster"].get("flex_eligibility", {})
+    roster = [[str(t), str(pid), v["name"], v["pos"], round(float(v["mean"]), 2), round(float(v["p_play"]), 3),
+               v.get("bye")] for (t, pid), v in est.items() if str(t) != "FA"]
+    return {"weeks": [int(w) for w in sim.week_columns(cfg)],
+            "slots": [[s_, int(c)] for s_, c in cfg.starters if s_ not in flex],
+            "flex": [[int(c), list(flex[s_])] for s_, c in cfg.starters if s_ in flex],
+            "capacity": int(sim.roster_capacity(cfg)),
+            "waiver": {pos: round(float(v["mean"] * v["p_play"]), 2) for (t, pos), v in est.items() if str(t) == "FA"},
+            "dollars_per_point": fx.DOLLARS_PER_POINT, "contender": fx.CONTENDER,
+            "bump_play": bump_play, "bump_missed": bump_missed,
+            "cols": ["team", "id", "name", "pos", "mean", "p_play", "bye"], "roster": roster}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--league", default=LEAGUE)
@@ -209,6 +227,7 @@ def main():
     repl = {p: float(fa[fa.position == p].lvl.sort_values(ascending=False).head(5).mean()) for p in SKILL}
 
     avg_bump = float(np.mean(list(bump.values())))
+    bump_missed = kp.expected_bump(cfg, 0.0)
     players = []
     for r in rows:
         e, g, tid = r["e"], r["g"], r["tid"]
@@ -237,6 +256,15 @@ def main():
         nxt_year = level_dist_value(curve, pos, lv, ages, cost, max(yrs, 1), mult, cap_of.get(pos))
         by_year = nxt_year[:yrs]
         kval = sum(DISCOUNT ** (k - 1) * v for k, v, _ in by_year)
+
+        def kval_at(b):
+            """Keeper value if the owner's bump were b: a trade moves a player to a team that finishes
+            somewhere else, and a non-playoff team keeps him $2 a year cheaper."""
+            if not yrs:
+                return 0.0
+            c = [basis + b + base_bump * (k - 1) for k in range(1, yrs + 1)]
+            return sum(DISCOUNT ** (k - 1) * v for k, v, _ in
+                       level_dist_value(curve, pos, lv, ages, c, yrs, mult, cap_of.get(pos)))
         par = max(lv - repl[pos], 0.0)
         pf = f_full.loc[g] if g is not None and g in f_full.index else None
         nxt = float(pf["ffa_next"]) if pf is not None and pd.notna(pf.get("ffa_next")) else None
@@ -254,6 +282,7 @@ def main():
             "next": round(nxt, 2) if nxt is not None else None, "bye": bye,
             "par": round(par, 2), "ros_par": round(par * games_left, 1), "gl": games_left,
             "kval": round(kval, 1), "kyears": [round(v, 1) for _, v, _ in by_year],
+            "k_miss": round(kval_at(bump_missed), 1), "k_play": round(kval_at(base_bump), 1),
             "cost1": round(cost[0], 2) if yrs else None,
             "price1": round(nxt_year[0][2], 1), "prem": round(mult, 2),
             "margin1": round(nxt_year[0][2] - cost[0], 1) if yrs else None})
@@ -341,7 +370,7 @@ def main():
            "price_curve": {p: {"source": "league bids" if p in rank_points else "model",
                                "rank": [[float(r), round(float(v), 1)] for r, v in zip(*rank_points[p])] if p in rank_points else []}
                            for p in SKILL},
-           "teams": tout, "players": players, "matches": matches[:40]}
+           "teams": tout, "players": players, "matches": matches[:40], "lab": trade_lab(cfg, est, base_bump, bump_missed)}
     path = OUT.format(season=season)
     with open(path, "w", encoding="utf-8") as fh:
         fh.write("// baked by scripts/league_values_bake.py -- do not edit\nwindow.VALUES_DATA=")
