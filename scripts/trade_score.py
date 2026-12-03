@@ -19,11 +19,11 @@ VALUES = os.path.join(ROOT, "docs", "values_2026.js")
 
 def load_values(path=VALUES):
     if not os.path.exists(path):
-        return {}, {}
+        return {}, {}, []
     s = open(path, encoding="utf-8").read()
     d = json.loads(s[s.index("{"):s.rindex("}") + 1])
     pp = {str(t["id"]): t.get("p_playoffs") for t in d["teams"]}
-    return fx.keeper_by_owner(d["players"], d["teams"]), pp
+    return fx.keeper_by_owner(d["players"], d["teams"]), pp, d["players"]
 
 
 def parse_side(arg, teams):
@@ -50,10 +50,14 @@ def main():
     a = ap.parse_args()
     cfg = config.load(a.league)
     est = {(str(t), str(p)): v for (t, p), v in gp.ros_estimates(cfg).items()}
+    kval, pp, vplayers = load_values()
+    # fill-in games out, as on the League Values page: a backup whose starter is back is valued in his normal role
+    sys.path.insert(0, os.path.join(ROOT, "scripts"))
+    from league_values_bake import role_adjusted
+    est = role_adjusted(est, vplayers)
     name = {str(t["team_id"]): t["name"] for t in cfg.teams}
     (ta, pa), (tb, pb) = (parse_side(s, cfg.teams) for s in a.sides)
     moves = [(find_player(est, ta, n), ta, tb) for n in pa] + [(find_player(est, tb, n), tb, ta) for n in pb]
-    kval, pp = load_values()
     r = fx.score_trade(cfg, est, moves, kval=kval, p_playoffs=pp, n=a.draws)
     W = len(r["weeks"])
     print(f"Weeks {r['weeks'][0]}-{r['weeks'][-1]} ({W} left). Points are starting-lineup points over working the wire;")
