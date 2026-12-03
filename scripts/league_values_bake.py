@@ -188,6 +188,16 @@ def lineup(cfg, levels):
     return used
 
 
+def role_adjusted(est, players):
+    """The simulator's estimates with fill-in games taken out: a backup whose starter is back gets
+    his weekly mean scaled by his level without those games over his level with them (Braelon
+    Allen 10.1 -> 6.6 a week). Used by the Trade Lab, its title odds and scripts/trade_score.py."""
+    scale = {(p["o"], p["n"]): p["lvl"] / p["fill"]["lvl_all"] for p in players
+             if p.get("fill") and not p["fill"]["current"] and p["fill"]["lvl_all"] > 0}
+    return {k: ({**v, "mean": v["mean"] * scale[(str(k[0]), v["name"])]} if (str(k[0]), v["name"]) in scale else v)
+            for k, v in est.items()}
+
+
 def trade_lab(cfg, est, bump_play, bump_missed):
     """Everything the Trade Lab (docs/values.html) needs to score a trade in the browser the way
     gm/fairness.py does: every rostered player's rest-of-season estimate (K and D/ST included, so
@@ -482,7 +492,7 @@ def main():
            "price_curve": {p: {"source": "league bids" if p in rank_points else "model",
                                "rank": [[float(r), round(float(v), 1)] for r, v in zip(*rank_points[p])] if p in rank_points else []}
                            for p in SKILL},
-           "teams": tout, "players": players, "matches": matches[:40], "lab": trade_lab(cfg, est, base_bump, bump_missed)}
+           "teams": tout, "players": players, "matches": matches[:40], "lab": trade_lab(cfg, role_adjusted(est, players), base_bump, bump_missed)}
     path = OUT.format(season=season)
     with open(path, "w", encoding="utf-8") as fh:
         fh.write("// baked by scripts/league_values_bake.py -- do not edit\nwindow.VALUES_DATA=")
