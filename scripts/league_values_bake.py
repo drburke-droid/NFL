@@ -88,6 +88,72 @@ def partial_games(weekly, season, snaps, ids):
     return set(zip(bad.gsis_id, bad.week))
 
 
+# A fill-in game: a regular at his position on his team was out, and his own snap share rose well
+# above what it is when everyone plays. Braelon Allen splits with Breece Hall (47% to 53% of the
+# snaps when both play) and took 78-94% in weeks 4-8 with Hall hurt; those five games say what he
+# does as a starter, not what he will do behind Hall.
+REGULAR = {"QB": 0.80, "RB": 0.35, "WR": 0.50, "TE": 0.40}   # a teammate's mean snap share to count
+FILL_UP = 0.15            # share above his own with-everyone baseline
+FILL_MIN_BASE = 2         # with-everyone games needed to know his baseline
+
+
+def fill_in_games(weekly, season, snaps, ids):
+    """{gsis_id: {"weeks": [...], "for": [names], "current": bool}} -- this season's games a player
+    played as the fill-in for an injured teammate, and whether that teammate is still out now."""
+    if snaps is None or snaps.empty:
+        return {}
+    s = snaps[(snaps.season == season) & (snaps.game_type == "REG") & snaps.position.isin(SKILL)][
+        ["pfr_player_id", "player", "position", "team", "week", "offense_pct"]]
+    s = s.merge(ids[["pfr_id", "gsis_id"]].dropna(), left_on="pfr_player_id", right_on="pfr_id")
+    s = s[s.offense_pct > 0.0]
+    last_team_week = s.groupby("team").week.max().to_dict()
+    teams_of = s.groupby("gsis_id").team.agg(lambda x: set(x)).to_dict()
+    out = {}
+    for (team, pos), g in s.groupby(["team", "position"]):
+        share = {pid: dict(zip(x.week, x.offense_pct)) for pid, x in g.groupby("gsis_id")}
+        name = dict(zip(g.gsis_id, g.player))
+        team_weeks = sorted(set(s[s.team == team].week))
+        regular = []
+        for q, sh in share.items():
+            if len(sh) >= 3 and np.mean(list(sh.values())) >= REGULAR[pos]:
+                left = max(sh) < max(team_weeks) and len(teams_of.get(q, ())) > 1    # traded away: not coming back
+                if not left:
+                    regular.append(q)
+        for p_, sh in share.items():
+            # only a teammate who plays at least about as much as he does: Tee Higgins taking more
+            # snaps with the WR3 out is not a backup filling in
+            def ahead(q):
+                both = [w for w in sh if w in share[q]]
+                if len(both) >= 2:
+                    return np.mean([share[q][w] for w in both]) >= np.mean([sh[w] for w in both]) - 0.05
+                return np.mean(list(share[q].values())) >= np.mean(list(sh.values())) - 0.05
+            others = [q for q in regular if q != p_ and ahead(q)]
+            if not others:
+                continue
+            absent = {w: [q for q in others if w not in share[q]] for w in sh}
+            full = sorted(w for w in sh if not absent[w])
+            if len(full) < FILL_MIN_BASE:
+                continue
+            b = float(np.mean([sh[w] for w in full]))
+            wk = sorted(int(w) for w, v in sh.items() if absent[w] and v >= b + FILL_UP)
+            if not wk:
+                continue
+            pre = [sh[w] for w in full if w < wk[0]]
+            post = [sh[w] for w in full if w > wk[-1]]
+            if len(pre) >= FILL_MIN_BASE:                  # judge the jump against his role BEFORE it
+                b = float(np.mean(pre))
+                wk = sorted(int(w) for w, v in sh.items() if absent[w] and v >= b + FILL_UP)
+                if not wk:
+                    continue
+            if post and pre and np.mean(post) >= np.mean(pre) + FILL_UP:
+                continue                                   # the starter came back and he kept the job
+            who = sorted({name[q] for w in wk for q in absent[w]})
+            now = last_team_week.get(team)
+            current = any(now not in share[q] for w in wk for q in absent[w])
+            out[p_] = {"weeks": wk, "for": who, "base": round(b, 2), "current": bool(current)}
+    return out
+
+
 def level_dist_value(curve, pos, level, ages, cost, years, mult=1.0, cap=None):
     """[(year k, expected surplus $, expected price $)] for k = 1..years.
 
@@ -199,12 +265,19 @@ def main():
     partial = partial_games(weekly, season, snaps, ids)
     keep = [(pid, w) not in partial or s != season for pid, w, s in zip(weekly.player_id, weekly.week, weekly.season)]
     weekly_full = weekly[keep]
+    fill = fill_in_games(weekly, season, snaps, ids)
+    fill_set = {(pid, w) for pid, f in fill.items() for w in f["weeks"]}
+    keep_role = [(pid, w) not in fill_set or s != season for pid, w, s in zip(weekly_full.player_id, weekly_full.week, weekly_full.season)]
+    weekly_role = weekly_full[keep_role]
     ffa, ffa_stale = gp.ffa_next_week(cfg, season, week)
     model = gp.load_model()
     f_full = gp.history_features(weekly_full, season, week, ffa)
     f_raw = gp.history_features(weekly, season, week, ffa)
     lvl_full = gp.ridge_predict(model, f_full).clip(lower=0)
     lvl_raw = gp.ridge_predict(model, f_raw).clip(lower=0)
+    # his level in his normal role: fill-in games out too. Next season is valued on this; so is the
+    # rest of this one once the teammate he filled in for is back.
+    lvl_role = gp.ridge_predict(model, gp.history_features(weekly_role, season, week, ffa)).clip(lower=0)
     cur = weekly[weekly.season == season]
     ppg = cur.groupby("player_id").pts.agg(["mean", "size"])
     cur_full = weekly_full[weekly_full.season == season]
@@ -261,6 +334,19 @@ def main():
         lr = float(lvl_raw.get(g, np.nan)) if g is not None else np.nan
         if not np.isfinite(lv):
             lv = repl[pos] * 0.5                          # no NFL history at all: a guess below the wire
+        fi = fill.get(g) if g is not None else None
+        lv_all = lv
+        if fi is not None and np.isfinite(float(lvl_role.get(g, np.nan))):
+            role = float(lvl_role.get(g))
+            if fi["current"]:
+                # the starter is still out, so nobody knows yet whether the job goes back to him (a
+                # rookie can earn it): next season splits the difference, this season is his
+                lv_next = 0.5 * (lv + role)
+            else:
+                lv_next = role                            # the starter came back and he went back to his role
+                lv = role
+        else:
+            lv_next = lv
         nfl = gp.TEAM_FIX.get(e.get("nfl_team"), e.get("nfl_team"))
         if not nfl and g in team_of:
             nfl = gp.TEAM_FIX.get(team_of[g], team_of[g])
@@ -278,7 +364,7 @@ def main():
         mult = prem.get((kp._norm(e["name"]), pos), 1.0)
         # next year's auction price is priced for everyone -- a player at the keeper cap (Puka Nacua,
         # Jaxon Smith-Njigba) goes back into the auction, and that price is what he will cost there
-        nxt_year = level_dist_value(curve, pos, lv, ages, cost, max(yrs, 1), mult, cap_of.get(pos))
+        nxt_year = level_dist_value(curve, pos, lv_next, ages, cost, max(yrs, 1), mult, cap_of.get(pos))
         by_year = nxt_year[:yrs]
         kval = sum(DISCOUNT ** (k - 1) * v for k, v, _ in by_year)
 
@@ -289,7 +375,7 @@ def main():
                 return 0.0
             c = [basis + b + base_bump * (k - 1) for k in range(1, yrs + 1)]
             return sum(DISCOUNT ** (k - 1) * v for k, v, _ in
-                       level_dist_value(curve, pos, lv, ages, c, yrs, mult, cap_of.get(pos)))
+                       level_dist_value(curve, pos, lv_next, ages, c, yrs, mult, cap_of.get(pos)))
         par = max(lv - repl[pos], 0.0)
         pf = f_full.loc[g] if g is not None and g in f_full.index else None
         nxt = float(pf["ffa_next"]) if pf is not None and pd.notna(pf.get("ffa_next")) else None
@@ -298,7 +384,8 @@ def main():
         players.append({
             "n": e["name"], "p": pos, "t": nfl or "", "o": tid, "inj": e.get("injury") or "",
             "sal": price, "basis": basis, "acq": e.get("acquired") or "", "tk": tk, "yrs": yrs,
-            "age": age0, "lvl": round(lv, 2), "lvl_raw": round(lr, 2) if np.isfinite(lr) else None,
+            "age": age0, "lvl": round(lv, 2), "lvl_next": round(lv_next, 2),
+            "fill": ({**fi, "lvl_all": round(lv_all, 2)} if fi else None), "lvl_raw": round(lr, 2) if np.isfinite(lr) else None,
             "ppg": round(float(ppg["mean"].get(g)), 2) if g in ppg.index else None,
             "gp": int(ppg["size"].get(g)) if g in ppg.index else 0,
             "ppg_full": round(float(ppg_full["mean"].get(g)), 2) if g in ppg_full.index else None,
