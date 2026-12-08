@@ -157,7 +157,9 @@ def build(seasons):
                        "reg_first": int(o["reg_first"]),
                        "avg_finish": round(o["finish_sum"] / o["finish_n"], 2) if o["finish_n"] else None})
     owners.sort(key=lambda r: (-r["titles"], -r["pct"]))
-    for g in games_out:
+    for g in games_out:                        # winner first
+        if (g["b_pts"] or 0) > (g["a_pts"] or 0):
+            g["a"], g["b"], g["a_pts"], g["b_pts"] = g["b"], g["a"], g["b_pts"], g["a_pts"]
         g["margin"] = round(abs((g["a_pts"] or 0) - (g["b_pts"] or 0)), 2)
     records = {
         "high_week": sorted(weekly, key=lambda r: -r["pts"])[:10],
@@ -198,8 +200,8 @@ def md(H):
     L.append("## Records\n")
     L.append("Highest weekly scores: " + "; ".join(f"{r['pts']:.1f} {n[r['owner']]} ({r['season']} wk {r['period']})" for r in R["high_week"][:5]))
     L.append("\nLowest weekly scores: " + "; ".join(f"{r['pts']:.1f} {n[r['owner']]} ({r['season']} wk {r['period']})" for r in R["low_week"][:5]))
-    L.append("\nBiggest blowouts: " + "; ".join(f"{g['margin']:.1f} {n[g['a']]} v {n[g['b']]} ({g['season']} wk {g['period']})" for g in R["blowouts"][:5]))
-    L.append("\nClosest games: " + "; ".join(f"{g['margin']:.2f} {n[g['a']]} v {n[g['b']]} ({g['season']} wk {g['period']})" for g in R["closest"][:5]))
+    L.append("\nBiggest blowouts: " + "; ".join(f"{n[g['a']]} {g['a_pts']:.1f} - {g['b_pts']:.1f} {n[g['b']]} ({g['season']} wk {g['period']})" for g in R["blowouts"][:5]))
+    L.append("\nClosest games: " + "; ".join(f"{n[g['a']]} {g['a_pts']:.2f} - {g['b_pts']:.2f} {n[g['b']]} ({g['season']} wk {g['period']})" for g in R["closest"][:5]))
     return "\n".join(L) + "\n"
 
 

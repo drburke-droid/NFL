@@ -109,6 +109,6 @@ Highest weekly scores: 206.3 Evan Kuhn (2026 wk 2); 200.5 Nana Owusu (2026 wk 5)
 
 Lowest weekly scores: 52.4 Jordan Jones (2026 wk 12); 55.4 Nana Owusu (2024 wk 3); 55.5 Paul Bastermajian (2022 wk 2); 59.5 john oneill (2026 wk 13); 60.7 Ro Hab (2024 wk 1)
 
-Biggest blowouts: 116.8 Rob Burke v Ro Hab (2025 wk 11); 114.5 Chuck Bernardi v Evan Kuhn (2026 wk 2); 104.4 Nana Owusu v Ro Hab (2026 wk 10); 95.6 Evan Kuhn v Jordan Jones (2026 wk 10); 91.7 Ryan Tetting v Rob Burke (2024 wk 14)
+Biggest blowouts: Rob Burke 179.6 - 62.8 Ro Hab (2025 wk 11); Evan Kuhn 206.3 - 91.8 Chuck Bernardi (2026 wk 2); Nana Owusu 176.5 - 72.1 Ro Hab (2026 wk 10); Evan Kuhn 181.5 - 85.9 Jordan Jones (2026 wk 10); Rob Burke 199.3 - 107.6 Ryan Tetting (2024 wk 14)
 
-Closest games: 0.04 Ryan Tetting v Rob Burke (2024 wk 9); 0.28 Ro Hab v Chuck Bernardi (2025 wk 5); 0.44 Steve Schiefer v Chuck Bernardi (2025 wk 3); 0.50 Chuck Bernardi v Chris Pavone (2022 wk 7); 0.50 Ro Hab v Chris Pavone (2024 wk 8)
+Closest games: Ryan Tetting 147.44 - 147.40 Rob Burke (2024 wk 9); Ro Hab 106.30 - 106.02 Chuck Bernardi (2025 wk 5); Chuck Bernardi 142.02 - 141.58 Steve Schiefer (2025 wk 3); Chuck Bernardi 106.00 - 105.50 Chris Pavone (2022 wk 7); Ro Hab 108.28 - 107.78 Chris Pavone (2024 wk 8)
