@@ -60,11 +60,12 @@ jobs:
         run: |
           python scripts/fetch_espn_history.py "${{ inputs.leagueId }}" 2005 "${{ inputs.season }}" || echo "history pull failed (continuing)"
           python scripts/league_history.py || echo "history tables failed (continuing)"
+          python scripts/fetch_espn_lineups.py "${{ inputs.leagueId }}" || echo "lineups pull failed (continuing)"
       - name: Commit pulled data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          for f in outputs/espn_league.json outputs/espn_league_state.json outputs/espn_league_state_2023.json outputs/espn_league_state_2024.json outputs/espn_league_state_2025.json outputs/espn_drafts.csv outputs/espn_drafts.json outputs/espn_standings.csv outputs/espn_standings.json outputs/espn_history.json outputs/league_history.json outputs/league_history.md; do git add "$f" 2>/dev/null || true; done
+          for f in outputs/espn_league.json outputs/espn_league_state.json outputs/espn_league_state_2023.json outputs/espn_league_state_2024.json outputs/espn_league_state_2025.json outputs/espn_drafts.csv outputs/espn_drafts.json outputs/espn_standings.csv outputs/espn_standings.json outputs/espn_history.json outputs/league_history.json outputs/league_history.md outputs/espn_lineups.json; do git add "$f" 2>/dev/null || true; done
           git commit -m "ESPN pull (automated): league + historical drafts" || { echo "no changes"; exit 0; }
           git pull --rebase -X theirs || true
           git push
