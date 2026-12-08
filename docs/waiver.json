@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 10,
- "current_week": 13,
+ "current_week": 14,
  "stale": true,
  "league": "Kuhn and Friends",
  "scoring": {
@@ -719,18 +719,6 @@
      "match": ""
     },
     {
-     "name": "Dalton Schultz",
-     "pos": "TE",
-     "team": "HOU",
-     "n": "dalton schultz",
-     "pts": 7.72,
-     "inj": "NA",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
-    },
-    {
      "name": "Eli Raridon",
      "pos": "TE",
      "team": "NE",
@@ -772,6 +760,18 @@
      "team": "NYJ",
      "n": "mason taylor",
      "pts": 6.58,
+     "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
+    },
+    {
+     "name": "Brevyn Spann-Ford",
+     "pos": "TE",
+     "team": "DAL",
+     "n": "brevyn spannford",
+     "pts": 6.34,
      "inj": "NA",
      "out": false,
      "rostered": false,
@@ -930,11 +930,11 @@
      "match": ""
     },
     {
-     "name": "Dominic Zvada",
+     "name": "Zane Gonzalez",
      "pos": "K",
-     "team": "NYG",
-     "n": "dominic zvada",
-     "pts": 7.53,
+     "team": "MIA",
+     "n": "zane gonzalez",
+     "pts": 7.44,
      "inj": "NA",
      "out": false,
      "rostered": false,
