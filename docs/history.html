@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>League History</title>
+<meta name="description" content="Kuhn and Friends all-time: records, titles, all-play luck, head-to-head and single-game marks, every season ESPN has.">
+<style>
+  :root { --bg:#0f1115; --card:#181b22; --ink:#e8eaf0; --mut:#9aa3b2; --ok:#3fb950; --warn:#d29922; --bad:#f85149; --acc:#4c8dff; --line:#262a33; --chip:#232833; --me:#1d2a44; --gold:#ffd43b; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:1180px; margin:0 auto; padding:18px 16px 80px; }
+  h1 { font-size:22px; margin:0 0 2px; } h2 { font-size:16px; margin:0 0 8px; }
+  .sub { color:var(--mut); margin:0 0 14px; font-size:13px; } a { color:var(--acc); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:12px; }
+  .how { font-size:13px; color:var(--mut); } .how b { color:var(--ink); }
+  .tabs { display:flex; gap:6px; margin-bottom:10px; flex-wrap:wrap; }
+  .tabs button, .seg button { background:var(--chip); color:var(--mut); border:1px solid var(--line); border-radius:8px; padding:7px 13px; cursor:pointer; font-size:13px; font-family:inherit; }
+  .tabs button.on, .seg button.on { background:#243a66; color:#fff; border-color:#3b5da0; }
+  .seg { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:10px; } .seg button { padding:5px 10px; }
+  .wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th, td { padding:6px 8px; border-bottom:1px solid var(--line); text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  th { position:sticky; top:0; background:#1b1f27; color:var(--mut); font-weight:600; cursor:pointer; user-select:none; }
+  th.l, td.l { text-align:left; } th.sorted { color:#fff; }
+  tr.me td { background:var(--me); } tr:hover td { background:#1e222b; } tr.me:hover td { background:#22325a; }
+  .mut, td small { color:var(--mut); }
+  .trophy { color:var(--gold); }
+  .pos-v { color:var(--ok); } .neg-v { color:var(--bad); }
+  .champs { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px; margin-bottom:12px; }
+  .champ .y { color:var(--mut); font-size:12px; } .champ .n { font-size:16px; font-weight:700; } .champ .t { font-size:12px; color:var(--mut); }
+  .grid td.c { text-align:center; min-width:46px; } .grid td.self { background:#14171d; }
+  .rec h3 { margin:4px 0 6px; font-size:14px; } .rec ol { margin:0; padding-left:22px; } .rec li { margin:3px 0; font-size:13px; }
+  .recs { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  @media (max-width:720px) { .recs { grid-template-columns:1fr; } th, td { padding:5px 6px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>League History</h1>
+  <p class="sub" id="meta">loading…</p>
+  <div class="champs" id="champs"></div>
+  <div class="tabs" id="tabs">
+    <button data-v="alltime" class="on">🏛️ All-time</button>
+    <button data-v="seasons">📅 Seasons</button>
+    <button data-v="h2h">🤝 Head-to-head</button>
+    <button data-v="records">🔥 Records</button>
+  </div>
+  <div id="view"></div>
+  <p class="how" style="margin-top:14px"><b>How to read it.</b> Records are regular season; playoffs are the winners' bracket only (consolation games count for nothing). <b>All-play</b> is the record a team would have had playing every other team every week -- the record with an average schedule. <b>Luck</b> is actual wins minus all-play wins. Owners are followed by their ESPN account, so a renamed team stays with its owner. ESPN keeps this league from <span id="first"></span>; rebuilt by <code>scripts/league_history.py</code>.</p>
+</main>
+<script src="history_data.js"></script>
+<script>
+const H = window.HISTORY_DATA, $ = id => document.getElementById(id);
+const N = H.names, ME = H.me, nm = k => N[k] || k;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const f1 = v => (+v).toFixed(1), f3 = v => (+v).toFixed(3).replace(/^0/, "");
+const sgn = (v, d = 1) => `<span class="${v > 0.05 ? "pos-v" : v < -0.05 ? "neg-v" : ""}">${v > 0 ? "+" : ""}${(+v).toFixed(d)}</span>`;
+const yrs = H.seasons, last = yrs.at(-1), done = H.champions[String(last)] != null;
+$("meta").textContent = `${H.league} · ${yrs[0]}-${last}${done ? "" : ` (${last} in progress)`} · ${H.owners.length} owners · ${H.games.length} games · built ${H.generated.replace("T", " ")} UTC`;
+$("first").textContent = yrs[0];
+$("champs").innerHTML = yrs.map(y => {
+  const k = H.champions[String(y)], r = k && H.season_rows.find(x => x.season === y && x.owner === k);
+  return `<div class="card champ"><div class="y">${y}</div>${k ? `<div class="n"><span class="trophy">🏆</span> ${esc(nm(k))}</div><div class="t">${esc(r.team)} · ${r.w}-${r.l}${r.t ? "-" + r.t : ""}</div>` : `<div class="n mut">in progress</div><div class="t">regular-season leader: ${esc(nm(H.season_rows.filter(x => x.season === y).sort((a, b) => a.reg_rank - b.reg_rank)[0].owner))}</div>`}</div>`;
+}).join("");
+
+let view = "alltime", sortKey = "pct", sortDir = -1, seasonSel = last, h2hMode = "all";
+const COLS = [
+  ["name", "Owner", "l", o => esc(o.name) + (o.owner === ME ? " <small>(you)</small>" : "")],
+  ["seasons", "Yrs", "", o => o.seasons],
+  ["w", "W-L-T", "", o => `${o.w}-${o.l}${o.t ? "-" + o.t : ""}`],
+  ["pct", "Win%", "", o => f3(o.pct)],
+  ["allplay_pct", "All-play", "", o => f3(o.allplay_pct)],
+  ["luck_wins", "Luck", "", o => sgn(o.luck_wins)],
+  ["pf_per_game", "PF/g", "", o => f1(o.pf_per_game)],
+  ["pa_per_game", "PA/g", "", o => f1(o.pa_per_game)],
+  ["playoffs", "Playoffs", "", o => o.playoffs],
+  ["po_w", "Playoff W-L", "", o => `${o.po_w}-${o.po_l}`],
+  ["titles", "Titles", "", o => o.titles ? `<span class="trophy">${"🏆".repeat(o.titles)}</span>` : "0"],
+  ["runner_up", "2nd", "", o => o.runner_up],
+  ["reg_first", "Reg. #1", "", o => o.reg_first],
+  ["last", "Last", "", o => o.last],
+];
+function allTime() {
+  const rows = [...H.owners].sort((a, b) => sortKey === "name" ? sortDir * -a.name.localeCompare(b.name) : sortDir * ((a[sortKey] ?? -1) - (b[sortKey] ?? -1)));
+  $("view").innerHTML = `<div class="wrap"><table><tr>${COLS.map(([k, h, c]) => `<th class="${c} ${k === sortKey ? "sorted" : ""}" data-k="${k}">${h}${k === sortKey ? (sortDir < 0 ? " ▾" : " ▴") : ""}</th>`).join("")}</tr>
+    ${rows.map(o => `<tr class="${o.owner === ME ? "me" : ""}">${COLS.map(([k, , c, f]) => `<td class="${c}">${f(o)}</td>`).join("")}</tr>`).join("")}</table></div>`;
+  $("view").querySelectorAll("th").forEach(th => th.onclick = () => { const k = th.dataset.k; sortDir = k === sortKey ? -sortDir : (k === "name" ? 1 : -1); sortKey = k; allTime(); });
+}
+function seasons() {
+  const rows = H.season_rows.filter(r => r.season === seasonSel).sort((a, b) => a.reg_rank - b.reg_rank);
+  $("view").innerHTML = `<div class="seg">${yrs.map(y => `<button data-y="${y}" class="${y === seasonSel ? "on" : ""}">${y}</button>`).join("")}</div>
+    <div class="wrap"><table><tr><th class="l">Reg</th><th class="l">Owner</th><th class="l">Team</th><th>W-L-T</th><th>PF</th><th>PA</th><th>All-play</th><th>Playoffs</th><th>Final</th></tr>
+    ${rows.map(r => `<tr class="${r.owner === ME ? "me" : ""}"><td class="l">${r.reg_rank}</td><td class="l">${esc(nm(r.owner))}</td><td class="l">${esc(r.team)}</td><td>${r.w}-${r.l}${r.t ? "-" + r.t : ""}</td><td>${f1(r.pf)}</td><td>${f1(r.pa)}</td><td>${f3(r.allplay_pct)}</td><td>${r.playoffs ? "✓" : ""}</td><td>${r.champion ? '<span class="trophy">🏆</span>' : r.final_rank || ""}</td></tr>`).join("")}</table></div>`;
+  $("view").querySelectorAll(".seg button").forEach(b => b.onclick = () => { seasonSel = +b.dataset.y; seasons(); });
+}
+function h2h() {
+  const own = [...H.owners].sort((a, b) => b.pct - a.pct).map(o => o.owner), rec = {};
+  for (const g of H.games) {
+    if (h2hMode === "reg" && g.playoff) continue;
+    if (h2hMode === "po" && !g.playoff) continue;
+    const t = g.a_pts === g.b_pts;
+    for (const [a, b, win] of [[g.a, g.b, g.a_pts > g.b_pts], [g.b, g.a, g.b_pts > g.a_pts]]) {
+      const r = rec[a + "|" + b] = rec[a + "|" + b] || [0, 0, 0]; r[t ? 2 : win ? 0 : 1]++;
+    }
+  }
+  const short = k => nm(k).split(" ")[0];
+  $("view").innerHTML = `<div class="seg">${[["all", "All games"], ["reg", "Regular season"], ["po", "Playoffs"]].map(([k, l]) => `<button data-m="${k}" class="${k === h2hMode ? "on" : ""}">${l}</button>`).join("")}</div>
+    <p class="how">Each row's record against each column. Green: winning record, red: losing.</p>
+    <div class="wrap"><table class="grid"><tr><th class="l">vs →</th>${own.map(k => `<th title="${esc(nm(k))}">${esc(short(k))}</th>`).join("")}<th>Total</th></tr>
+    ${own.map(a => { let W = 0, L = 0, T = 0;
+      const cells = own.map(b => { if (a === b) return `<td class="c self"></td>`; const r = rec[a + "|" + b]; if (!r) return `<td class="c mut">–</td>`;
+        W += r[0]; L += r[1]; T += r[2]; return `<td class="c ${r[0] > r[1] ? "pos-v" : r[0] < r[1] ? "neg-v" : ""}">${r[0]}-${r[1]}${r[2] ? "-" + r[2] : ""}</td>`; }).join("");
+      return `<tr class="${a === ME ? "me" : ""}"><td class="l">${esc(nm(a))}</td>${cells}<td>${W}-${L}${T ? "-" + T : ""}</td></tr>`; }).join("")}</table></div>`;
+  $("view").querySelectorAll(".seg button").forEach(b => b.onclick = () => { h2hMode = b.dataset.m; h2h(); });
+}
+function records() {
+  const R = H.records, wk = r => `${r.season} wk ${r.period}`;
+  const g = x => `${esc(nm(x.a))} ${f1(x.a_pts)} – ${f1(x.b_pts)} ${esc(nm(x.b))} <small>${wk(x)}${x.playoff ? " · playoffs" : ""}</small>`;
+  const box = (t, items) => `<div class="card rec"><h3>${t}</h3><ol>${items.join("")}</ol></div>`;
+  $("view").innerHTML = `<div class="recs">
+    ${box("Highest weekly scores", R.high_week.map(r => `<li><b>${f1(r.pts)}</b> ${esc(nm(r.owner))} <small>${esc(r.team)} · ${wk(r)}</small></li>`))}
+    ${box("Lowest weekly scores", R.low_week.map(r => `<li><b>${f1(r.pts)}</b> ${esc(nm(r.owner))} <small>${esc(r.team)} · ${wk(r)}</small></li>`))}
+    ${box("Biggest blowouts", R.blowouts.map(x => `<li><b>${f1(x.margin)}</b> ${g(x)}</li>`))}
+    ${box("Closest games", R.closest.map(x => `<li><b>${x.margin.toFixed(2)}</b> ${g(x)}</li>`))}
+    ${box("Best seasons, points per game", R.best_seasons_pf.map(r => `<li><b>${f1(r.pf / (r.w + r.l + r.t))}</b> ${esc(nm(r.owner))} <small>${esc(r.team)} · ${r.season} · ${r.w}-${r.l}${r.champion ? " · 🏆" : ""}</small></li>`))}
+    ${box("Luckiest and unluckiest (wins vs all-play)", [...H.owners].sort((a, b) => b.luck_wins - a.luck_wins).filter((o, i, a) => i < 3 || i >= a.length - 3).map(o => `<li>${sgn(o.luck_wins)} ${esc(o.name)} <small>${f3(o.pct)} actual, ${f3(o.allplay_pct)} all-play</small></li>`))}
+  </div>`;
+}
+const VIEWS = { alltime: allTime, seasons, h2h, records };
+function setView(v) { view = v; document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.v === v)); history.replaceState(null, "", "#" + v); VIEWS[v](); }
+document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => setView(b.dataset.v));
+setView(VIEWS[location.hash.slice(1)] ? location.hash.slice(1) : "alltime");
+</script>
+</body>
+</html>

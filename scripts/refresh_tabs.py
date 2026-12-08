@@ -74,7 +74,7 @@ def main():
     ap.add_argument("--week", type=int, default=None, help="default: the newest FFA file's week")
     ap.add_argument("--pkg", default=os.environ.get("MODEL_BURKE_PKG", ""),
                     help="Model_Burke package dir (folder containing model_burke/); fan + props need it")
-    ap.add_argument("--skip", default="", help="comma list of steps to skip: espn,pastes,board,myteam,gm,trade,values,fan,props")
+    ap.add_argument("--skip", default="", help="comma list of steps to skip: espn,history,pastes,board,myteam,gm,trade,values,fan,props")
     a = ap.parse_args()
     skip = {s.strip() for s in a.skip.split(",") if s.strip()}
     py = sys.executable
@@ -116,6 +116,11 @@ def main():
         # this season's auction: the real salary of every drafted player (ESPN's keeperValue is not it --
         # Javonte Williams read $13 against a $49 bid) and this season's keeper flags for the keeper clock
         run("espn drafts", [py, "scripts/fetch_espn_drafts.py", league, str(S)])]))
+
+    # league history: this season's games added to every season ESPN has (the fetch keeps the rest)
+    step("history", lambda: all(
+        ([run("espn history", [py, "scripts/fetch_espn_history.py", league, str(S), str(S)])] if have_cookies else [])
+        + [run("league history", [py, "scripts/league_history.py"])]))
 
     def pastes():
         ok = True

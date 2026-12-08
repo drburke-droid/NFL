@@ -20,6 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "outputs", "espn_history.json")
 OUT_JSON = os.path.join(ROOT, "outputs", "league_history.json")
 OUT_MD = os.path.join(ROOT, "outputs", "league_history.md")
+OUT_JS = os.path.join(ROOT, "docs", "history_data.js")
 
 
 def load():
@@ -168,7 +169,17 @@ def build(seasons):
         "closest": sorted(games_out, key=lambda g: g["margin"])[:10],
         "best_seasons_pf": sorted(season_rows, key=lambda r: -r["pf"] / max(r["w"] + r["l"] + r["t"], 1))[:10],
     }
-    return {"seasons": sorted({int(y) for y in seasons}), "owners": owners, "names": name,
+    latest = max(seasons)
+    me_team = None
+    try:
+        cfgp = os.path.join(ROOT, "gm", "leagues", f"kuhn_{latest}.json")
+        me_team = json.load(open(cfgp)).get("my_team_id") if os.path.exists(cfgp) else None
+    except Exception:
+        pass
+    me = owner_of.get((latest, int(me_team))) if me_team is not None else None
+    champs = {r["season"]: r["owner"] for r in season_rows if r["champion"]}
+    return {"seasons": sorted({int(y) for y in seasons}), "owners": owners, "names": name, "me": me,
+            "champions": champs, "games": games_out, "league": (seasons[latest].get("settings") or {}).get("name"),
             "season_rows": season_rows, "h2h": [{"a": a, "b": b, "w": v[0], "l": v[1], "t": v[2]} for (a, b), v in h2h.items()],
             "records": records}
 
@@ -209,6 +220,11 @@ def main():
     H = build(load())
     json.dump(H, open(OUT_JSON, "w"), indent=1)
     open(OUT_MD, "w").write(md(H))
+    from datetime import datetime, timezone
+    with open(OUT_JS, "w", encoding="utf-8") as fh:        # the League History page (docs/history.html)
+        fh.write("// baked by scripts/league_history.py -- do not edit\nwindow.HISTORY_DATA=")
+        json.dump({**H, "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")}, fh, separators=(",", ":"))
+        fh.write(";\n")
     print(f"seasons {H['seasons']}, {len(H['owners'])} owners -> {os.path.relpath(OUT_MD, ROOT)}")
     for o in sorted(H["owners"], key=lambda r: -r["pct"]):
         print(f"  {o['name'][:22]:22s} {o['seasons']}y {o['w']}-{o['l']}-{o['t']} {o['pct']:.3f} allplay {o['allplay_pct']:.3f} "
