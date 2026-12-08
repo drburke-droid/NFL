@@ -1,0 +1,5599 @@
+{
+ "league_id": 1211359110,
+ "pulled": "2026-12-08T11:58Z",
+ "seasons": {
+  "2022": {
+   "teams": [
+    {
+     "team_id": 1,
+     "name": "Chlorophyl more like borophyll",
+     "owner_id": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+     "owner": "espn98580191",
+     "owner_name": "Chris Pavone",
+     "co_owners": [],
+     "wins": 4,
+     "losses": 10,
+     "ties": 0,
+     "points_for": 1453.02,
+     "points_against": 1534.56,
+     "streak": "LOSS 1",
+     "playoff_seed": 11,
+     "final_rank": 10,
+     "moves": 35,
+     "trades": 1
+    },
+    {
+     "team_id": 2,
+     "name": "Who's Awake To Waiver",
+     "owner_id": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+     "owner": "eyedocjj",
+     "owner_name": "Jordan Jones",
+     "co_owners": [],
+     "wins": 6,
+     "losses": 8,
+     "ties": 0,
+     "points_for": 1531.34,
+     "points_against": 1576.28,
+     "streak": "WIN 1",
+     "playoff_seed": 7,
+     "final_rank": 12,
+     "moves": 8,
+     "trades": 1
+    },
+    {
+     "team_id": 3,
+     "name": "The wolf of fantasy st",
+     "owner_id": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+     "owner": "funblood",
+     "owner_name": "john oneill",
+     "co_owners": [],
+     "wins": 8,
+     "losses": 6,
+     "ties": 0,
+     "points_for": 1497.38,
+     "points_against": 1520.82,
+     "streak": "WIN 1",
+     "playoff_seed": 5,
+     "final_rank": 4,
+     "moves": 22,
+     "trades": 3
+    },
+    {
+     "team_id": 4,
+     "name": "3AM  No Limit",
+     "owner_id": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+     "owner": "espn14211458",
+     "owner_name": "Andrew Paik",
+     "co_owners": [],
+     "wins": 9,
+     "losses": 5,
+     "ties": 0,
+     "points_for": 1733.9,
+     "points_against": 1587.42,
+     "streak": "WIN 2",
+     "playoff_seed": 4,
+     "final_rank": 6,
+     "moves": 30,
+     "trades": 0
+    },
+    {
+     "team_id": 5,
+     "name": "Kuhner Murray",
+     "owner_id": "{2DD58181-F630-4730-9581-81F630473005}",
+     "owner": "BobbyeddyB",
+     "owner_name": "Rob Burke",
+     "co_owners": [],
+     "wins": 9,
+     "losses": 5,
+     "ties": 0,
+     "points_for": 1808.7199999999998,
+     "points_against": 1694.48,
+     "streak": "LOSS 1",
+     "playoff_seed": 3,
+     "final_rank": 5,
+     "moves": 21,
+     "trades": 2
+    },
+    {
+     "team_id": 7,
+     "name": "Future King of \ud83c\uddf3\ud83c\uddec",
+     "owner_id": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+     "owner": "silverandblack.27",
+     "owner_name": "Nana Owusu",
+     "co_owners": [],
+     "wins": 7,
+     "losses": 7,
+     "ties": 0,
+     "points_for": 1720.48,
+     "points_against": 1635.2,
+     "streak": "LOSS 2",
+     "playoff_seed": 6,
+     "final_rank": 3,
+     "moves": 16,
+     "trades": 2
+    },
+    {
+     "team_id": 8,
+     "name": "Justin MVP StrawberyFields",
+     "owner_id": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+     "owner": "CBPainTrain",
+     "owner_name": "Chuck Bernardi",
+     "co_owners": [],
+     "wins": 11,
+     "losses": 3,
+     "ties": 0,
+     "points_for": 1795.2200000000003,
+     "points_against": 1483.6,
+     "streak": "WIN 1",
+     "playoff_seed": 1,
+     "final_rank": 2,
+     "moves": 15,
+     "trades": 1
+    },
+    {
+     "team_id": 9,
+     "name": "Canadian Crips",
+     "owner_id": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+     "owner": "espn19238790",
+     "owner_name": "Steve Schiefer",
+     "co_owners": [],
+     "wins": 11,
+     "losses": 3,
+     "ties": 0,
+     "points_for": 1727.1800000000003,
+     "points_against": 1471.82,
+     "streak": "WIN 4",
+     "playoff_seed": 2,
+     "final_rank": 1,
+     "moves": 19,
+     "trades": 0
+    },
+    {
+     "team_id": 10,
+     "name": "Team 2ITP 1ITS",
+     "owner_id": "{E337209E-F336-4F94-9FFF-56759710208D}",
+     "owner": "ESPNFAN25233150",
+     "owner_name": "Paul Bastermajian",
+     "co_owners": [],
+     "wins": 3,
+     "losses": 11,
+     "ties": 0,
+     "points_for": 1387.48,
+     "points_against": 1679.96,
+     "streak": "LOSS 3",
+     "playoff_seed": 12,
+     "final_rank": 7,
+     "moves": 7,
+     "trades": 2
+    },
+    {
+     "team_id": 11,
+     "name": "Team Hab",
+     "owner_id": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+     "owner": "Rohabhabibo",
+     "owner_name": "Ro Hab",
+     "co_owners": [],
+     "wins": 5,
+     "losses": 9,
+     "ties": 0,
+     "points_for": 1511.8600000000001,
+     "points_against": 1667.0599999999997,
+     "streak": "LOSS 1",
+     "playoff_seed": 9,
+     "final_rank": 8,
+     "moves": 7,
+     "trades": 0
+    },
+    {
+     "team_id": 12,
+     "name": "Dead on  Arrival",
+     "owner_id": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+     "owner": "RPT0777",
+     "owner_name": "Ryan Tetting",
+     "co_owners": [],
+     "wins": 5,
+     "losses": 9,
+     "ties": 0,
+     "points_for": 1393.8600000000001,
+     "points_against": 1516.0400000000002,
+     "streak": "WIN 1",
+     "playoff_seed": 10,
+     "final_rank": 11,
+     "moves": 26,
+     "trades": 2
+    },
+    {
+     "team_id": 13,
+     "name": "Tossing Tablets",
+     "owner_id": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+     "owner": "kdoggs80",
+     "owner_name": "Evan Kuhn",
+     "co_owners": [],
+     "wins": 6,
+     "losses": 8,
+     "ties": 0,
+     "points_for": 1506.98,
+     "points_against": 1700.18,
+     "streak": "LOSS 1",
+     "playoff_seed": 8,
+     "final_rank": 9,
+     "moves": 27,
+     "trades": 0
+    }
+   ],
+   "games": [
+    {
+     "period": 1,
+     "home": 7,
+     "away": 1,
+     "home_pts": 119.2,
+     "away_pts": 112.08,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 11,
+     "away": 9,
+     "home_pts": 101.72,
+     "away_pts": 137.62,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 5,
+     "away": 3,
+     "home_pts": 148.62,
+     "away_pts": 111.46,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 10,
+     "away": 13,
+     "home_pts": 115.8,
+     "away_pts": 134.88,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 8,
+     "away": 4,
+     "home_pts": 144.42,
+     "away_pts": 91.36,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 2,
+     "away": 12,
+     "home_pts": 133.28,
+     "away_pts": 72.8,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 1,
+     "away": 9,
+     "home_pts": 86.74,
+     "away_pts": 170.82,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 3,
+     "away": 7,
+     "home_pts": 115.56,
+     "away_pts": 108.1,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 5,
+     "away": 11,
+     "home_pts": 121.28,
+     "away_pts": 112.86,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 13,
+     "away": 4,
+     "home_pts": 141.5,
+     "away_pts": 177.06,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 12,
+     "away": 10,
+     "home_pts": 113.86,
+     "away_pts": 55.48,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 2,
+     "away": 8,
+     "home_pts": 111.68,
+     "away_pts": 172.52,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 3,
+     "away": 1,
+     "home_pts": 66.64,
+     "away_pts": 125.1,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 9,
+     "away": 5,
+     "home_pts": 134.4,
+     "away_pts": 120.16,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 7,
+     "away": 11,
+     "home_pts": 124.48,
+     "away_pts": 121.5,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 12,
+     "away": 13,
+     "home_pts": 74.66,
+     "away_pts": 112.82,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 4,
+     "away": 2,
+     "home_pts": 109.14,
+     "away_pts": 136.5,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 10,
+     "away": 8,
+     "home_pts": 81.56,
+     "away_pts": 127.82,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 1,
+     "away": 5,
+     "home_pts": 128.9,
+     "away_pts": 152.78,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 11,
+     "away": 3,
+     "home_pts": 110.78,
+     "away_pts": 105.7,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 7,
+     "away": 9,
+     "home_pts": 109.86,
+     "away_pts": 132.06,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 13,
+     "away": 2,
+     "home_pts": 126.3,
+     "away_pts": 102.62,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 8,
+     "away": 12,
+     "home_pts": 113.66,
+     "away_pts": 110.28,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 10,
+     "away": 4,
+     "home_pts": 110.56,
+     "away_pts": 121.8,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 11,
+     "away": 1,
+     "home_pts": 109.98,
+     "away_pts": 130.26,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 5,
+     "away": 7,
+     "home_pts": 125.7,
+     "away_pts": 145.68,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 3,
+     "away": 9,
+     "home_pts": 84.12,
+     "away_pts": 136.16,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 8,
+     "away": 13,
+     "home_pts": 129.78,
+     "away_pts": 112.54,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 2,
+     "away": 10,
+     "home_pts": 105.46,
+     "away_pts": 89.32,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 12,
+     "away": 4,
+     "home_pts": 70.06,
+     "away_pts": 135.64,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 1,
+     "away": 13,
+     "home_pts": 86.68,
+     "away_pts": 92.12,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 7,
+     "away": 10,
+     "home_pts": 131.32,
+     "away_pts": 74.72,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 9,
+     "away": 4,
+     "home_pts": 100.6,
+     "away_pts": 131.0,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 3,
+     "away": 12,
+     "home_pts": 90.02,
+     "away_pts": 83.14,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 5,
+     "away": 2,
+     "home_pts": 129.22,
+     "away_pts": 117.36,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 11,
+     "away": 8,
+     "home_pts": 73.7,
+     "away_pts": 108.2,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 13,
+     "away": 7,
+     "home_pts": 76.9,
+     "away_pts": 141.02,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 10,
+     "away": 9,
+     "home_pts": 115.38,
+     "away_pts": 81.9,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 4,
+     "away": 3,
+     "home_pts": 112.14,
+     "away_pts": 119.02,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 12,
+     "away": 5,
+     "home_pts": 108.26,
+     "away_pts": 118.38,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 2,
+     "away": 11,
+     "home_pts": 120.62,
+     "away_pts": 128.14,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 8,
+     "away": 1,
+     "home_pts": 106.0,
+     "away_pts": 105.5,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 9,
+     "away": 13,
+     "home_pts": 167.2,
+     "away_pts": 133.6,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 3,
+     "away": 10,
+     "home_pts": 152.02,
+     "away_pts": 85.14,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 5,
+     "away": 4,
+     "home_pts": 138.12,
+     "away_pts": 162.78,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 11,
+     "away": 12,
+     "home_pts": 108.18,
+     "away_pts": 145.38,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 1,
+     "away": 2,
+     "home_pts": 102.58,
+     "away_pts": 74.62,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 7,
+     "away": 8,
+     "home_pts": 96.68,
+     "away_pts": 169.32,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 13,
+     "away": 3,
+     "home_pts": 87.4,
+     "away_pts": 104.1,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 10,
+     "away": 5,
+     "home_pts": 106.6,
+     "away_pts": 139.52,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 4,
+     "away": 11,
+     "home_pts": 146.58,
+     "away_pts": 89.84,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 12,
+     "away": 1,
+     "home_pts": 92.34,
+     "away_pts": 87.2,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 2,
+     "away": 7,
+     "home_pts": 119.3,
+     "away_pts": 105.44,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 8,
+     "away": 9,
+     "home_pts": 119.62,
+     "away_pts": 138.92,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 5,
+     "away": 13,
+     "home_pts": 115.54,
+     "away_pts": 84.42,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 11,
+     "away": 10,
+     "home_pts": 91.16,
+     "away_pts": 141.78,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 1,
+     "away": 4,
+     "home_pts": 78.4,
+     "away_pts": 106.1,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 7,
+     "away": 12,
+     "home_pts": 110.34,
+     "away_pts": 118.06,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 9,
+     "away": 2,
+     "home_pts": 73.9,
+     "away_pts": 116.6,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 3,
+     "away": 8,
+     "home_pts": 99.08,
+     "away_pts": 125.18,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 13,
+     "away": 11,
+     "home_pts": 72.28,
+     "away_pts": 138.0,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 10,
+     "away": 1,
+     "home_pts": 133.2,
+     "away_pts": 114.32,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 4,
+     "away": 7,
+     "home_pts": 101.14,
+     "away_pts": 135.16,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 12,
+     "away": 9,
+     "home_pts": 77.88,
+     "away_pts": 119.4,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 2,
+     "away": 3,
+     "home_pts": 90.08,
+     "away_pts": 112.28,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 8,
+     "away": 5,
+     "home_pts": 153.96,
+     "away_pts": 112.74,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 13,
+     "away": 1,
+     "home_pts": 111.34,
+     "away_pts": 81.42,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 10,
+     "away": 7,
+     "home_pts": 107.26,
+     "away_pts": 149.1,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 4,
+     "away": 9,
+     "home_pts": 108.46,
+     "away_pts": 109.72,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 12,
+     "away": 3,
+     "home_pts": 115.8,
+     "away_pts": 125.22,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 2,
+     "away": 5,
+     "home_pts": 88.02,
+     "away_pts": 123.04,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 8,
+     "away": 11,
+     "home_pts": 110.6,
+     "away_pts": 124.1,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 7,
+     "away": 13,
+     "home_pts": 138.12,
+     "away_pts": 139.7,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 9,
+     "away": 10,
+     "home_pts": 96.3,
+     "away_pts": 85.5,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 3,
+     "away": 4,
+     "home_pts": 91.66,
+     "away_pts": 108.0,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 5,
+     "away": 12,
+     "home_pts": 141.76,
+     "away_pts": 117.08,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 11,
+     "away": 2,
+     "home_pts": 137.24,
+     "away_pts": 108.02,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 1,
+     "away": 8,
+     "home_pts": 119.48,
+     "away_pts": 92.24,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 13,
+     "away": 9,
+     "home_pts": 81.18,
+     "away_pts": 128.18,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 10,
+     "away": 3,
+     "home_pts": 85.18,
+     "away_pts": 120.5,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 4,
+     "away": 5,
+     "home_pts": 122.7,
+     "away_pts": 121.86,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 12,
+     "away": 11,
+     "home_pts": 94.26,
+     "away_pts": 64.66,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 2,
+     "away": 1,
+     "home_pts": 107.18,
+     "away_pts": 94.36,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 8,
+     "away": 7,
+     "home_pts": 121.9,
+     "away_pts": 105.98,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 15,
+     "home": 8,
+     "away": null,
+     "home_pts": 145.9,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 15,
+     "home": 4,
+     "away": 3,
+     "home_pts": 108.96,
+     "away_pts": 126.48,
+     "winner": "AWAY",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 15,
+     "home": 5,
+     "away": 7,
+     "home_pts": 131.98,
+     "away_pts": 139.14,
+     "winner": "AWAY",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 15,
+     "home": 9,
+     "away": null,
+     "home_pts": 125.7,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 15,
+     "home": 2,
+     "away": 13,
+     "home_pts": 108.16,
+     "away_pts": 126.68,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 15,
+     "home": 11,
+     "away": 12,
+     "home_pts": 91.4,
+     "away_pts": 66.66,
+     "winner": "HOME",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 15,
+     "home": 1,
+     "away": 10,
+     "home_pts": 98.82,
+     "away_pts": 117.12,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 8,
+     "away": 3,
+     "home_pts": 140.66,
+     "away_pts": 111.96,
+     "winner": "HOME",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 16,
+     "home": 9,
+     "away": 7,
+     "home_pts": 124.46,
+     "away_pts": 72.56,
+     "winner": "HOME",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 16,
+     "home": 5,
+     "away": 4,
+     "home_pts": 109.16,
+     "away_pts": 124.8,
+     "winner": "AWAY",
+     "tier": "WINNERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 13,
+     "away": 11,
+     "home_pts": 105.14,
+     "away_pts": 138.0,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 2,
+     "away": 10,
+     "home_pts": 83.98,
+     "away_pts": 99.7,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 12,
+     "away": 1,
+     "home_pts": 95.82,
+     "away_pts": 116.5,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 8,
+     "away": 9,
+     "home_pts": 62.0,
+     "away_pts": 86.38,
+     "winner": "AWAY",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 17,
+     "home": 3,
+     "away": 7,
+     "home_pts": 90.4,
+     "away_pts": 117.02,
+     "winner": "AWAY",
+     "tier": "WINNERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 5,
+     "away": 4,
+     "home_pts": 119.36,
+     "away_pts": 79.7,
+     "winner": "HOME",
+     "tier": "WINNERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 11,
+     "away": 10,
+     "home_pts": 52.9,
+     "away_pts": 121.58,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 13,
+     "away": 1,
+     "home_pts": 147.68,
+     "away_pts": 139.62,
+     "winner": "HOME",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 2,
+     "away": 12,
+     "home_pts": 54.4,
+     "away_pts": 78.66,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    }
+   ],
+   "settings": {
+    "name": "Blouses the Sequel ",
+    "size": 12,
+    "regular_season_periods": 14,
+    "playoff_teams": 6
+   },
+   "source": "seasons"
+  },
+  "2023": {
+   "teams": [
+    {
+     "team_id": 1,
+     "name": "ILM Matt Ulrich aka Chest",
+     "owner_id": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+     "owner": "espn98580191",
+     "owner_name": "Chris Pavone",
+     "co_owners": [],
+     "wins": 6,
+     "losses": 8,
+     "ties": 0,
+     "points_for": 1539.04,
+     "points_against": 1604.92,
+     "streak": "WIN 2",
+     "playoff_seed": 7,
+     "final_rank": 10,
+     "moves": 30,
+     "trades": 1
+    },
+    {
+     "team_id": 2,
+     "name": "Rollin' with Ma-homes",
+     "owner_id": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+     "owner": "eyedocjj",
+     "owner_name": "Jordan Jones",
+     "co_owners": [],
+     "wins": 4,
+     "losses": 10,
+     "ties": 0,
+     "points_for": 1626.9800000000002,
+     "points_against": 1710.54,
+     "streak": "LOSS 1",
+     "playoff_seed": 12,
+     "final_rank": 11,
+     "moves": 9,
+     "trades": 1
+    },
+    {
+     "team_id": 3,
+     "name": "You gonna get Butkus'd",
+     "owner_id": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+     "owner": "funblood",
+     "owner_name": "john oneill",
+     "co_owners": [],
+     "wins": 9,
+     "losses": 5,
+     "ties": 0,
+     "points_for": 1699.3799999999997,
+     "points_against": 1593.9599999999998,
+     "streak": "WIN 6",
+     "playoff_seed": 4,
+     "final_rank": 2,
+     "moves": 18,
+     "trades": 1
+    },
+    {
+     "team_id": 4,
+     "name": "3AM  No Limit",
+     "owner_id": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+     "owner": "espn14211458",
+     "owner_name": "Andrew Paik",
+     "co_owners": [],
+     "wins": 6,
+     "losses": 8,
+     "ties": 0,
+     "points_for": 1528.7800000000002,
+     "points_against": 1651.86,
+     "streak": "WIN 1",
+     "playoff_seed": 8,
+     "final_rank": 12,
+     "moves": 26,
+     "trades": 0
+    },
+    {
+     "team_id": 5,
+     "name": "De'Von Corleone",
+     "owner_id": "{2DD58181-F630-4730-9581-81F630473005}",
+     "owner": "BobbyeddyB",
+     "owner_name": "Rob Burke",
+     "co_owners": [],
+     "wins": 7,
+     "losses": 7,
+     "ties": 0,
+     "points_for": 1846.14,
+     "points_against": 1744.86,
+     "streak": "LOSS 1",
+     "playoff_seed": 5,
+     "final_rank": 5,
+     "moves": 30,
+     "trades": 0
+    },
+    {
+     "team_id": 7,
+     "name": "Nacua please!!",
+     "owner_id": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+     "owner": "silverandblack.27",
+     "owner_name": "Nana Owusu",
+     "co_owners": [],
+     "wins": 5,
+     "losses": 9,
+     "ties": 0,
+     "points_for": 1521.5199999999998,
+     "points_against": 1680.04,
+     "streak": "LOSS 1",
+     "playoff_seed": 11,
+     "final_rank": 7,
+     "moves": 22,
+     "trades": 1
+    },
+    {
+     "team_id": 8,
+     "name": "Etienne all the Capicola",
+     "owner_id": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+     "owner": "CBPainTrain",
+     "owner_name": "Chuck Bernardi",
+     "co_owners": [],
+     "wins": 7,
+     "losses": 7,
+     "ties": 0,
+     "points_for": 1631.2799999999997,
+     "points_against": 1658.9400000000003,
+     "streak": "WIN 1",
+     "playoff_seed": 6,
+     "final_rank": 6,
+     "moves": 20,
+     "trades": 1
+    },
+    {
+     "team_id": 9,
+     "name": "Hand motion @ 6 inches",
+     "owner_id": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+     "owner": "espn19238790",
+     "owner_name": "Steve Schiefer",
+     "co_owners": [],
+     "wins": 5,
+     "losses": 9,
+     "ties": 0,
+     "points_for": 1642.98,
+     "points_against": 1628.0800000000002,
+     "streak": "WIN 1",
+     "playoff_seed": 9,
+     "final_rank": 9,
+     "moves": 4,
+     "trades": 0
+    },
+    {
+     "team_id": 10,
+     "name": "Team 2ITP 1ITS",
+     "owner_id": "{E337209E-F336-4F94-9FFF-56759710208D}",
+     "owner": "ESPNFAN25233150",
+     "owner_name": "Paul Bastermajian",
+     "co_owners": [],
+     "wins": 11,
+     "losses": 3,
+     "ties": 0,
+     "points_for": 1724.74,
+     "points_against": 1559.3,
+     "streak": "LOSS 1",
+     "playoff_seed": 1,
+     "final_rank": 4,
+     "moves": 7,
+     "trades": 0
+    },
+    {
+     "team_id": 11,
+     "name": "Hahaha nice name, i got nothing",
+     "owner_id": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+     "owner": "Rohabhabibo",
+     "owner_name": "Ro Hab",
+     "co_owners": [],
+     "wins": 5,
+     "losses": 9,
+     "ties": 0,
+     "points_for": 1623.46,
+     "points_against": 1699.2799999999997,
+     "streak": "LOSS 6",
+     "playoff_seed": 10,
+     "final_rank": 8,
+     "moves": 6,
+     "trades": 0
+    },
+    {
+     "team_id": 12,
+     "name": "Chasin' the Dream",
+     "owner_id": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+     "owner": "RPT0777",
+     "owner_name": "Ryan Tetting",
+     "co_owners": [],
+     "wins": 10,
+     "losses": 4,
+     "ties": 0,
+     "points_for": 1657.1399999999996,
+     "points_against": 1626.96,
+     "streak": "WIN 1",
+     "playoff_seed": 3,
+     "final_rank": 1,
+     "moves": 22,
+     "trades": 1
+    },
+    {
+     "team_id": 13,
+     "name": "Ugh...Yeah...What...Football!",
+     "owner_id": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+     "owner": "kdoggs80",
+     "owner_name": "Evan Kuhn",
+     "co_owners": [],
+     "wins": 9,
+     "losses": 5,
+     "ties": 0,
+     "points_for": 1843.7800000000004,
+     "points_against": 1726.4799999999998,
+     "streak": "LOSS 2",
+     "playoff_seed": 2,
+     "final_rank": 3,
+     "moves": 20,
+     "trades": 0
+    }
+   ],
+   "games": [
+    {
+     "period": 1,
+     "home": 7,
+     "away": 1,
+     "home_pts": 93.86,
+     "away_pts": 100.66,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 11,
+     "away": 9,
+     "home_pts": 103.96,
+     "away_pts": 103.22,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 5,
+     "away": 3,
+     "home_pts": 99.08,
+     "away_pts": 101.56,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 10,
+     "away": 13,
+     "home_pts": 129.1,
+     "away_pts": 103.44,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 8,
+     "away": 4,
+     "home_pts": 119.84,
+     "away_pts": 89.14,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 2,
+     "away": 12,
+     "home_pts": 76.18,
+     "away_pts": 100.76,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 1,
+     "away": 9,
+     "home_pts": 78.64,
+     "away_pts": 132.0,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 3,
+     "away": 7,
+     "home_pts": 137.1,
+     "away_pts": 87.4,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 5,
+     "away": 11,
+     "home_pts": 151.34,
+     "away_pts": 173.86,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 13,
+     "away": 4,
+     "home_pts": 144.26,
+     "away_pts": 107.04,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 12,
+     "away": 10,
+     "home_pts": 164.18,
+     "away_pts": 112.32,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 2,
+     "away": 8,
+     "home_pts": 119.08,
+     "away_pts": 85.5,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 3,
+     "away": 1,
+     "home_pts": 127.8,
+     "away_pts": 136.44,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 9,
+     "away": 5,
+     "home_pts": 111.66,
+     "away_pts": 130.16,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 7,
+     "away": 11,
+     "home_pts": 98.04,
+     "away_pts": 135.98,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 12,
+     "away": 13,
+     "home_pts": 124.08,
+     "away_pts": 145.68,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 4,
+     "away": 2,
+     "home_pts": 81.66,
+     "away_pts": 146.18,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 10,
+     "away": 8,
+     "home_pts": 121.28,
+     "away_pts": 136.88,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 1,
+     "away": 5,
+     "home_pts": 67.76,
+     "away_pts": 130.14,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 11,
+     "away": 3,
+     "home_pts": 135.36,
+     "away_pts": 100.68,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 7,
+     "away": 9,
+     "home_pts": 105.92,
+     "away_pts": 104.44,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 13,
+     "away": 2,
+     "home_pts": 141.6,
+     "away_pts": 128.78,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 8,
+     "away": 12,
+     "home_pts": 136.22,
+     "away_pts": 138.38,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 10,
+     "away": 4,
+     "home_pts": 91.36,
+     "away_pts": 66.68,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 11,
+     "away": 1,
+     "home_pts": 105.66,
+     "away_pts": 116.98,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 5,
+     "away": 7,
+     "home_pts": 95.28,
+     "away_pts": 153.54,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 3,
+     "away": 9,
+     "home_pts": 128.66,
+     "away_pts": 97.02,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 8,
+     "away": 13,
+     "home_pts": 122.54,
+     "away_pts": 139.96,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 2,
+     "away": 10,
+     "home_pts": 129.02,
+     "away_pts": 141.62,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 12,
+     "away": 4,
+     "home_pts": 82.24,
+     "away_pts": 80.76,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 1,
+     "away": 13,
+     "home_pts": 113.6,
+     "away_pts": 133.96,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 7,
+     "away": 10,
+     "home_pts": 100.3,
+     "away_pts": 138.0,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 9,
+     "away": 4,
+     "home_pts": 102.68,
+     "away_pts": 109.14,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 3,
+     "away": 12,
+     "home_pts": 105.48,
+     "away_pts": 119.68,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 5,
+     "away": 2,
+     "home_pts": 111.84,
+     "away_pts": 105.74,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 11,
+     "away": 8,
+     "home_pts": 107.14,
+     "away_pts": 134.02,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 13,
+     "away": 7,
+     "home_pts": 129.0,
+     "away_pts": 119.4,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 10,
+     "away": 9,
+     "home_pts": 102.86,
+     "away_pts": 85.06,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 4,
+     "away": 3,
+     "home_pts": 123.56,
+     "away_pts": 108.56,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 12,
+     "away": 5,
+     "home_pts": 136.14,
+     "away_pts": 113.7,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 2,
+     "away": 11,
+     "home_pts": 152.36,
+     "away_pts": 109.12,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 8,
+     "away": 1,
+     "home_pts": 112.06,
+     "away_pts": 100.18,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 9,
+     "away": 13,
+     "home_pts": 122.38,
+     "away_pts": 144.26,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 3,
+     "away": 10,
+     "home_pts": 133.92,
+     "away_pts": 148.56,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 5,
+     "away": 4,
+     "home_pts": 153.88,
+     "away_pts": 160.98,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 11,
+     "away": 12,
+     "home_pts": 127.26,
+     "away_pts": 99.68,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 1,
+     "away": 2,
+     "home_pts": 106.7,
+     "away_pts": 91.5,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 7,
+     "away": 8,
+     "home_pts": 111.6,
+     "away_pts": 140.92,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 13,
+     "away": 3,
+     "home_pts": 102.12,
+     "away_pts": 118.94,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 10,
+     "away": 5,
+     "home_pts": 127.78,
+     "away_pts": 119.6,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 4,
+     "away": 11,
+     "home_pts": 102.38,
+     "away_pts": 81.52,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 12,
+     "away": 1,
+     "home_pts": 96.28,
+     "away_pts": 77.88,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 2,
+     "away": 7,
+     "home_pts": 95.0,
+     "away_pts": 105.66,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 8,
+     "away": 9,
+     "home_pts": 100.72,
+     "away_pts": 111.56,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 5,
+     "away": 13,
+     "home_pts": 151.36,
+     "away_pts": 136.38,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 11,
+     "away": 10,
+     "home_pts": 97.3,
+     "away_pts": 122.76,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 1,
+     "away": 4,
+     "home_pts": 95.84,
+     "away_pts": 115.7,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 7,
+     "away": 12,
+     "home_pts": 106.5,
+     "away_pts": 114.02,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 9,
+     "away": 2,
+     "home_pts": 145.76,
+     "away_pts": 116.0,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 3,
+     "away": 8,
+     "home_pts": 134.92,
+     "away_pts": 104.88,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 13,
+     "away": 11,
+     "home_pts": 147.4,
+     "away_pts": 114.72,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 10,
+     "away": 1,
+     "home_pts": 123.0,
+     "away_pts": 117.72,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 4,
+     "away": 7,
+     "home_pts": 100.48,
+     "away_pts": 114.34,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 12,
+     "away": 9,
+     "home_pts": 117.76,
+     "away_pts": 114.06,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 2,
+     "away": 3,
+     "home_pts": 130.68,
+     "away_pts": 131.6,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 8,
+     "away": 5,
+     "home_pts": 90.84,
+     "away_pts": 106.36,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 13,
+     "away": 1,
+     "home_pts": 146.66,
+     "away_pts": 90.26,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 10,
+     "away": 7,
+     "home_pts": 142.8,
+     "away_pts": 98.2,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 4,
+     "away": 9,
+     "home_pts": 136.66,
+     "away_pts": 143.44,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 12,
+     "away": 3,
+     "home_pts": 114.28,
+     "away_pts": 143.56,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 2,
+     "away": 5,
+     "home_pts": 115.82,
+     "away_pts": 173.04,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 8,
+     "away": 11,
+     "home_pts": 115.88,
+     "away_pts": 104.26,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 7,
+     "away": 13,
+     "home_pts": 122.54,
+     "away_pts": 110.74,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 9,
+     "away": 10,
+     "home_pts": 107.96,
+     "away_pts": 135.02,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 3,
+     "away": 4,
+     "home_pts": 127.56,
+     "away_pts": 106.62,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 5,
+     "away": 12,
+     "home_pts": 170.2,
+     "away_pts": 114.82,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 11,
+     "away": 2,
+     "home_pts": 110.16,
+     "away_pts": 119.7,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 1,
+     "away": 8,
+     "home_pts": 170.86,
+     "away_pts": 95.36,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 13,
+     "away": 9,
+     "home_pts": 118.32,
+     "away_pts": 161.74,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 10,
+     "away": 3,
+     "home_pts": 88.28,
+     "away_pts": 99.04,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 4,
+     "away": 5,
+     "home_pts": 147.98,
+     "away_pts": 140.16,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 12,
+     "away": 11,
+     "home_pts": 134.84,
+     "away_pts": 117.16,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 2,
+     "away": 1,
+     "home_pts": 100.94,
+     "away_pts": 165.52,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 8,
+     "away": 7,
+     "home_pts": 135.62,
+     "away_pts": 104.22,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 15,
+     "home": 10,
+     "away": null,
+     "home_pts": 85.52,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 15,
+     "home": 3,
+     "away": 5,
+     "home_pts": 147.46,
+     "away_pts": 102.38,
+     "winner": "HOME",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 15,
+     "home": 12,
+     "away": 8,
+     "home_pts": 126.4,
+     "away_pts": 83.14,
+     "winner": "HOME",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 15,
+     "home": 13,
+     "away": null,
+     "home_pts": 131.56,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 15,
+     "home": 1,
+     "away": 4,
+     "home_pts": 139.18,
+     "away_pts": 124.56,
+     "winner": "HOME",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 15,
+     "home": 9,
+     "away": 11,
+     "home_pts": 98.66,
+     "away_pts": 140.12,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 15,
+     "home": 7,
+     "away": 2,
+     "home_pts": 131.66,
+     "away_pts": 104.8,
+     "winner": "HOME",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 10,
+     "away": 3,
+     "home_pts": 115.84,
+     "away_pts": 118.9,
+     "winner": "AWAY",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 16,
+     "home": 13,
+     "away": 12,
+     "home_pts": 104.58,
+     "away_pts": 124.98,
+     "winner": "AWAY",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 16,
+     "home": 5,
+     "away": 8,
+     "home_pts": 133.2,
+     "away_pts": 92.2,
+     "winner": "HOME",
+     "tier": "WINNERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 1,
+     "away": 11,
+     "home_pts": 85.9,
+     "away_pts": 157.02,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 4,
+     "away": 7,
+     "home_pts": 116.04,
+     "away_pts": 120.76,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 9,
+     "away": 2,
+     "home_pts": 157.02,
+     "away_pts": 97.08,
+     "winner": "HOME",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 12,
+     "away": 3,
+     "home_pts": 144.14,
+     "away_pts": 115.22,
+     "winner": "HOME",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 17,
+     "home": 10,
+     "away": 13,
+     "home_pts": 93.78,
+     "away_pts": 109.86,
+     "winner": "AWAY",
+     "tier": "WINNERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 5,
+     "away": 8,
+     "home_pts": 165.78,
+     "away_pts": 164.12,
+     "winner": "HOME",
+     "tier": "WINNERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 11,
+     "away": 7,
+     "home_pts": 73.68,
+     "away_pts": 140.94,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 1,
+     "away": 9,
+     "home_pts": 109.9,
+     "away_pts": 117.3,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 4,
+     "away": 2,
+     "home_pts": 81.4,
+     "away_pts": 130.7,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    }
+   ],
+   "settings": {
+    "name": "Kuhn and Friends",
+    "size": 12,
+    "regular_season_periods": 14,
+    "playoff_teams": 6
+   },
+   "source": "seasons"
+  },
+  "2024": {
+   "teams": [
+    {
+     "team_id": 1,
+     "name": "Rolling with Younghoes",
+     "owner_id": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+     "owner": "espn98580191",
+     "owner_name": "Chris Pavone",
+     "co_owners": [],
+     "wins": 4,
+     "losses": 9,
+     "ties": 0,
+     "points_for": 1547.8799999999999,
+     "points_against": 1488.5,
+     "streak": "LOSS 2",
+     "playoff_seed": 10,
+     "final_rank": 7,
+     "moves": 27,
+     "trades": 0
+    },
+    {
+     "team_id": 2,
+     "name": "To be A. Rich I need a Pacheco",
+     "owner_id": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+     "owner": "eyedocjj",
+     "owner_name": "Jordan Jones",
+     "co_owners": [],
+     "wins": 4,
+     "losses": 9,
+     "ties": 0,
+     "points_for": 1380.1599999999996,
+     "points_against": 1557.1200000000001,
+     "streak": "LOSS 5",
+     "playoff_seed": 11,
+     "final_rank": 11,
+     "moves": 3,
+     "trades": 0
+    },
+    {
+     "team_id": 3,
+     "name": "We call this the hail mary!",
+     "owner_id": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+     "owner": "funblood",
+     "owner_name": "john oneill",
+     "co_owners": [],
+     "wins": 4,
+     "losses": 9,
+     "ties": 0,
+     "points_for": 1610.5000000000002,
+     "points_against": 1750.4200000000003,
+     "streak": "WIN 1",
+     "playoff_seed": 9,
+     "final_rank": 10,
+     "moves": 18,
+     "trades": 0
+    },
+    {
+     "team_id": 4,
+     "name": "3AM  No Limit",
+     "owner_id": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+     "owner": "espn14211458",
+     "owner_name": "Andrew Paik",
+     "co_owners": [],
+     "wins": 6,
+     "losses": 6,
+     "ties": 0,
+     "points_for": 1506.78,
+     "points_against": 1540.52,
+     "streak": "WIN 2",
+     "playoff_seed": 5,
+     "final_rank": 5,
+     "moves": 17,
+     "trades": 0
+    },
+    {
+     "team_id": 5,
+     "name": "Lucero's Bail Bonds",
+     "owner_id": "{2DD58181-F630-4730-9581-81F630473005}",
+     "owner": "BobbyeddyB",
+     "owner_name": "Rob Burke",
+     "co_owners": [],
+     "wins": 12,
+     "losses": 1,
+     "ties": 0,
+     "points_for": 1803.52,
+     "points_against": 1358.1399999999996,
+     "streak": "WIN 5",
+     "playoff_seed": 1,
+     "final_rank": 1,
+     "moves": 21,
+     "trades": 1
+    },
+    {
+     "team_id": 7,
+     "name": "The Replacements",
+     "owner_id": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+     "owner": "silverandblack.27",
+     "owner_name": "Nana Owusu",
+     "co_owners": [],
+     "wins": 7,
+     "losses": 6,
+     "ties": 0,
+     "points_for": 1422.8799999999999,
+     "points_against": 1496.8799999999999,
+     "streak": "WIN 2",
+     "playoff_seed": 4,
+     "final_rank": 3,
+     "moves": 29,
+     "trades": 0
+    },
+    {
+     "team_id": 8,
+     "name": "Etienne all the Capicola",
+     "owner_id": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+     "owner": "CBPainTrain",
+     "owner_name": "Chuck Bernardi",
+     "co_owners": [],
+     "wins": 5,
+     "losses": 8,
+     "ties": 0,
+     "points_for": 1477.0600000000002,
+     "points_against": 1678.72,
+     "streak": "LOSS 1",
+     "playoff_seed": 6,
+     "final_rank": 4,
+     "moves": 8,
+     "trades": 0
+    },
+    {
+     "team_id": 9,
+     "name": "Da'Kine Bail Bonds",
+     "owner_id": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+     "owner": "espn19238790",
+     "owner_name": "Steve Schiefer",
+     "co_owners": [],
+     "wins": 4,
+     "losses": 8,
+     "ties": 0,
+     "points_for": 1360.5400000000002,
+     "points_against": 1452.94,
+     "streak": "LOSS 2",
+     "playoff_seed": 7,
+     "final_rank": 8,
+     "moves": 8,
+     "trades": 1
+    },
+    {
+     "team_id": 11,
+     "name": "Hahaha nice name, i got nothing",
+     "owner_id": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+     "owner": "Rohabhabibo",
+     "owner_name": "Ro Hab",
+     "co_owners": [],
+     "wins": 4,
+     "losses": 8,
+     "ties": 0,
+     "points_for": 1267.9,
+     "points_against": 1494.2199999999998,
+     "streak": "LOSS 2",
+     "playoff_seed": 8,
+     "final_rank": 9,
+     "moves": 7,
+     "trades": 0
+    },
+    {
+     "team_id": 12,
+     "name": "Lambeau Calrissian",
+     "owner_id": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+     "owner": "RPT0777",
+     "owner_name": "Ryan Tetting",
+     "co_owners": [],
+     "wins": 10,
+     "losses": 3,
+     "ties": 0,
+     "points_for": 1675.8999999999996,
+     "points_against": 1521.54,
+     "streak": "LOSS 1",
+     "playoff_seed": 3,
+     "final_rank": 6,
+     "moves": 29,
+     "trades": 0
+    },
+    {
+     "team_id": 13,
+     "name": "Ugh...Yeah...What...Football!",
+     "owner_id": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+     "owner": "kdoggs80",
+     "owner_name": "Evan Kuhn",
+     "co_owners": [],
+     "wins": 10,
+     "losses": 3,
+     "ties": 0,
+     "points_for": 1808.3000000000002,
+     "points_against": 1522.42,
+     "streak": "WIN 4",
+     "playoff_seed": 2,
+     "final_rank": 2,
+     "moves": 14,
+     "trades": 0
+    }
+   ],
+   "games": [
+    {
+     "period": 1,
+     "home": 7,
+     "away": null,
+     "home_pts": 123.22,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 11,
+     "away": 8,
+     "home_pts": 60.66,
+     "away_pts": 105.22,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 3,
+     "away": 5,
+     "home_pts": 115.26,
+     "away_pts": 150.88,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 13,
+     "away": 12,
+     "home_pts": 153.32,
+     "away_pts": 120.74,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 2,
+     "away": 1,
+     "home_pts": 121.68,
+     "away_pts": 90.9,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 4,
+     "away": 9,
+     "home_pts": 123.86,
+     "away_pts": 150.46,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 8,
+     "away": null,
+     "home_pts": 123.68,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 5,
+     "away": 7,
+     "home_pts": 145.66,
+     "away_pts": 117.12,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 12,
+     "away": 11,
+     "home_pts": 129.94,
+     "away_pts": 87.32,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 1,
+     "away": 3,
+     "home_pts": 154.14,
+     "away_pts": 88.1,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 9,
+     "away": 13,
+     "home_pts": 100.52,
+     "away_pts": 146.68,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 4,
+     "away": 2,
+     "home_pts": 105.64,
+     "away_pts": 143.76,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 5,
+     "away": null,
+     "home_pts": 127.22,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 8,
+     "away": 12,
+     "home_pts": 91.72,
+     "away_pts": 176.38,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 7,
+     "away": 1,
+     "home_pts": 55.38,
+     "away_pts": 87.58,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 11,
+     "away": 9,
+     "home_pts": 133.26,
+     "away_pts": 98.96,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 3,
+     "away": 4,
+     "home_pts": 128.0,
+     "away_pts": 154.58,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 13,
+     "away": 2,
+     "home_pts": 130.08,
+     "away_pts": 106.78,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 12,
+     "away": null,
+     "home_pts": 138.58,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 1,
+     "away": 5,
+     "home_pts": 113.3,
+     "away_pts": 123.5,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 9,
+     "away": 8,
+     "home_pts": 100.14,
+     "away_pts": 113.68,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 4,
+     "away": 7,
+     "home_pts": 128.42,
+     "away_pts": 106.28,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 2,
+     "away": 11,
+     "home_pts": 121.5,
+     "away_pts": 99.78,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 13,
+     "away": 3,
+     "home_pts": 128.34,
+     "away_pts": 140.3,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 1,
+     "away": null,
+     "home_pts": 132.56,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 12,
+     "away": 9,
+     "home_pts": 100.34,
+     "away_pts": 108.38,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 5,
+     "away": 4,
+     "home_pts": 122.84,
+     "away_pts": 106.32,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 8,
+     "away": 2,
+     "home_pts": 130.16,
+     "away_pts": 111.56,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 7,
+     "away": 13,
+     "home_pts": 117.06,
+     "away_pts": 142.92,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 11,
+     "away": 3,
+     "home_pts": 125.18,
+     "away_pts": 170.8,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 9,
+     "away": null,
+     "home_pts": 83.42,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 4,
+     "away": 1,
+     "home_pts": 149.26,
+     "away_pts": 146.38,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 2,
+     "away": 12,
+     "home_pts": 106.66,
+     "away_pts": 111.5,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 13,
+     "away": 5,
+     "home_pts": 105.52,
+     "away_pts": 119.4,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 3,
+     "away": 8,
+     "home_pts": 118.1,
+     "away_pts": 152.44,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 11,
+     "away": 7,
+     "home_pts": 101.42,
+     "away_pts": 134.82,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 4,
+     "away": null,
+     "home_pts": 124.24,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 9,
+     "away": 2,
+     "home_pts": 132.96,
+     "away_pts": 104.04,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 1,
+     "away": 13,
+     "home_pts": 133.48,
+     "away_pts": 141.04,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 12,
+     "away": 3,
+     "home_pts": 126.86,
+     "away_pts": 124.1,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 5,
+     "away": 11,
+     "home_pts": 106.52,
+     "away_pts": 60.74,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 8,
+     "away": 7,
+     "home_pts": 107.6,
+     "away_pts": 117.96,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 2,
+     "away": null,
+     "home_pts": 140.62,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 13,
+     "away": 4,
+     "home_pts": 143.56,
+     "away_pts": 124.0,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 3,
+     "away": 9,
+     "home_pts": 134.0,
+     "away_pts": 117.16,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 11,
+     "away": 1,
+     "home_pts": 108.28,
+     "away_pts": 107.78,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 7,
+     "away": 12,
+     "home_pts": 73.04,
+     "away_pts": 122.16,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 8,
+     "away": 5,
+     "home_pts": 85.66,
+     "away_pts": 174.42,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 13,
+     "away": null,
+     "home_pts": 152.98,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 2,
+     "away": 3,
+     "home_pts": 125.14,
+     "away_pts": 112.0,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 4,
+     "away": 11,
+     "home_pts": 111.76,
+     "away_pts": 135.22,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 9,
+     "away": 7,
+     "home_pts": 95.02,
+     "away_pts": 98.5,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 1,
+     "away": 8,
+     "home_pts": 126.0,
+     "away_pts": 91.58,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 12,
+     "away": 5,
+     "home_pts": 147.44,
+     "away_pts": 147.4,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 3,
+     "away": null,
+     "home_pts": 172.24,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 11,
+     "away": 13,
+     "home_pts": 129.52,
+     "away_pts": 128.5,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 7,
+     "away": 2,
+     "home_pts": 94.68,
+     "away_pts": 88.54,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 8,
+     "away": 4,
+     "home_pts": 106.1,
+     "away_pts": 107.48,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 5,
+     "away": 9,
+     "home_pts": 113.3,
+     "away_pts": 99.56,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 12,
+     "away": 1,
+     "home_pts": 107.38,
+     "away_pts": 106.84,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 11,
+     "away": null,
+     "home_pts": 118.64,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 3,
+     "away": 7,
+     "home_pts": 119.48,
+     "away_pts": 131.24,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 13,
+     "away": 8,
+     "home_pts": 154.08,
+     "away_pts": 134.68,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 2,
+     "away": 5,
+     "home_pts": 93.36,
+     "away_pts": 117.68,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 4,
+     "away": 12,
+     "home_pts": 125.96,
+     "away_pts": 140.94,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 9,
+     "away": 1,
+     "home_pts": 140.98,
+     "away_pts": 98.8,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 13,
+     "away": 11,
+     "home_pts": 141.38,
+     "away_pts": 116.96,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 5,
+     "away": 3,
+     "home_pts": 144.42,
+     "away_pts": 80.26,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 12,
+     "away": 8,
+     "home_pts": 147.58,
+     "away_pts": 87.96,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 1,
+     "away": 2,
+     "home_pts": 134.7,
+     "away_pts": 79.88,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 4,
+     "away": 7,
+     "home_pts": 137.4,
+     "away_pts": 105.26,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 1,
+     "away": 5,
+     "home_pts": 126.0,
+     "away_pts": 138.22,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 11,
+     "away": 12,
+     "home_pts": 109.56,
+     "away_pts": 137.04,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 3,
+     "away": 7,
+     "home_pts": 98.7,
+     "away_pts": 128.32,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 13,
+     "away": 9,
+     "home_pts": 154.38,
+     "away_pts": 104.68,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 2,
+     "away": 8,
+     "home_pts": 102.96,
+     "away_pts": 158.54,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 11,
+     "away": null,
+     "home_pts": 126.26,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 12,
+     "away": 5,
+     "home_pts": 107.6,
+     "away_pts": 199.28,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 1,
+     "away": 7,
+     "home_pts": 121.98,
+     "away_pts": 143.22,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 9,
+     "away": 4,
+     "home_pts": 111.72,
+     "away_pts": 132.1,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 8,
+     "away": 3,
+     "home_pts": 111.72,
+     "away_pts": 181.4,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 2,
+     "away": 13,
+     "home_pts": 74.3,
+     "away_pts": 138.5,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 9,
+     "away": null,
+     "home_pts": 131.42,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 4,
+     "away": null,
+     "home_pts": 126.04,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 15,
+     "home": 5,
+     "away": null,
+     "home_pts": 165.08,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 15,
+     "home": 7,
+     "away": 4,
+     "home_pts": 140.5,
+     "away_pts": 139.84,
+     "winner": "HOME",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 15,
+     "home": 12,
+     "away": 8,
+     "home_pts": 146.34,
+     "away_pts": 151.96,
+     "winner": "AWAY",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 15,
+     "home": 13,
+     "away": null,
+     "home_pts": 159.5,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 15,
+     "home": 9,
+     "away": 11,
+     "home_pts": 101.0,
+     "away_pts": 108.94,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 15,
+     "home": 3,
+     "away": 1,
+     "home_pts": 116.52,
+     "away_pts": 129.94,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 15,
+     "home": 2,
+     "away": null,
+     "home_pts": 114.08,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 5,
+     "away": 7,
+     "home_pts": 145.46,
+     "away_pts": 113.14,
+     "winner": "HOME",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 16,
+     "home": 13,
+     "away": 8,
+     "home_pts": 145.88,
+     "away_pts": 143.94,
+     "winner": "HOME",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 16,
+     "home": 12,
+     "away": 4,
+     "home_pts": 153.6,
+     "away_pts": 182.12,
+     "winner": "AWAY",
+     "tier": "WINNERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 11,
+     "away": 1,
+     "home_pts": 87.78,
+     "away_pts": 104.14,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 9,
+     "away": 2,
+     "home_pts": 143.26,
+     "away_pts": 108.94,
+     "winner": "HOME",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 3,
+     "away": null,
+     "home_pts": 129.42,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 5,
+     "away": 13,
+     "home_pts": 132.28,
+     "away_pts": 119.42,
+     "winner": "HOME",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 17,
+     "home": 7,
+     "away": 8,
+     "home_pts": 139.54,
+     "away_pts": 100.32,
+     "winner": "HOME",
+     "tier": "WINNERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 12,
+     "away": 4,
+     "home_pts": 131.7,
+     "away_pts": 166.18,
+     "winner": "AWAY",
+     "tier": "WINNERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 9,
+     "away": 1,
+     "home_pts": 116.14,
+     "away_pts": 126.98,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 11,
+     "away": 3,
+     "home_pts": 157.78,
+     "away_pts": 114.56,
+     "winner": "HOME",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 2,
+     "away": null,
+     "home_pts": 78.2,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    }
+   ],
+   "settings": {
+    "name": "Kuhn and Friends",
+    "size": 11,
+    "regular_season_periods": 14,
+    "playoff_teams": 6
+   },
+   "source": "seasons"
+  },
+  "2025": {
+   "teams": [
+    {
+     "team_id": 1,
+     "name": "A Useless Johnson",
+     "owner_id": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+     "owner": "espn98580191",
+     "owner_name": "Chris Pavone",
+     "co_owners": [],
+     "wins": 9,
+     "losses": 5,
+     "ties": 0,
+     "points_for": 1699.8999999999996,
+     "points_against": 1525.18,
+     "streak": "LOSS 1",
+     "playoff_seed": 3,
+     "final_rank": 6,
+     "moves": 38,
+     "trades": 2
+    },
+    {
+     "team_id": 2,
+     "name": "K-Pop and Lock",
+     "owner_id": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+     "owner": "eyedocjj",
+     "owner_name": "Jordan Jones",
+     "co_owners": [],
+     "wins": 9,
+     "losses": 5,
+     "ties": 0,
+     "points_for": 1550.28,
+     "points_against": 1531.6999999999996,
+     "streak": "WIN 3",
+     "playoff_seed": 4,
+     "final_rank": 5,
+     "moves": 15,
+     "trades": 0
+    },
+    {
+     "team_id": 3,
+     "name": "Spitting away the chase",
+     "owner_id": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+     "owner": "funblood",
+     "owner_name": "john oneill",
+     "co_owners": [],
+     "wins": 7,
+     "losses": 7,
+     "ties": 0,
+     "points_for": 1647.2999999999997,
+     "points_against": 1680.86,
+     "streak": "WIN 1",
+     "playoff_seed": 8,
+     "final_rank": 7,
+     "moves": 18,
+     "trades": 2
+    },
+    {
+     "team_id": 4,
+     "name": "3AM  No Limit",
+     "owner_id": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+     "owner": "espn14211458",
+     "owner_name": "Andrew Paik",
+     "co_owners": [],
+     "wins": 10,
+     "losses": 4,
+     "ties": 0,
+     "points_for": 1773.6999999999998,
+     "points_against": 1692.7,
+     "streak": "WIN 1",
+     "playoff_seed": 2,
+     "final_rank": 1,
+     "moves": 27,
+     "trades": 0
+    },
+    {
+     "team_id": 5,
+     "name": "Saja Boys",
+     "owner_id": "{2DD58181-F630-4730-9581-81F630473005}",
+     "owner": "BobbyeddyB",
+     "owner_name": "Rob Burke",
+     "co_owners": [],
+     "wins": 10,
+     "losses": 4,
+     "ties": 0,
+     "points_for": 1913.26,
+     "points_against": 1598.08,
+     "streak": "WIN 2",
+     "playoff_seed": 1,
+     "final_rank": 3,
+     "moves": 32,
+     "trades": 2
+    },
+    {
+     "team_id": 7,
+     "name": "65 Dolla Make You Holla",
+     "owner_id": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+     "owner": "silverandblack.27",
+     "owner_name": "Nana Owusu",
+     "co_owners": [],
+     "wins": 8,
+     "losses": 6,
+     "ties": 0,
+     "points_for": 1757.3799999999997,
+     "points_against": 1711.8999999999999,
+     "streak": "WIN 2",
+     "playoff_seed": 5,
+     "final_rank": 2,
+     "moves": 19,
+     "trades": 0
+    },
+    {
+     "team_id": 8,
+     "name": "Rectify this",
+     "owner_id": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+     "owner": "CBPainTrain",
+     "owner_name": "Chuck Bernardi",
+     "co_owners": [],
+     "wins": 4,
+     "losses": 10,
+     "ties": 0,
+     "points_for": 1439.18,
+     "points_against": 1686.44,
+     "streak": "LOSS 1",
+     "playoff_seed": 11,
+     "final_rank": 8,
+     "moves": 12,
+     "trades": 1
+    },
+    {
+     "team_id": 9,
+     "name": "State your name",
+     "owner_id": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+     "owner": "espn19238790",
+     "owner_name": "Steve Schiefer",
+     "co_owners": [],
+     "wins": 5,
+     "losses": 9,
+     "ties": 0,
+     "points_for": 1716.3799999999999,
+     "points_against": 1782.0200000000002,
+     "streak": "WIN 2",
+     "playoff_seed": 9,
+     "final_rank": 10,
+     "moves": 8,
+     "trades": 1
+    },
+    {
+     "team_id": 11,
+     "name": "Maple Maulers",
+     "owner_id": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+     "owner": "Rohabhabibo",
+     "owner_name": "Ro Hab",
+     "co_owners": [],
+     "wins": 4,
+     "losses": 10,
+     "ties": 0,
+     "points_for": 1389.38,
+     "points_against": 1736.6599999999996,
+     "streak": "LOSS 7",
+     "playoff_seed": 12,
+     "final_rank": 9,
+     "moves": 15,
+     "trades": 0
+    },
+    {
+     "team_id": 12,
+     "name": "Micahroni and Cheese",
+     "owner_id": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+     "owner": "RPT0777",
+     "owner_name": "Ryan Tetting",
+     "co_owners": [],
+     "wins": 7,
+     "losses": 7,
+     "ties": 0,
+     "points_for": 1696.0599999999997,
+     "points_against": 1662.6,
+     "streak": "LOSS 2",
+     "playoff_seed": 7,
+     "final_rank": 12,
+     "moves": 20,
+     "trades": 0
+    },
+    {
+     "team_id": 13,
+     "name": "Ugh...Yeah...What...Football!",
+     "owner_id": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+     "owner": "kdoggs80",
+     "owner_name": "Evan Kuhn",
+     "co_owners": [],
+     "wins": 4,
+     "losses": 10,
+     "ties": 0,
+     "points_for": 1643.6800000000003,
+     "points_against": 1677.58,
+     "streak": "LOSS 5",
+     "playoff_seed": 10,
+     "final_rank": 11,
+     "moves": 21,
+     "trades": 1
+    },
+    {
+     "team_id": 14,
+     "name": "Paul's Perfect Team",
+     "owner_id": "{E337209E-F336-4F94-9FFF-56759710208D}",
+     "owner": "ESPNFAN25233150",
+     "owner_name": "Paul Bastermajian",
+     "co_owners": [],
+     "wins": 7,
+     "losses": 7,
+     "ties": 0,
+     "points_for": 1719.76,
+     "points_against": 1660.54,
+     "streak": "LOSS 2",
+     "playoff_seed": 6,
+     "final_rank": 4,
+     "moves": 9,
+     "trades": 1
+    }
+   ],
+   "games": [
+    {
+     "period": 1,
+     "home": 3,
+     "away": 8,
+     "home_pts": 107.28,
+     "away_pts": 98.3,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 14,
+     "away": 13,
+     "home_pts": 107.62,
+     "away_pts": 118.96,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 1,
+     "away": 9,
+     "home_pts": 112.18,
+     "away_pts": 89.1,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 4,
+     "away": 7,
+     "home_pts": 116.12,
+     "away_pts": 109.42,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 12,
+     "away": 11,
+     "home_pts": 101.72,
+     "away_pts": 122.82,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 2,
+     "away": 5,
+     "home_pts": 134.02,
+     "away_pts": 133.06,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 8,
+     "away": 13,
+     "home_pts": 67.48,
+     "away_pts": 133.1,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 9,
+     "away": 3,
+     "home_pts": 135.06,
+     "away_pts": 172.9,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 7,
+     "away": 14,
+     "home_pts": 119.58,
+     "away_pts": 158.68,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 11,
+     "away": 1,
+     "home_pts": 107.1,
+     "away_pts": 105.24,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 5,
+     "away": 4,
+     "home_pts": 118.22,
+     "away_pts": 119.7,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 2,
+     "away": 12,
+     "home_pts": 73.74,
+     "away_pts": 130.54,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 9,
+     "away": 8,
+     "home_pts": 141.58,
+     "away_pts": 142.02,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 13,
+     "away": 7,
+     "home_pts": 147.92,
+     "away_pts": 98.52,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 3,
+     "away": 11,
+     "home_pts": 88.82,
+     "away_pts": 73.36,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 14,
+     "away": 5,
+     "home_pts": 130.56,
+     "away_pts": 141.52,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 1,
+     "away": 2,
+     "home_pts": 128.94,
+     "away_pts": 85.28,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 4,
+     "away": 12,
+     "home_pts": 149.42,
+     "away_pts": 123.34,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 8,
+     "away": 7,
+     "home_pts": 135.48,
+     "away_pts": 180.68,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 11,
+     "away": 9,
+     "home_pts": 100.0,
+     "away_pts": 121.32,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 5,
+     "away": 13,
+     "home_pts": 131.56,
+     "away_pts": 120.48,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 2,
+     "away": 3,
+     "home_pts": 95.92,
+     "away_pts": 126.46,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 12,
+     "away": 14,
+     "home_pts": 130.88,
+     "away_pts": 141.3,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 4,
+     "away": 1,
+     "home_pts": 138.82,
+     "away_pts": 116.5,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 11,
+     "away": 8,
+     "home_pts": 106.3,
+     "away_pts": 106.02,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 7,
+     "away": 5,
+     "home_pts": 128.96,
+     "away_pts": 118.52,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 9,
+     "away": 2,
+     "home_pts": 119.42,
+     "away_pts": 121.32,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 13,
+     "away": 12,
+     "home_pts": 132.38,
+     "away_pts": 150.88,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 3,
+     "away": 4,
+     "home_pts": 128.52,
+     "away_pts": 138.22,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 14,
+     "away": 1,
+     "home_pts": 128.14,
+     "away_pts": 105.6,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 8,
+     "away": 5,
+     "home_pts": 100.38,
+     "away_pts": 134.7,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 2,
+     "away": 11,
+     "home_pts": 126.46,
+     "away_pts": 69.76,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 12,
+     "away": 7,
+     "home_pts": 122.44,
+     "away_pts": 86.54,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 4,
+     "away": 9,
+     "home_pts": 128.74,
+     "away_pts": 107.62,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 1,
+     "away": 13,
+     "home_pts": 151.66,
+     "away_pts": 116.2,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 14,
+     "away": 3,
+     "home_pts": 117.68,
+     "away_pts": 122.24,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 2,
+     "away": 8,
+     "home_pts": 87.62,
+     "away_pts": 83.28,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 5,
+     "away": 12,
+     "home_pts": 123.44,
+     "away_pts": 110.96,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 11,
+     "away": 4,
+     "home_pts": 165.06,
+     "away_pts": 138.64,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 7,
+     "away": 1,
+     "home_pts": 112.26,
+     "away_pts": 134.04,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 9,
+     "away": 14,
+     "home_pts": 115.24,
+     "away_pts": 114.14,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 13,
+     "away": 3,
+     "home_pts": 122.52,
+     "away_pts": 126.42,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 8,
+     "away": 12,
+     "home_pts": 101.8,
+     "away_pts": 120.22,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 4,
+     "away": 2,
+     "home_pts": 116.18,
+     "away_pts": 148.22,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 1,
+     "away": 5,
+     "home_pts": 111.36,
+     "away_pts": 154.32,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 14,
+     "away": 11,
+     "home_pts": 133.86,
+     "away_pts": 118.98,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 3,
+     "away": 7,
+     "home_pts": 119.28,
+     "away_pts": 131.1,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 13,
+     "away": 9,
+     "home_pts": 93.88,
+     "away_pts": 111.52,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 4,
+     "away": 8,
+     "home_pts": 127.56,
+     "away_pts": 130.48,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 12,
+     "away": 1,
+     "home_pts": 96.3,
+     "away_pts": 167.6,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 2,
+     "away": 14,
+     "home_pts": 114.34,
+     "away_pts": 119.8,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 5,
+     "away": 3,
+     "home_pts": 148.42,
+     "away_pts": 98.2,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 11,
+     "away": 13,
+     "home_pts": 95.02,
+     "away_pts": 129.36,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 7,
+     "away": 9,
+     "home_pts": 166.04,
+     "away_pts": 112.16,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 8,
+     "away": 1,
+     "home_pts": 90.3,
+     "away_pts": 113.32,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 14,
+     "away": 4,
+     "home_pts": 111.82,
+     "away_pts": 128.0,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 3,
+     "away": 12,
+     "home_pts": 113.52,
+     "away_pts": 148.94,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 13,
+     "away": 2,
+     "home_pts": 108.24,
+     "away_pts": 137.18,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 9,
+     "away": 5,
+     "home_pts": 131.8,
+     "away_pts": 164.14,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 7,
+     "away": 11,
+     "home_pts": 119.1,
+     "away_pts": 87.6,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 14,
+     "away": 8,
+     "home_pts": 111.44,
+     "away_pts": 75.72,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 1,
+     "away": 3,
+     "home_pts": 119.6,
+     "away_pts": 107.52,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 4,
+     "away": 13,
+     "home_pts": 103.24,
+     "away_pts": 80.12,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 12,
+     "away": 9,
+     "home_pts": 137.34,
+     "away_pts": 130.8,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 2,
+     "away": 7,
+     "home_pts": 89.1,
+     "away_pts": 107.0,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 5,
+     "away": 11,
+     "home_pts": 179.58,
+     "away_pts": 62.8,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 8,
+     "away": 3,
+     "home_pts": 99.02,
+     "away_pts": 98.04,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 13,
+     "away": 14,
+     "home_pts": 114.52,
+     "away_pts": 142.38,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 9,
+     "away": 1,
+     "home_pts": 112.46,
+     "away_pts": 127.66,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 7,
+     "away": 4,
+     "home_pts": 126.32,
+     "away_pts": 128.56,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 11,
+     "away": 12,
+     "home_pts": 94.16,
+     "away_pts": 127.36,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 5,
+     "away": 2,
+     "home_pts": 103.62,
+     "away_pts": 132.08,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 13,
+     "away": 8,
+     "home_pts": 90.54,
+     "away_pts": 105.76,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 3,
+     "away": 9,
+     "home_pts": 98.52,
+     "away_pts": 154.24,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 14,
+     "away": 7,
+     "home_pts": 106.54,
+     "away_pts": 123.52,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 1,
+     "away": 11,
+     "home_pts": 119.6,
+     "away_pts": 87.94,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 4,
+     "away": 5,
+     "home_pts": 120.98,
+     "away_pts": 130.72,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 12,
+     "away": 2,
+     "home_pts": 98.8,
+     "away_pts": 105.56,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 8,
+     "away": 9,
+     "home_pts": 103.14,
+     "away_pts": 134.06,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 7,
+     "away": 13,
+     "home_pts": 148.34,
+     "away_pts": 135.46,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 11,
+     "away": 3,
+     "home_pts": 98.48,
+     "away_pts": 139.58,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 5,
+     "away": 14,
+     "home_pts": 131.44,
+     "away_pts": 95.8,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 2,
+     "away": 1,
+     "home_pts": 99.44,
+     "away_pts": 86.6,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 12,
+     "away": 4,
+     "home_pts": 96.34,
+     "away_pts": 119.52,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 15,
+     "home": 5,
+     "away": null,
+     "home_pts": 108.2,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 15,
+     "home": 2,
+     "away": 7,
+     "home_pts": 123.74,
+     "away_pts": 136.12,
+     "winner": "AWAY",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 15,
+     "home": 1,
+     "away": 14,
+     "home_pts": 164.1,
+     "away_pts": 170.46,
+     "winner": "AWAY",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 15,
+     "home": 4,
+     "away": null,
+     "home_pts": 89.8,
+     "away_pts": null,
+     "winner": "UNDECIDED",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 15,
+     "home": 12,
+     "away": 3,
+     "home_pts": 81.96,
+     "away_pts": 114.28,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 15,
+     "home": 9,
+     "away": 13,
+     "home_pts": 159.42,
+     "away_pts": 87.3,
+     "winner": "HOME",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 15,
+     "home": 8,
+     "away": 11,
+     "home_pts": 170.6,
+     "away_pts": 118.28,
+     "winner": "HOME",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 5,
+     "away": 7,
+     "home_pts": 108.0,
+     "away_pts": 130.88,
+     "winner": "AWAY",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 16,
+     "home": 4,
+     "away": 14,
+     "home_pts": 123.9,
+     "away_pts": 103.62,
+     "winner": "HOME",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 16,
+     "home": 1,
+     "away": 2,
+     "home_pts": 147.5,
+     "away_pts": 112.72,
+     "winner": "HOME",
+     "tier": "WINNERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 3,
+     "away": 9,
+     "home_pts": 115.8,
+     "away_pts": 113.96,
+     "winner": "HOME",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 12,
+     "away": 8,
+     "home_pts": 91.58,
+     "away_pts": 134.8,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 13,
+     "away": 11,
+     "home_pts": 110.24,
+     "away_pts": 124.48,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 4,
+     "away": 7,
+     "home_pts": 151.84,
+     "away_pts": 95.26,
+     "winner": "HOME",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 17,
+     "home": 5,
+     "away": 14,
+     "home_pts": 107.4,
+     "away_pts": 98.72,
+     "winner": "HOME",
+     "tier": "WINNERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 1,
+     "away": 2,
+     "home_pts": 124.5,
+     "away_pts": 146.78,
+     "winner": "AWAY",
+     "tier": "WINNERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 3,
+     "away": 8,
+     "home_pts": 125.74,
+     "away_pts": 107.9,
+     "winner": "HOME",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 9,
+     "away": 11,
+     "home_pts": 91.28,
+     "away_pts": 112.98,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 12,
+     "away": 13,
+     "home_pts": 87.88,
+     "away_pts": 106.94,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    }
+   ],
+   "settings": {
+    "name": "Kuhn and Friends",
+    "size": 12,
+    "regular_season_periods": 14,
+    "playoff_teams": 6
+   },
+   "source": "seasons"
+  },
+  "2026": {
+   "teams": [
+    {
+     "team_id": 1,
+     "name": "I Dowdle win",
+     "owner_id": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+     "owner": "espn98580191",
+     "owner_name": "Chris Pavone",
+     "co_owners": [],
+     "wins": 3,
+     "losses": 10,
+     "ties": 0,
+     "points_for": 1535.9399999999998,
+     "points_against": 1737.7,
+     "streak": "LOSS 1",
+     "playoff_seed": 10,
+     "final_rank": 0,
+     "moves": 22,
+     "trades": 0
+    },
+    {
+     "team_id": 2,
+     "name": "Flex Luther",
+     "owner_id": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+     "owner": "eyedocjj",
+     "owner_name": "Jordan Jones",
+     "co_owners": [],
+     "wins": 7,
+     "losses": 6,
+     "ties": 0,
+     "points_for": 1303.8400000000004,
+     "points_against": 1423.4600000000003,
+     "streak": "WIN 1",
+     "playoff_seed": 8,
+     "final_rank": 0,
+     "moves": 14,
+     "trades": 0
+    },
+    {
+     "team_id": 3,
+     "name": "This isnt the year!",
+     "owner_id": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+     "owner": "funblood",
+     "owner_name": "john oneill",
+     "co_owners": [],
+     "wins": 4,
+     "losses": 9,
+     "ties": 0,
+     "points_for": 1391.9599999999998,
+     "points_against": 1540.1200000000001,
+     "streak": "LOSS 2",
+     "playoff_seed": 9,
+     "final_rank": 0,
+     "moves": 17,
+     "trades": 0
+    },
+    {
+     "team_id": 4,
+     "name": "3AM  No Limit",
+     "owner_id": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+     "owner": "espn14211458",
+     "owner_name": "Andrew Paik",
+     "co_owners": [],
+     "wins": 9,
+     "losses": 4,
+     "ties": 0,
+     "points_for": 1696.2199999999998,
+     "points_against": 1479.14,
+     "streak": "LOSS 2",
+     "playoff_seed": 3,
+     "final_rank": 0,
+     "moves": 13,
+     "trades": 0
+    },
+    {
+     "team_id": 5,
+     "name": "Glass Joe",
+     "owner_id": "{2DD58181-F630-4730-9581-81F630473005}",
+     "owner": "BobbyeddyB",
+     "owner_name": "Rob Burke",
+     "co_owners": [],
+     "wins": 10,
+     "losses": 3,
+     "ties": 0,
+     "points_for": 1653.3600000000001,
+     "points_against": 1528.7000000000003,
+     "streak": "WIN 8",
+     "playoff_seed": 1,
+     "final_rank": 0,
+     "moves": 22,
+     "trades": 0
+    },
+    {
+     "team_id": 7,
+     "name": "CMC Music Factory",
+     "owner_id": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+     "owner": "silverandblack.27",
+     "owner_name": "Nana Owusu",
+     "co_owners": [],
+     "wins": 9,
+     "losses": 4,
+     "ties": 0,
+     "points_for": 1835.02,
+     "points_against": 1620.6000000000001,
+     "streak": "LOSS 1",
+     "playoff_seed": 2,
+     "final_rank": 0,
+     "moves": 13,
+     "trades": 0
+    },
+    {
+     "team_id": 8,
+     "name": "Gridiron of Grayskull",
+     "owner_id": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+     "owner": "CBPainTrain",
+     "owner_name": "Chuck Bernardi",
+     "co_owners": [],
+     "wins": 1,
+     "losses": 12,
+     "ties": 0,
+     "points_for": 1276.6999999999998,
+     "points_against": 1724.86,
+     "streak": "LOSS 1",
+     "playoff_seed": 12,
+     "final_rank": 0,
+     "moves": 14,
+     "trades": 0
+    },
+    {
+     "team_id": 9,
+     "name": "Sack me sideways",
+     "owner_id": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+     "owner": "espn19238790",
+     "owner_name": "Steve Schiefer",
+     "co_owners": [],
+     "wins": 7,
+     "losses": 6,
+     "ties": 0,
+     "points_for": 1491.3200000000004,
+     "points_against": 1467.58,
+     "streak": "WIN 1",
+     "playoff_seed": 7,
+     "final_rank": 0,
+     "moves": 14,
+     "trades": 1
+    },
+    {
+     "team_id": 11,
+     "name": "Maple Maulers",
+     "owner_id": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+     "owner": "Rohabhabibo",
+     "owner_name": "Ro Hab",
+     "co_owners": [
+      "ESPNfan4701434352"
+     ],
+     "wins": 3,
+     "losses": 10,
+     "ties": 0,
+     "points_for": 1283.9600000000003,
+     "points_against": 1573.66,
+     "streak": "WIN 1",
+     "playoff_seed": 11,
+     "final_rank": 0,
+     "moves": 10,
+     "trades": 0
+    },
+    {
+     "team_id": 12,
+     "name": "Empty Nesters",
+     "owner_id": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+     "owner": "RPT0777",
+     "owner_name": "Ryan Tetting",
+     "co_owners": [],
+     "wins": 9,
+     "losses": 4,
+     "ties": 0,
+     "points_for": 1589.0199999999998,
+     "points_against": 1532.7000000000003,
+     "streak": "LOSS 1",
+     "playoff_seed": 4,
+     "final_rank": 0,
+     "moves": 24,
+     "trades": 0
+    },
+    {
+     "team_id": 13,
+     "name": "Ugh...Yeah...What...Football!",
+     "owner_id": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+     "owner": "kdoggs80",
+     "owner_name": "Evan Kuhn",
+     "co_owners": [],
+     "wins": 8,
+     "losses": 5,
+     "ties": 0,
+     "points_for": 1883.4599999999998,
+     "points_against": 1456.56,
+     "streak": "WIN 1",
+     "playoff_seed": 5,
+     "final_rank": 0,
+     "moves": 11,
+     "trades": 1
+    },
+    {
+     "team_id": 14,
+     "name": "Paul's Perfect Team",
+     "owner_id": "{E337209E-F336-4F94-9FFF-56759710208D}",
+     "owner": "ESPNFAN25233150",
+     "owner_name": "Paul Bastermajian",
+     "co_owners": [],
+     "wins": 8,
+     "losses": 5,
+     "ties": 0,
+     "points_for": 1584.7800000000002,
+     "points_against": 1440.4999999999998,
+     "streak": "WIN 5",
+     "playoff_seed": 6,
+     "final_rank": 0,
+     "moves": 9,
+     "trades": 0
+    }
+   ],
+   "games": [
+    {
+     "period": 1,
+     "home": 3,
+     "away": 8,
+     "home_pts": 128.36,
+     "away_pts": 99.46,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 14,
+     "away": 13,
+     "home_pts": 118.3,
+     "away_pts": 169.26,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 1,
+     "away": 9,
+     "home_pts": 144.1,
+     "away_pts": 176.62,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 4,
+     "away": 7,
+     "home_pts": 112.32,
+     "away_pts": 89.0,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 12,
+     "away": 11,
+     "home_pts": 157.8,
+     "away_pts": 114.46,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 1,
+     "home": 2,
+     "away": 5,
+     "home_pts": 140.16,
+     "away_pts": 66.86,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 8,
+     "away": 13,
+     "home_pts": 91.82,
+     "away_pts": 206.32,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 9,
+     "away": 3,
+     "home_pts": 91.96,
+     "away_pts": 114.64,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 7,
+     "away": 14,
+     "home_pts": 108.96,
+     "away_pts": 186.88,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 11,
+     "away": 1,
+     "home_pts": 92.4,
+     "away_pts": 133.68,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 5,
+     "away": 4,
+     "home_pts": 108.68,
+     "away_pts": 103.32,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 2,
+     "home": 2,
+     "away": 12,
+     "home_pts": 78.88,
+     "away_pts": 96.06,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 9,
+     "away": 8,
+     "home_pts": 101.02,
+     "away_pts": 76.02,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 13,
+     "away": 7,
+     "home_pts": 128.22,
+     "away_pts": 136.34,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 3,
+     "away": 11,
+     "home_pts": 110.68,
+     "away_pts": 87.54,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 14,
+     "away": 5,
+     "home_pts": 128.98,
+     "away_pts": 148.08,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 1,
+     "away": 2,
+     "home_pts": 128.56,
+     "away_pts": 138.84,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 3,
+     "home": 4,
+     "away": 12,
+     "home_pts": 160.5,
+     "away_pts": 104.58,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 8,
+     "away": 7,
+     "home_pts": 120.18,
+     "away_pts": 173.7,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 11,
+     "away": 9,
+     "home_pts": 103.68,
+     "away_pts": 145.66,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 5,
+     "away": 13,
+     "home_pts": 88.92,
+     "away_pts": 161.22,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 2,
+     "away": 3,
+     "home_pts": 124.36,
+     "away_pts": 107.28,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 12,
+     "away": 14,
+     "home_pts": 91.48,
+     "away_pts": 90.32,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 4,
+     "home": 4,
+     "away": 1,
+     "home_pts": 155.54,
+     "away_pts": 107.18,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 11,
+     "away": 8,
+     "home_pts": 131.28,
+     "away_pts": 91.58,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 7,
+     "away": 5,
+     "home_pts": 200.52,
+     "away_pts": 150.2,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 9,
+     "away": 2,
+     "home_pts": 87.2,
+     "away_pts": 91.34,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 13,
+     "away": 12,
+     "home_pts": 118.3,
+     "away_pts": 177.54,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 3,
+     "away": 4,
+     "home_pts": 120.16,
+     "away_pts": 140.16,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 5,
+     "home": 14,
+     "away": 1,
+     "home_pts": 126.46,
+     "away_pts": 114.82,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 8,
+     "away": 5,
+     "home_pts": 96.34,
+     "away_pts": 117.78,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 2,
+     "away": 11,
+     "home_pts": 91.96,
+     "away_pts": 85.92,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 12,
+     "away": 7,
+     "home_pts": 152.24,
+     "away_pts": 114.48,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 4,
+     "away": 9,
+     "home_pts": 112.9,
+     "away_pts": 84.94,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 1,
+     "away": 13,
+     "home_pts": 94.22,
+     "away_pts": 136.9,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 6,
+     "home": 14,
+     "away": 3,
+     "home_pts": 100.76,
+     "away_pts": 75.4,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 2,
+     "away": 8,
+     "home_pts": 119.98,
+     "away_pts": 85.46,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 5,
+     "away": 12,
+     "home_pts": 135.98,
+     "away_pts": 90.5,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 11,
+     "away": 4,
+     "home_pts": 117.08,
+     "away_pts": 132.24,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 7,
+     "away": 1,
+     "home_pts": 147.0,
+     "away_pts": 132.12,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 9,
+     "away": 14,
+     "home_pts": 119.12,
+     "away_pts": 105.92,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 7,
+     "home": 13,
+     "away": 3,
+     "home_pts": 113.2,
+     "away_pts": 79.3,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 8,
+     "away": 12,
+     "home_pts": 88.08,
+     "away_pts": 123.9,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 4,
+     "away": 2,
+     "home_pts": 119.46,
+     "away_pts": 63.26,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 1,
+     "away": 5,
+     "home_pts": 124.94,
+     "away_pts": 179.98,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 14,
+     "away": 11,
+     "home_pts": 76.5,
+     "away_pts": 94.98,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 3,
+     "away": 7,
+     "home_pts": 113.88,
+     "away_pts": 126.5,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 8,
+     "home": 13,
+     "away": 9,
+     "home_pts": 135.36,
+     "away_pts": 140.4,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 4,
+     "away": 8,
+     "home_pts": 116.96,
+     "away_pts": 104.06,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 12,
+     "away": 1,
+     "home_pts": 120.98,
+     "away_pts": 96.8,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 2,
+     "away": 14,
+     "home_pts": 102.08,
+     "away_pts": 119.48,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 5,
+     "away": 3,
+     "home_pts": 169.74,
+     "away_pts": 105.24,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 11,
+     "away": 13,
+     "home_pts": 78.48,
+     "away_pts": 142.86,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 9,
+     "home": 7,
+     "away": 9,
+     "home_pts": 153.6,
+     "away_pts": 90.14,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 8,
+     "away": 1,
+     "home_pts": 98.0,
+     "away_pts": 116.82,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 14,
+     "away": 4,
+     "home_pts": 140.36,
+     "away_pts": 124.52,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 3,
+     "away": 12,
+     "home_pts": 148.66,
+     "away_pts": 154.08,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 13,
+     "away": 2,
+     "home_pts": 181.54,
+     "away_pts": 85.92,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 9,
+     "away": 5,
+     "home_pts": 94.2,
+     "away_pts": 134.46,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 10,
+     "home": 7,
+     "away": 11,
+     "home_pts": 176.46,
+     "away_pts": 72.06,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 14,
+     "away": 8,
+     "home_pts": 135.86,
+     "away_pts": 85.04,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 1,
+     "away": 3,
+     "home_pts": 112.66,
+     "away_pts": 134.76,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 4,
+     "away": 13,
+     "home_pts": 124.92,
+     "away_pts": 120.56,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 12,
+     "away": 9,
+     "home_pts": 86.04,
+     "away_pts": 154.36,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 2,
+     "away": 7,
+     "home_pts": 102.94,
+     "away_pts": 142.7,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 11,
+     "home": 5,
+     "away": 11,
+     "home_pts": 108.7,
+     "away_pts": 85.5,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 8,
+     "away": 3,
+     "home_pts": 143.8,
+     "away_pts": 94.1,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 13,
+     "away": 14,
+     "home_pts": 110.94,
+     "away_pts": 143.54,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 9,
+     "away": 1,
+     "home_pts": 129.8,
+     "away_pts": 150.02,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 7,
+     "away": 4,
+     "home_pts": 169.94,
+     "away_pts": 148.0,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 11,
+     "away": 12,
+     "home_pts": 120.16,
+     "away_pts": 125.52,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 12,
+     "home": 5,
+     "away": 2,
+     "home_pts": 94.64,
+     "away_pts": 52.4,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 13,
+     "away": 8,
+     "home_pts": 158.78,
+     "away_pts": 96.86,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 3,
+     "away": 9,
+     "home_pts": 59.5,
+     "away_pts": 75.9,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 14,
+     "away": 7,
+     "home_pts": 111.42,
+     "away_pts": 95.82,
+     "winner": "HOME",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 1,
+     "away": 11,
+     "home_pts": 80.02,
+     "away_pts": 100.42,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 4,
+     "away": 5,
+     "home_pts": 145.38,
+     "away_pts": 149.34,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 13,
+     "home": 12,
+     "away": 2,
+     "home_pts": 108.3,
+     "away_pts": 111.72,
+     "winner": "AWAY",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 8,
+     "away": 9,
+     "home_pts": 0.0,
+     "away_pts": 0.0,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 7,
+     "away": 13,
+     "home_pts": 0.0,
+     "away_pts": 0.0,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 11,
+     "away": 3,
+     "home_pts": 0.0,
+     "away_pts": 0.0,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 5,
+     "away": 14,
+     "home_pts": 0.0,
+     "away_pts": 0.0,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 2,
+     "away": 1,
+     "home_pts": 0.0,
+     "away_pts": 0.0,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    },
+    {
+     "period": 14,
+     "home": 12,
+     "away": 4,
+     "home_pts": 0.0,
+     "away_pts": 0.0,
+     "winner": "UNDECIDED",
+     "tier": "NONE"
+    }
+   ],
+   "settings": {
+    "name": "Kuhn and Friends",
+    "size": 12,
+    "regular_season_periods": 14,
+    "playoff_teams": 6
+   },
+   "source": "seasons"
+  }
+ }
+}

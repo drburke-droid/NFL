@@ -1,5 +1,6 @@
 {
  "seasons": [
+  2022,
   2023,
   2024,
   2025,
@@ -7,41 +8,41 @@
  ],
  "owners": [
   {
-   "owner": "BobbyeddyB",
-   "name": "BobbyeddyB",
-   "seasons": 4,
-   "w": 38,
-   "l": 15,
+   "owner": "{2DD58181-F630-4730-9581-81F630473005}",
+   "name": "Rob Burke",
+   "seasons": 5,
+   "w": 48,
+   "l": 20,
    "t": 0,
-   "pct": 0.717,
-   "pf": 7066.9,
-   "pa": 6084.4,
-   "pf_per_game": 133.34,
-   "pa_per_game": 114.8,
-   "allplay_pct": 0.668,
-   "luck_wins": 2.6,
-   "playoffs": 3,
+   "pct": 0.706,
+   "pf": 9025.0,
+   "pa": 7924.3,
+   "pf_per_game": 132.72,
+   "pa_per_game": 116.53,
+   "allplay_pct": 0.683,
+   "luck_wins": 1.6,
+   "playoffs": 4,
    "po_w": 2,
-   "po_l": 2,
+   "po_l": 3,
    "titles": 1,
    "runner_up": 0,
    "last": 0,
-   "reg_first": 2,
-   "avg_finish": 3.0
+   "reg_first": 3,
+   "avg_finish": 3.5
   },
   {
-   "owner": "RPT0777",
-   "name": "RPT0777",
-   "seasons": 4,
-   "w": 36,
-   "l": 17,
+   "owner": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "name": "Ryan Tetting",
+   "seasons": 5,
+   "w": 41,
+   "l": 27,
    "t": 0,
-   "pct": 0.679,
-   "pf": 6509.8,
-   "pa": 6232.1,
-   "pf_per_game": 122.83,
-   "pa_per_game": 117.59,
-   "allplay_pct": 0.531,
+   "pct": 0.603,
+   "pf": 8012.0,
+   "pa": 7859.8,
+   "pf_per_game": 117.82,
+   "pa_per_game": 115.59,
+   "allplay_pct": 0.489,
    "luck_wins": 7.8,
    "playoffs": 2,
    "po_w": 3,
@@ -50,25 +51,25 @@
    "runner_up": 0,
    "last": 1,
    "reg_first": 0,
-   "avg_finish": 6.33
+   "avg_finish": 7.5
   },
   {
-   "owner": "espn14211458",
-   "name": "espn14211458",
-   "seasons": 4,
-   "w": 31,
-   "l": 21,
+   "owner": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "name": "Andrew Paik",
+   "seasons": 5,
+   "w": 40,
+   "l": 27,
    "t": 0,
-   "pct": 0.596,
-   "pf": 6360.1,
-   "pa": 6214.9,
-   "pf_per_game": 122.31,
-   "pa_per_game": 119.52,
-   "allplay_pct": 0.566,
-   "luck_wins": 1.6,
-   "playoffs": 2,
+   "pct": 0.597,
+   "pf": 8239.4,
+   "pa": 7951.6,
+   "pf_per_game": 122.98,
+   "pa_per_game": 118.68,
+   "allplay_pct": 0.575,
+   "luck_wins": 1.5,
+   "playoffs": 3,
    "po_w": 2,
-   "po_l": 1,
+   "po_l": 2,
    "titles": 1,
    "runner_up": 0,
    "last": 1,
@@ -76,42 +77,42 @@
    "avg_finish": 6.0
   },
   {
-   "owner": "ESPNFAN25233150",
-   "name": "ESPNFAN25233150",
-   "seasons": 3,
-   "w": 25,
-   "l": 15,
+   "owner": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "name": "Steve Schiefer",
+   "seasons": 5,
+   "w": 32,
+   "l": 35,
    "t": 0,
-   "pct": 0.625,
-   "pf": 4917.9,
-   "pa": 4564.5,
-   "pf_per_game": 122.95,
-   "pa_per_game": 114.11,
-   "allplay_pct": 0.568,
-   "luck_wins": 2.3,
-   "playoffs": 2,
-   "po_w": 1,
-   "po_l": 2,
-   "titles": 0,
+   "pct": 0.478,
+   "pf": 7938.4,
+   "pa": 7802.4,
+   "pf_per_game": 118.48,
+   "pa_per_game": 116.45,
+   "allplay_pct": 0.489,
+   "luck_wins": -0.7,
+   "playoffs": 1,
+   "po_w": 2,
+   "po_l": 0,
+   "titles": 1,
    "runner_up": 0,
    "last": 0,
-   "reg_first": 1,
-   "avg_finish": 4.0
+   "reg_first": 0,
+   "avg_finish": 7.0
   },
   {
-   "owner": "kdoggs80",
-   "name": "kdoggs80",
-   "seasons": 4,
-   "w": 30,
-   "l": 23,
+   "owner": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "name": "Evan Kuhn",
+   "seasons": 5,
+   "w": 37,
+   "l": 31,
    "t": 0,
-   "pct": 0.566,
-   "pf": 7020.4,
-   "pa": 6286.2,
-   "pf_per_game": 132.46,
-   "pa_per_game": 118.61,
-   "allplay_pct": 0.675,
-   "luck_wins": -5.8,
+   "pct": 0.544,
+   "pf": 8686.2,
+   "pa": 8083.2,
+   "pf_per_game": 127.74,
+   "pa_per_game": 118.87,
+   "allplay_pct": 0.623,
+   "luck_wins": -5.4,
    "playoffs": 2,
    "po_w": 1,
    "po_l": 2,
@@ -119,114 +120,160 @@
    "runner_up": 1,
    "last": 0,
    "reg_first": 0,
-   "avg_finish": 5.33
+   "avg_finish": 6.25
   },
   {
-   "owner": "silverandblack.27",
-   "name": "silverandblack.27",
+   "owner": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "name": "Nana Owusu",
+   "seasons": 5,
+   "w": 36,
+   "l": 32,
+   "t": 0,
+   "pct": 0.529,
+   "pf": 8257.3,
+   "pa": 8144.6,
+   "pf_per_game": 121.43,
+   "pa_per_game": 119.77,
+   "allplay_pct": 0.548,
+   "luck_wins": -1.3,
+   "playoffs": 3,
+   "po_w": 4,
+   "po_l": 3,
+   "titles": 0,
+   "runner_up": 1,
+   "last": 0,
+   "reg_first": 0,
+   "avg_finish": 3.75
+  },
+  {
+   "owner": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "name": "Paul Bastermajian",
    "seasons": 4,
    "w": 29,
-   "l": 24,
+   "l": 26,
    "t": 0,
-   "pct": 0.547,
-   "pf": 6441.0,
-   "pa": 6398.0,
-   "pf_per_game": 121.53,
-   "pa_per_game": 120.72,
-   "allplay_pct": 0.531,
-   "luck_wins": 0.8,
+   "pct": 0.527,
+   "pf": 6416.8,
+   "pa": 6340.3,
+   "pf_per_game": 116.67,
+   "pa_per_game": 115.28,
+   "allplay_pct": 0.507,
+   "luck_wins": 1.1,
+   "playoffs": 2,
+   "po_w": 1,
+   "po_l": 2,
+   "titles": 0,
+   "runner_up": 0,
+   "last": 0,
+   "reg_first": 1,
+   "avg_finish": 5.0
+  },
+  {
+   "owner": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "name": "john oneill",
+   "seasons": 5,
+   "w": 32,
+   "l": 36,
+   "t": 0,
+   "pct": 0.471,
+   "pf": 7846.5,
+   "pa": 8086.2,
+   "pf_per_game": 115.39,
+   "pa_per_game": 118.91,
+   "allplay_pct": 0.46,
+   "luck_wins": 0.7,
    "playoffs": 2,
    "po_w": 3,
    "po_l": 2,
    "titles": 0,
    "runner_up": 1,
    "last": 0,
-   "reg_first": 1,
-   "avg_finish": 4.0
+   "reg_first": 0,
+   "avg_finish": 5.75
   },
   {
-   "owner": "funblood",
-   "name": "funblood",
-   "seasons": 4,
-   "w": 24,
-   "l": 29,
+   "owner": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "name": "Jordan Jones",
+   "seasons": 5,
+   "w": 30,
+   "l": 38,
    "t": 0,
-   "pct": 0.453,
-   "pf": 6289.6,
-   "pa": 6489.5,
-   "pf_per_game": 118.67,
-   "pa_per_game": 122.44,
-   "allplay_pct": 0.487,
-   "luck_wins": -1.8,
+   "pct": 0.441,
+   "pf": 7392.6,
+   "pa": 7799.1,
+   "pf_per_game": 108.71,
+   "pa_per_game": 114.69,
+   "allplay_pct": 0.409,
+   "luck_wins": 2.2,
    "playoffs": 1,
-   "po_w": 2,
+   "po_w": 0,
    "po_l": 1,
+   "titles": 0,
+   "runner_up": 0,
+   "last": 2,
+   "reg_first": 0,
+   "avg_finish": 9.75
+  },
+  {
+   "owner": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "name": "Chuck Bernardi",
+   "seasons": 5,
+   "w": 28,
+   "l": 40,
+   "t": 0,
+   "pct": 0.412,
+   "pf": 7619.4,
+   "pa": 8232.6,
+   "pf_per_game": 112.05,
+   "pa_per_game": 121.07,
+   "allplay_pct": 0.437,
+   "luck_wins": -1.7,
+   "playoffs": 3,
+   "po_w": 2,
+   "po_l": 3,
    "titles": 0,
    "runner_up": 1,
    "last": 0,
-   "reg_first": 0,
-   "avg_finish": 6.33
+   "reg_first": 1,
+   "avg_finish": 5.0
   },
   {
-   "owner": "eyedocjj",
-   "name": "eyedocjj",
-   "seasons": 4,
-   "w": 23,
-   "l": 30,
+   "owner": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "name": "Chris Pavone",
+   "seasons": 5,
+   "w": 26,
+   "l": 42,
    "t": 0,
-   "pct": 0.434,
-   "pf": 5749.5,
-   "pa": 6114.5,
-   "pf_per_game": 108.48,
-   "pa_per_game": 115.37,
-   "allplay_pct": 0.39,
-   "luck_wins": 2.4,
-   "playoffs": 1,
-   "po_w": 0,
-   "po_l": 1,
-   "titles": 0,
-   "runner_up": 0,
-   "last": 1,
-   "reg_first": 0,
-   "avg_finish": 9.0
-  },
-  {
-   "owner": "espn98580191",
-   "name": "espn98580191",
-   "seasons": 4,
-   "w": 22,
-   "l": 31,
-   "t": 0,
-   "pct": 0.415,
-   "pf": 6242.7,
-   "pa": 6255.9,
-   "pf_per_game": 117.79,
-   "pa_per_game": 118.04,
-   "allplay_pct": 0.46,
-   "luck_wins": -2.4,
-   "playoffs": 1,
-   "po_w": 0,
-   "po_l": 1,
-   "titles": 0,
-   "runner_up": 0,
-   "last": 0,
-   "reg_first": 0,
-   "avg_finish": 7.67
-  },
-  {
-   "owner": "espn19238790",
-   "name": "espn19238790",
-   "seasons": 4,
-   "w": 20,
-   "l": 32,
-   "t": 0,
-   "pct": 0.385,
-   "pf": 6135.3,
-   "pa": 6271.1,
-   "pf_per_game": 117.99,
-   "pa_per_game": 120.6,
-   "allplay_pct": 0.453,
+   "pct": 0.382,
+   "pf": 7775.8,
+   "pa": 7890.9,
+   "pf_per_game": 114.35,
+   "pa_per_game": 116.04,
+   "allplay_pct": 0.435,
    "luck_wins": -3.6,
+   "playoffs": 1,
+   "po_w": 0,
+   "po_l": 1,
+   "titles": 0,
+   "runner_up": 0,
+   "last": 0,
+   "reg_first": 0,
+   "avg_finish": 8.25
+  },
+  {
+   "owner": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "name": "Ro Hab",
+   "seasons": 5,
+   "w": 21,
+   "l": 46,
+   "t": 0,
+   "pct": 0.313,
+   "pf": 7076.6,
+   "pa": 8170.9,
+   "pf_per_game": 105.62,
+   "pa_per_game": 121.95,
+   "allplay_pct": 0.345,
+   "luck_wins": -2.1,
    "playoffs": 0,
    "po_w": 0,
    "po_l": 0,
@@ -234,73 +281,219 @@
    "runner_up": 0,
    "last": 0,
    "reg_first": 0,
-   "avg_finish": 9.0
-  },
-  {
-   "owner": "CBPainTrain",
-   "name": "CBPainTrain",
-   "seasons": 4,
-   "w": 17,
-   "l": 36,
-   "t": 0,
-   "pct": 0.321,
-   "pf": 5727.4,
-   "pa": 6590.2,
-   "pf_per_game": 108.06,
-   "pa_per_game": 124.34,
-   "allplay_pct": 0.365,
-   "luck_wins": -2.4,
-   "playoffs": 2,
-   "po_w": 1,
-   "po_l": 2,
-   "titles": 0,
-   "runner_up": 0,
-   "last": 0,
-   "reg_first": 0,
-   "avg_finish": 6.0
-  },
-  {
-   "owner": "Rohabhabibo",
-   "name": "Rohabhabibo",
-   "seasons": 4,
-   "w": 15,
-   "l": 37,
-   "t": 0,
-   "pct": 0.288,
-   "pf": 5464.3,
-   "pa": 6423.8,
-   "pf_per_game": 105.08,
-   "pa_per_game": 123.53,
-   "allplay_pct": 0.318,
-   "luck_wins": -1.5,
-   "playoffs": 0,
-   "po_w": 0,
-   "po_l": 0,
-   "titles": 0,
-   "runner_up": 0,
-   "last": 0,
-   "reg_first": 0,
-   "avg_finish": 8.67
+   "avg_finish": 8.5
   }
  ],
  "names": {
-  "espn98580191": "espn98580191",
-  "eyedocjj": "eyedocjj",
-  "funblood": "funblood",
-  "espn14211458": "espn14211458",
-  "BobbyeddyB": "BobbyeddyB",
-  "silverandblack.27": "silverandblack.27",
-  "CBPainTrain": "CBPainTrain",
-  "espn19238790": "espn19238790",
-  "ESPNFAN25233150": "ESPNFAN25233150",
-  "Rohabhabibo": "Rohabhabibo",
-  "RPT0777": "RPT0777",
-  "kdoggs80": "kdoggs80"
+  "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}": "Chris Pavone",
+  "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}": "Jordan Jones",
+  "{98674927-4B97-41C3-B10A-87AF9FA18D9D}": "john oneill",
+  "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}": "Andrew Paik",
+  "{2DD58181-F630-4730-9581-81F630473005}": "Rob Burke",
+  "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}": "Nana Owusu",
+  "{53F4BC7B-0787-473E-AE4D-63F40E343885}": "Chuck Bernardi",
+  "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}": "Steve Schiefer",
+  "{E337209E-F336-4F94-9FFF-56759710208D}": "Paul Bastermajian",
+  "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}": "Ro Hab",
+  "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}": "Ryan Tetting",
+  "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}": "Evan Kuhn"
  },
  "season_rows": [
   {
+   "season": 2022,
+   "owner": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "team": "Justin MVP StrawberyFields",
+   "w": 11,
+   "l": 3,
+   "t": 0,
+   "pf": 1795.2,
+   "pa": 1483.6,
+   "reg_rank": 1,
+   "final_rank": 2,
+   "playoffs": true,
+   "champion": false,
+   "allplay_pct": 0.701,
+   "complete": true
+  },
+  {
+   "season": 2022,
+   "owner": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "team": "Canadian Crips",
+   "w": 11,
+   "l": 3,
+   "t": 0,
+   "pf": 1727.2,
+   "pa": 1471.8,
+   "reg_rank": 2,
+   "final_rank": 1,
+   "playoffs": true,
+   "champion": true,
+   "allplay_pct": 0.643,
+   "complete": true
+  },
+  {
+   "season": 2022,
+   "owner": "{2DD58181-F630-4730-9581-81F630473005}",
+   "team": "Kuhner Murray",
+   "w": 9,
+   "l": 5,
+   "t": 0,
+   "pf": 1808.7,
+   "pa": 1694.5,
+   "reg_rank": 3,
+   "final_rank": 5,
+   "playoffs": true,
+   "champion": false,
+   "allplay_pct": 0.721,
+   "complete": true
+  },
+  {
+   "season": 2022,
+   "owner": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "team": "3AM  No Limit",
+   "w": 9,
+   "l": 5,
+   "t": 0,
+   "pf": 1733.9,
+   "pa": 1587.4,
+   "reg_rank": 4,
+   "final_rank": 6,
+   "playoffs": true,
+   "champion": false,
+   "allplay_pct": 0.591,
+   "complete": true
+  },
+  {
+   "season": 2022,
+   "owner": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "team": "The wolf of fantasy st",
+   "w": 8,
+   "l": 6,
+   "t": 0,
+   "pf": 1497.4,
+   "pa": 1520.8,
+   "reg_rank": 5,
+   "final_rank": 4,
+   "playoffs": true,
+   "champion": false,
+   "allplay_pct": 0.396,
+   "complete": true
+  },
+  {
+   "season": 2022,
+   "owner": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "team": "Future King of \ud83c\uddf3\ud83c\uddec",
+   "w": 7,
+   "l": 7,
+   "t": 0,
+   "pf": 1720.5,
+   "pa": 1635.2,
+   "reg_rank": 6,
+   "final_rank": 3,
+   "playoffs": true,
+   "champion": false,
+   "allplay_pct": 0.63,
+   "complete": true
+  },
+  {
+   "season": 2022,
+   "owner": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "team": "Who's Awake To Waiver",
+   "w": 6,
+   "l": 8,
+   "t": 0,
+   "pf": 1531.3,
+   "pa": 1576.3,
+   "reg_rank": 7,
+   "final_rank": 12,
+   "playoffs": false,
+   "champion": false,
+   "allplay_pct": 0.455,
+   "complete": true
+  },
+  {
+   "season": 2022,
+   "owner": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "team": "Tossing Tablets",
+   "w": 6,
+   "l": 8,
+   "t": 0,
+   "pf": 1507.0,
+   "pa": 1700.2,
+   "reg_rank": 8,
+   "final_rank": 9,
+   "playoffs": false,
+   "champion": false,
+   "allplay_pct": 0.409,
+   "complete": true
+  },
+  {
+   "season": 2022,
+   "owner": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "team": "Team Hab",
+   "w": 5,
+   "l": 9,
+   "t": 0,
+   "pf": 1511.9,
+   "pa": 1667.1,
+   "reg_rank": 9,
+   "final_rank": 8,
+   "playoffs": false,
+   "champion": false,
+   "allplay_pct": 0.435,
+   "complete": true
+  },
+  {
+   "season": 2022,
+   "owner": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "team": "Dead on  Arrival",
+   "w": 5,
+   "l": 9,
+   "t": 0,
+   "pf": 1393.9,
+   "pa": 1516.0,
+   "reg_rank": 10,
+   "final_rank": 11,
+   "playoffs": false,
+   "champion": false,
+   "allplay_pct": 0.331,
+   "complete": true
+  },
+  {
+   "season": 2022,
+   "owner": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "team": "Chlorophyl more like borophyll",
+   "w": 4,
+   "l": 10,
+   "t": 0,
+   "pf": 1453.0,
+   "pa": 1534.6,
+   "reg_rank": 11,
+   "final_rank": 10,
+   "playoffs": false,
+   "champion": false,
+   "allplay_pct": 0.364,
+   "complete": true
+  },
+  {
+   "season": 2022,
+   "owner": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "team": "Team 2ITP 1ITS",
+   "w": 3,
+   "l": 11,
+   "t": 0,
+   "pf": 1387.5,
+   "pa": 1680.0,
+   "reg_rank": 12,
+   "final_rank": 7,
+   "playoffs": false,
+   "champion": false,
+   "allplay_pct": 0.325,
+   "complete": true
+  },
+  {
    "season": 2023,
-   "owner": "ESPNFAN25233150",
+   "owner": "{E337209E-F336-4F94-9FFF-56759710208D}",
    "team": "Team 2ITP 1ITS",
    "w": 11,
    "l": 3,
@@ -316,7 +509,7 @@
   },
   {
    "season": 2023,
-   "owner": "RPT0777",
+   "owner": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
    "team": "Chasin' the Dream",
    "w": 10,
    "l": 4,
@@ -332,7 +525,7 @@
   },
   {
    "season": 2023,
-   "owner": "kdoggs80",
+   "owner": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
    "team": "Ugh...Yeah...What...Football!",
    "w": 9,
    "l": 5,
@@ -348,7 +541,7 @@
   },
   {
    "season": 2023,
-   "owner": "funblood",
+   "owner": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
    "team": "You gonna get Butkus'd",
    "w": 9,
    "l": 5,
@@ -364,7 +557,7 @@
   },
   {
    "season": 2023,
-   "owner": "BobbyeddyB",
+   "owner": "{2DD58181-F630-4730-9581-81F630473005}",
    "team": "De'Von Corleone",
    "w": 7,
    "l": 7,
@@ -380,7 +573,7 @@
   },
   {
    "season": 2023,
-   "owner": "CBPainTrain",
+   "owner": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
    "team": "Etienne all the Capicola",
    "w": 7,
    "l": 7,
@@ -396,7 +589,7 @@
   },
   {
    "season": 2023,
-   "owner": "espn98580191",
+   "owner": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
    "team": "ILM Matt Ulrich aka Chest",
    "w": 6,
    "l": 8,
@@ -412,7 +605,7 @@
   },
   {
    "season": 2023,
-   "owner": "espn14211458",
+   "owner": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
    "team": "3AM  No Limit",
    "w": 6,
    "l": 8,
@@ -428,7 +621,7 @@
   },
   {
    "season": 2023,
-   "owner": "espn19238790",
+   "owner": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
    "team": "Hand motion @ 6 inches",
    "w": 5,
    "l": 9,
@@ -444,7 +637,7 @@
   },
   {
    "season": 2023,
-   "owner": "Rohabhabibo",
+   "owner": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
    "team": "Hahaha nice name, i got nothing",
    "w": 5,
    "l": 9,
@@ -460,7 +653,7 @@
   },
   {
    "season": 2023,
-   "owner": "silverandblack.27",
+   "owner": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
    "team": "Nacua please!!",
    "w": 5,
    "l": 9,
@@ -476,7 +669,7 @@
   },
   {
    "season": 2023,
-   "owner": "eyedocjj",
+   "owner": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
    "team": "Rollin' with Ma-homes",
    "w": 4,
    "l": 10,
@@ -492,7 +685,7 @@
   },
   {
    "season": 2024,
-   "owner": "BobbyeddyB",
+   "owner": "{2DD58181-F630-4730-9581-81F630473005}",
    "team": "Lucero's Bail Bonds",
    "w": 12,
    "l": 1,
@@ -508,7 +701,7 @@
   },
   {
    "season": 2024,
-   "owner": "kdoggs80",
+   "owner": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
    "team": "Ugh...Yeah...What...Football!",
    "w": 10,
    "l": 3,
@@ -524,7 +717,7 @@
   },
   {
    "season": 2024,
-   "owner": "RPT0777",
+   "owner": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
    "team": "Lambeau Calrissian",
    "w": 10,
    "l": 3,
@@ -540,7 +733,7 @@
   },
   {
    "season": 2024,
-   "owner": "silverandblack.27",
+   "owner": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
    "team": "The Replacements",
    "w": 7,
    "l": 6,
@@ -556,7 +749,7 @@
   },
   {
    "season": 2024,
-   "owner": "espn14211458",
+   "owner": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
    "team": "3AM  No Limit",
    "w": 6,
    "l": 6,
@@ -572,7 +765,7 @@
   },
   {
    "season": 2024,
-   "owner": "CBPainTrain",
+   "owner": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
    "team": "Etienne all the Capicola",
    "w": 5,
    "l": 8,
@@ -588,7 +781,7 @@
   },
   {
    "season": 2024,
-   "owner": "funblood",
+   "owner": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
    "team": "We call this the hail mary!",
    "w": 4,
    "l": 9,
@@ -604,7 +797,7 @@
   },
   {
    "season": 2024,
-   "owner": "espn98580191",
+   "owner": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
    "team": "Rolling with Younghoes",
    "w": 4,
    "l": 9,
@@ -620,7 +813,7 @@
   },
   {
    "season": 2024,
-   "owner": "eyedocjj",
+   "owner": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
    "team": "To be A. Rich I need a Pacheco",
    "w": 4,
    "l": 9,
@@ -636,7 +829,7 @@
   },
   {
    "season": 2024,
-   "owner": "espn19238790",
+   "owner": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
    "team": "Da'Kine Bail Bonds",
    "w": 4,
    "l": 8,
@@ -652,7 +845,7 @@
   },
   {
    "season": 2024,
-   "owner": "Rohabhabibo",
+   "owner": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
    "team": "Hahaha nice name, i got nothing",
    "w": 4,
    "l": 8,
@@ -668,7 +861,7 @@
   },
   {
    "season": 2025,
-   "owner": "BobbyeddyB",
+   "owner": "{2DD58181-F630-4730-9581-81F630473005}",
    "team": "Saja Boys",
    "w": 10,
    "l": 4,
@@ -684,7 +877,7 @@
   },
   {
    "season": 2025,
-   "owner": "espn14211458",
+   "owner": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
    "team": "3AM  No Limit",
    "w": 10,
    "l": 4,
@@ -700,7 +893,7 @@
   },
   {
    "season": 2025,
-   "owner": "espn98580191",
+   "owner": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
    "team": "A Useless Johnson",
    "w": 9,
    "l": 5,
@@ -716,7 +909,7 @@
   },
   {
    "season": 2025,
-   "owner": "eyedocjj",
+   "owner": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
    "team": "K-Pop and Lock",
    "w": 9,
    "l": 5,
@@ -732,7 +925,7 @@
   },
   {
    "season": 2025,
-   "owner": "silverandblack.27",
+   "owner": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
    "team": "65 Dolla Make You Holla",
    "w": 8,
    "l": 6,
@@ -748,7 +941,7 @@
   },
   {
    "season": 2025,
-   "owner": "ESPNFAN25233150",
+   "owner": "{E337209E-F336-4F94-9FFF-56759710208D}",
    "team": "Paul's Perfect Team",
    "w": 7,
    "l": 7,
@@ -764,7 +957,7 @@
   },
   {
    "season": 2025,
-   "owner": "RPT0777",
+   "owner": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
    "team": "Micahroni and Cheese",
    "w": 7,
    "l": 7,
@@ -780,7 +973,7 @@
   },
   {
    "season": 2025,
-   "owner": "funblood",
+   "owner": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
    "team": "Spitting away the chase",
    "w": 7,
    "l": 7,
@@ -796,7 +989,7 @@
   },
   {
    "season": 2025,
-   "owner": "espn19238790",
+   "owner": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
    "team": "State your name",
    "w": 5,
    "l": 9,
@@ -812,7 +1005,7 @@
   },
   {
    "season": 2025,
-   "owner": "kdoggs80",
+   "owner": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
    "team": "Ugh...Yeah...What...Football!",
    "w": 4,
    "l": 10,
@@ -828,7 +1021,7 @@
   },
   {
    "season": 2025,
-   "owner": "CBPainTrain",
+   "owner": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
    "team": "Rectify this",
    "w": 4,
    "l": 10,
@@ -844,7 +1037,7 @@
   },
   {
    "season": 2025,
-   "owner": "Rohabhabibo",
+   "owner": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
    "team": "Maple Maulers",
    "w": 4,
    "l": 10,
@@ -860,63 +1053,63 @@
   },
   {
    "season": 2026,
-   "owner": "silverandblack.27",
+   "owner": "{2DD58181-F630-4730-9581-81F630473005}",
+   "team": "Glass Joe",
+   "w": 10,
+   "l": 3,
+   "t": 0,
+   "pf": 1653.4,
+   "pa": 1528.7,
+   "reg_rank": 1,
+   "final_rank": 0,
+   "playoffs": false,
+   "champion": false,
+   "allplay_pct": 0.615,
+   "complete": false
+  },
+  {
+   "season": 2026,
+   "owner": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
    "team": "CMC Music Factory",
    "w": 9,
-   "l": 3,
+   "l": 4,
    "t": 0,
-   "pf": 1739.2,
-   "pa": 1509.2,
-   "reg_rank": 1,
-   "final_rank": null,
+   "pf": 1835.0,
+   "pa": 1620.6,
+   "reg_rank": 2,
+   "final_rank": 0,
    "playoffs": false,
    "champion": false,
-   "allplay_pct": 0.803,
+   "allplay_pct": 0.762,
    "complete": false
   },
   {
    "season": 2026,
-   "owner": "espn14211458",
+   "owner": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
    "team": "3AM  No Limit",
    "w": 9,
-   "l": 3,
+   "l": 4,
    "t": 0,
-   "pf": 1550.8,
-   "pa": 1329.8,
-   "reg_rank": 2,
-   "final_rank": null,
-   "playoffs": false,
-   "champion": false,
-   "allplay_pct": 0.636,
-   "complete": false
-  },
-  {
-   "season": 2026,
-   "owner": "BobbyeddyB",
-   "team": "Glass Joe",
-   "w": 9,
-   "l": 3,
-   "t": 0,
-   "pf": 1504.0,
-   "pa": 1383.3,
+   "pf": 1696.2,
+   "pa": 1479.1,
    "reg_rank": 3,
-   "final_rank": null,
+   "final_rank": 0,
    "playoffs": false,
    "champion": false,
-   "allplay_pct": 0.591,
+   "allplay_pct": 0.65,
    "complete": false
   },
   {
    "season": 2026,
-   "owner": "RPT0777",
+   "owner": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
    "team": "Empty Nesters",
    "w": 9,
-   "l": 3,
+   "l": 4,
    "t": 0,
-   "pf": 1480.7,
-   "pa": 1421.0,
+   "pf": 1589.0,
+   "pa": 1532.7,
    "reg_rank": 4,
-   "final_rank": null,
+   "final_rank": 0,
    "playoffs": false,
    "champion": false,
    "allplay_pct": 0.538,
@@ -924,1056 +1117,1056 @@
   },
   {
    "season": 2026,
-   "owner": "kdoggs80",
+   "owner": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
    "team": "Ugh...Yeah...What...Football!",
-   "w": 7,
+   "w": 8,
    "l": 5,
    "t": 0,
-   "pf": 1724.7,
-   "pa": 1359.7,
+   "pf": 1883.5,
+   "pa": 1456.6,
    "reg_rank": 5,
-   "final_rank": null,
+   "final_rank": 0,
    "playoffs": false,
    "champion": false,
-   "allplay_pct": 0.697,
+   "allplay_pct": 0.72,
    "complete": false
   },
   {
    "season": 2026,
-   "owner": "ESPNFAN25233150",
+   "owner": "{E337209E-F336-4F94-9FFF-56759710208D}",
    "team": "Paul's Perfect Team",
-   "w": 7,
+   "w": 8,
    "l": 5,
    "t": 0,
-   "pf": 1473.4,
-   "pa": 1344.7,
+   "pf": 1584.8,
+   "pa": 1440.5,
    "reg_rank": 6,
-   "final_rank": null,
+   "final_rank": 0,
    "playoffs": false,
    "champion": false,
-   "allplay_pct": 0.523,
+   "allplay_pct": 0.531,
    "complete": false
   },
   {
    "season": 2026,
-   "owner": "espn19238790",
+   "owner": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
    "team": "Sack me sideways",
-   "w": 6,
+   "w": 7,
    "l": 6,
    "t": 0,
-   "pf": 1415.4,
-   "pa": 1408.1,
+   "pf": 1491.3,
+   "pa": 1467.6,
    "reg_rank": 7,
-   "final_rank": null,
+   "final_rank": 0,
    "playoffs": false,
    "champion": false,
-   "allplay_pct": 0.455,
+   "allplay_pct": 0.427,
    "complete": false
   },
   {
    "season": 2026,
-   "owner": "eyedocjj",
+   "owner": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
    "team": "Flex Luther",
-   "w": 6,
+   "w": 7,
    "l": 6,
    "t": 0,
-   "pf": 1192.1,
-   "pa": 1315.2,
+   "pf": 1303.8,
+   "pa": 1423.5,
    "reg_rank": 8,
-   "final_rank": null,
+   "final_rank": 0,
    "playoffs": false,
    "champion": false,
-   "allplay_pct": 0.311,
+   "allplay_pct": 0.343,
    "complete": false
   },
   {
    "season": 2026,
-   "owner": "funblood",
+   "owner": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
    "team": "This isnt the year!",
    "w": 4,
-   "l": 8,
-   "t": 0,
-   "pf": 1332.5,
-   "pa": 1464.2,
-   "reg_rank": 9,
-   "final_rank": null,
-   "playoffs": false,
-   "champion": false,
-   "allplay_pct": 0.409,
-   "complete": false
-  },
-  {
-   "season": 2026,
-   "owner": "espn98580191",
-   "team": "I Dowdle win",
-   "w": 3,
    "l": 9,
    "t": 0,
-   "pf": 1455.9,
-   "pa": 1637.3,
-   "reg_rank": 10,
-   "final_rank": null,
+   "pf": 1392.0,
+   "pa": 1540.1,
+   "reg_rank": 9,
+   "final_rank": 0,
    "playoffs": false,
    "champion": false,
-   "allplay_pct": 0.53,
+   "allplay_pct": 0.378,
    "complete": false
   },
   {
    "season": 2026,
-   "owner": "Rohabhabibo",
-   "team": "Maple Maulers",
-   "w": 2,
+   "owner": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "team": "I Dowdle win",
+   "w": 3,
    "l": 10,
    "t": 0,
-   "pf": 1183.5,
-   "pa": 1493.6,
-   "reg_rank": 11,
-   "final_rank": null,
+   "pf": 1535.9,
+   "pa": 1737.7,
+   "reg_rank": 10,
+   "final_rank": 0,
    "playoffs": false,
    "champion": false,
-   "allplay_pct": 0.25,
+   "allplay_pct": 0.503,
    "complete": false
   },
   {
    "season": 2026,
-   "owner": "CBPainTrain",
-   "team": "Gridiron of Grayskull",
-   "w": 1,
-   "l": 11,
+   "owner": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "team": "Maple Maulers",
+   "w": 3,
+   "l": 10,
    "t": 0,
-   "pf": 1179.8,
-   "pa": 1566.1,
-   "reg_rank": 12,
-   "final_rank": null,
+   "pf": 1284.0,
+   "pa": 1573.7,
+   "reg_rank": 11,
+   "final_rank": 0,
    "playoffs": false,
    "champion": false,
-   "allplay_pct": 0.258,
+   "allplay_pct": 0.266,
+   "complete": false
+  },
+  {
+   "season": 2026,
+   "owner": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "team": "Gridiron of Grayskull",
+   "w": 1,
+   "l": 12,
+   "t": 0,
+   "pf": 1276.7,
+   "pa": 1724.9,
+   "reg_rank": 12,
+   "final_rank": 0,
+   "playoffs": false,
+   "champion": false,
+   "allplay_pct": 0.266,
    "complete": false
   }
  ],
  "h2h": [
   {
-   "a": "silverandblack.27",
-   "b": "espn98580191",
-   "w": 2,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "espn98580191",
-   "b": "silverandblack.27",
-   "w": 3,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "Rohabhabibo",
-   "b": "espn19238790",
-   "w": 2,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "espn19238790",
-   "b": "Rohabhabibo",
-   "w": 2,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "BobbyeddyB",
-   "b": "funblood",
-   "w": 4,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "funblood",
-   "b": "BobbyeddyB",
-   "w": 1,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "ESPNFAN25233150",
-   "b": "kdoggs80",
-   "w": 3,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "kdoggs80",
-   "b": "ESPNFAN25233150",
-   "w": 2,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "CBPainTrain",
-   "b": "espn14211458",
-   "w": 2,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "espn14211458",
-   "b": "CBPainTrain",
-   "w": 2,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "eyedocjj",
-   "b": "RPT0777",
-   "w": 1,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "RPT0777",
-   "b": "eyedocjj",
-   "w": 4,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "espn98580191",
-   "b": "espn19238790",
+   "a": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "b": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
    "w": 3,
    "l": 3,
    "t": 0
   },
   {
-   "a": "espn19238790",
-   "b": "espn98580191",
+   "a": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "b": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
    "w": 3,
    "l": 3,
    "t": 0
   },
   {
-   "a": "funblood",
-   "b": "silverandblack.27",
-   "w": 1,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "silverandblack.27",
-   "b": "funblood",
-   "w": 4,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "BobbyeddyB",
-   "b": "Rohabhabibo",
-   "w": 3,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "Rohabhabibo",
-   "b": "BobbyeddyB",
-   "w": 1,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "kdoggs80",
-   "b": "espn14211458",
-   "w": 2,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "espn14211458",
-   "b": "kdoggs80",
-   "w": 2,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "RPT0777",
-   "b": "ESPNFAN25233150",
-   "w": 2,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "ESPNFAN25233150",
-   "b": "RPT0777",
-   "w": 1,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "eyedocjj",
-   "b": "CBPainTrain",
-   "w": 3,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "CBPainTrain",
-   "b": "eyedocjj",
+   "a": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "b": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
    "w": 2,
    "l": 3,
    "t": 0
   },
   {
-   "a": "funblood",
-   "b": "espn98580191",
-   "w": 1,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "espn98580191",
-   "b": "funblood",
+   "a": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "b": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
    "w": 3,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "espn19238790",
-   "b": "BobbyeddyB",
-   "w": 0,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "BobbyeddyB",
-   "b": "espn19238790",
-   "w": 4,
-   "l": 0,
-   "t": 0
-  },
-  {
-   "a": "silverandblack.27",
-   "b": "Rohabhabibo",
-   "w": 3,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "Rohabhabibo",
-   "b": "silverandblack.27",
-   "w": 1,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "RPT0777",
-   "b": "kdoggs80",
-   "w": 2,
    "l": 2,
    "t": 0
   },
   {
-   "a": "kdoggs80",
-   "b": "RPT0777",
-   "w": 2,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "espn14211458",
-   "b": "eyedocjj",
-   "w": 1,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "eyedocjj",
-   "b": "espn14211458",
-   "w": 3,
+   "a": "{2DD58181-F630-4730-9581-81F630473005}",
+   "b": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "w": 5,
    "l": 1,
    "t": 0
   },
   {
-   "a": "ESPNFAN25233150",
-   "b": "CBPainTrain",
-   "w": 2,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "CBPainTrain",
-   "b": "ESPNFAN25233150",
+   "a": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "b": "{2DD58181-F630-4730-9581-81F630473005}",
    "w": 1,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "espn98580191",
-   "b": "BobbyeddyB",
-   "w": 0,
    "l": 5,
    "t": 0
   },
   {
-   "a": "BobbyeddyB",
-   "b": "espn98580191",
+   "a": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "b": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "w": 3,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "b": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "w": 3,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "b": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "w": 3,
+   "l": 2,
+   "t": 0
+  },
+  {
+   "a": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "b": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "w": 2,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "b": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "w": 3,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "b": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "w": 4,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "b": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "w": 3,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "b": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "w": 4,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "b": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "w": 2,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "b": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "w": 4,
+   "l": 2,
+   "t": 0
+  },
+  {
+   "a": "{2DD58181-F630-4730-9581-81F630473005}",
+   "b": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "w": 4,
+   "l": 1,
+   "t": 0
+  },
+  {
+   "a": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "b": "{2DD58181-F630-4730-9581-81F630473005}",
+   "w": 1,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "b": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "w": 2,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "b": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "w": 3,
+   "l": 2,
+   "t": 0
+  },
+  {
+   "a": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "b": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "w": 3,
+   "l": 1,
+   "t": 0
+  },
+  {
+   "a": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "b": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "w": 1,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "b": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "w": 3,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "b": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "w": 3,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "b": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "w": 1,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "b": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "w": 4,
+   "l": 1,
+   "t": 0
+  },
+  {
+   "a": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "b": "{2DD58181-F630-4730-9581-81F630473005}",
+   "w": 1,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{2DD58181-F630-4730-9581-81F630473005}",
+   "b": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "w": 4,
+   "l": 1,
+   "t": 0
+  },
+  {
+   "a": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "b": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "w": 4,
+   "l": 1,
+   "t": 0
+  },
+  {
+   "a": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "b": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "w": 1,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "b": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "w": 2,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "b": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "w": 3,
+   "l": 2,
+   "t": 0
+  },
+  {
+   "a": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "b": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "w": 1,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "b": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "w": 4,
+   "l": 1,
+   "t": 0
+  },
+  {
+   "a": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "b": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "w": 2,
+   "l": 2,
+   "t": 0
+  },
+  {
+   "a": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "b": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "w": 2,
+   "l": 2,
+   "t": 0
+  },
+  {
+   "a": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "b": "{2DD58181-F630-4730-9581-81F630473005}",
+   "w": 0,
+   "l": 6,
+   "t": 0
+  },
+  {
+   "a": "{2DD58181-F630-4730-9581-81F630473005}",
+   "b": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "w": 6,
+   "l": 0,
+   "t": 0
+  },
+  {
+   "a": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "b": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "w": 2,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "b": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "w": 4,
+   "l": 2,
+   "t": 0
+  },
+  {
+   "a": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "b": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "w": 4,
+   "l": 1,
+   "t": 0
+  },
+  {
+   "a": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "b": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "w": 1,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "b": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
    "w": 5,
-   "l": 0,
-   "t": 0
-  },
-  {
-   "a": "Rohabhabibo",
-   "b": "funblood",
-   "w": 1,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "funblood",
-   "b": "Rohabhabibo",
-   "w": 4,
    "l": 1,
    "t": 0
   },
   {
-   "a": "silverandblack.27",
-   "b": "espn19238790",
-   "w": 4,
-   "l": 0,
-   "t": 0
-  },
-  {
-   "a": "espn19238790",
-   "b": "silverandblack.27",
-   "w": 0,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "kdoggs80",
-   "b": "eyedocjj",
-   "w": 4,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "eyedocjj",
-   "b": "kdoggs80",
+   "a": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "b": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
    "w": 1,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "CBPainTrain",
-   "b": "RPT0777",
-   "w": 0,
    "l": 5,
    "t": 0
   },
   {
-   "a": "RPT0777",
-   "b": "CBPainTrain",
-   "w": 5,
-   "l": 0,
-   "t": 0
-  },
-  {
-   "a": "ESPNFAN25233150",
-   "b": "espn14211458",
-   "w": 2,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "espn14211458",
-   "b": "ESPNFAN25233150",
+   "a": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "b": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
    "w": 1,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "Rohabhabibo",
-   "b": "espn98580191",
-   "w": 2,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "espn98580191",
-   "b": "Rohabhabibo",
-   "w": 3,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "BobbyeddyB",
-   "b": "silverandblack.27",
-   "w": 1,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "silverandblack.27",
-   "b": "BobbyeddyB",
-   "w": 3,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "funblood",
-   "b": "espn19238790",
-   "w": 4,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "espn19238790",
-   "b": "funblood",
-   "w": 1,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "CBPainTrain",
-   "b": "kdoggs80",
-   "w": 1,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "kdoggs80",
-   "b": "CBPainTrain",
-   "w": 4,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "eyedocjj",
-   "b": "ESPNFAN25233150",
-   "w": 0,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "ESPNFAN25233150",
-   "b": "eyedocjj",
-   "w": 3,
-   "l": 0,
-   "t": 0
-  },
-  {
-   "a": "RPT0777",
-   "b": "espn14211458",
-   "w": 2,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "espn14211458",
-   "b": "RPT0777",
-   "w": 3,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "espn98580191",
-   "b": "kdoggs80",
-   "w": 1,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "kdoggs80",
-   "b": "espn98580191",
-   "w": 4,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "silverandblack.27",
-   "b": "ESPNFAN25233150",
-   "w": 1,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "ESPNFAN25233150",
-   "b": "silverandblack.27",
-   "w": 4,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "espn19238790",
-   "b": "espn14211458",
-   "w": 2,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "espn14211458",
-   "b": "espn19238790",
-   "w": 4,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "funblood",
-   "b": "RPT0777",
-   "w": 1,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "RPT0777",
-   "b": "funblood",
-   "w": 4,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "BobbyeddyB",
-   "b": "eyedocjj",
-   "w": 4,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "eyedocjj",
-   "b": "BobbyeddyB",
-   "w": 3,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "Rohabhabibo",
-   "b": "CBPainTrain",
-   "w": 2,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "CBPainTrain",
-   "b": "Rohabhabibo",
-   "w": 3,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "kdoggs80",
-   "b": "silverandblack.27",
-   "w": 3,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "silverandblack.27",
-   "b": "kdoggs80",
-   "w": 3,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "ESPNFAN25233150",
-   "b": "espn19238790",
-   "w": 2,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "espn19238790",
-   "b": "ESPNFAN25233150",
-   "w": 2,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "espn14211458",
-   "b": "funblood",
-   "w": 4,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "funblood",
-   "b": "espn14211458",
-   "w": 1,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "RPT0777",
-   "b": "BobbyeddyB",
-   "w": 2,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "BobbyeddyB",
-   "b": "RPT0777",
-   "w": 4,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "eyedocjj",
-   "b": "Rohabhabibo",
-   "w": 5,
-   "l": 0,
-   "t": 0
-  },
-  {
-   "a": "Rohabhabibo",
-   "b": "eyedocjj",
-   "w": 0,
    "l": 5,
    "t": 0
   },
   {
-   "a": "CBPainTrain",
-   "b": "espn98580191",
+   "a": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "b": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "w": 5,
+   "l": 1,
+   "t": 0
+  },
+  {
+   "a": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "b": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "w": 2,
+   "l": 2,
+   "t": 0
+  },
+  {
+   "a": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "b": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "w": 2,
+   "l": 2,
+   "t": 0
+  },
+  {
+   "a": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "b": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "w": 3,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "b": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "w": 4,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{2DD58181-F630-4730-9581-81F630473005}",
+   "b": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
    "w": 1,
    "l": 4,
    "t": 0
   },
   {
-   "a": "espn98580191",
-   "b": "CBPainTrain",
+   "a": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "b": "{2DD58181-F630-4730-9581-81F630473005}",
    "w": 4,
    "l": 1,
    "t": 0
   },
   {
-   "a": "espn19238790",
-   "b": "kdoggs80",
-   "w": 3,
+   "a": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "b": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "w": 4,
    "l": 3,
    "t": 0
   },
   {
-   "a": "kdoggs80",
-   "b": "espn19238790",
+   "a": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "b": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
    "w": 3,
-   "l": 3,
+   "l": 4,
    "t": 0
   },
   {
-   "a": "funblood",
-   "b": "ESPNFAN25233150",
+   "a": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "b": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
    "w": 2,
+   "l": 5,
+   "t": 0
+  },
+  {
+   "a": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "b": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "w": 5,
    "l": 2,
    "t": 0
   },
   {
-   "a": "ESPNFAN25233150",
-   "b": "funblood",
+   "a": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "b": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "w": 1,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "b": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "w": 3,
+   "l": 1,
+   "t": 0
+  },
+  {
+   "a": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "b": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
    "w": 2,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "b": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "w": 4,
    "l": 2,
    "t": 0
   },
   {
-   "a": "BobbyeddyB",
-   "b": "espn14211458",
+   "a": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "b": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "w": 1,
+   "l": 6,
+   "t": 0
+  },
+  {
+   "a": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "b": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "w": 6,
+   "l": 1,
+   "t": 0
+  },
+  {
+   "a": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "b": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "w": 3,
+   "l": 5,
+   "t": 0
+  },
+  {
+   "a": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "b": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "w": 5,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "b": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "w": 3,
+   "l": 5,
+   "t": 0
+  },
+  {
+   "a": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "b": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "w": 5,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "b": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "w": 3,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "b": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "w": 4,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{2DD58181-F630-4730-9581-81F630473005}",
+   "b": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "w": 6,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "b": "{2DD58181-F630-4730-9581-81F630473005}",
+   "w": 3,
+   "l": 6,
+   "t": 0
+  },
+  {
+   "a": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "b": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "w": 3,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "b": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "w": 4,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "b": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "w": 4,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "b": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "w": 4,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "b": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
    "w": 3,
    "l": 3,
    "t": 0
   },
   {
-   "a": "espn14211458",
-   "b": "BobbyeddyB",
+   "a": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "b": "{E337209E-F336-4F94-9FFF-56759710208D}",
    "w": 3,
    "l": 3,
    "t": 0
   },
   {
-   "a": "Rohabhabibo",
-   "b": "RPT0777",
+   "a": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "b": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "w": 5,
+   "l": 2,
+   "t": 0
+  },
+  {
+   "a": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "b": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "w": 2,
+   "l": 5,
+   "t": 0
+  },
+  {
+   "a": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "b": "{2DD58181-F630-4730-9581-81F630473005}",
    "w": 2,
    "l": 6,
    "t": 0
   },
   {
-   "a": "RPT0777",
-   "b": "Rohabhabibo",
+   "a": "{2DD58181-F630-4730-9581-81F630473005}",
+   "b": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
    "w": 6,
    "l": 2,
    "t": 0
   },
   {
-   "a": "espn98580191",
-   "b": "eyedocjj",
-   "w": 4,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "eyedocjj",
-   "b": "espn98580191",
-   "w": 3,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "silverandblack.27",
-   "b": "CBPainTrain",
-   "w": 3,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "CBPainTrain",
-   "b": "silverandblack.27",
-   "w": 2,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "kdoggs80",
-   "b": "funblood",
-   "w": 1,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "funblood",
-   "b": "kdoggs80",
-   "w": 3,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "ESPNFAN25233150",
-   "b": "BobbyeddyB",
-   "w": 1,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "BobbyeddyB",
-   "b": "ESPNFAN25233150",
-   "w": 3,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "espn14211458",
-   "b": "Rohabhabibo",
-   "w": 2,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "Rohabhabibo",
-   "b": "espn14211458",
-   "w": 2,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "RPT0777",
-   "b": "espn98580191",
-   "w": 3,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "espn98580191",
-   "b": "RPT0777",
-   "w": 1,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "eyedocjj",
-   "b": "silverandblack.27",
-   "w": 0,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "silverandblack.27",
-   "b": "eyedocjj",
-   "w": 4,
-   "l": 0,
-   "t": 0
-  },
-  {
-   "a": "CBPainTrain",
-   "b": "espn19238790",
-   "w": 2,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "espn19238790",
-   "b": "CBPainTrain",
-   "w": 3,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "BobbyeddyB",
-   "b": "kdoggs80",
-   "w": 3,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "kdoggs80",
-   "b": "BobbyeddyB",
-   "w": 1,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "Rohabhabibo",
-   "b": "ESPNFAN25233150",
-   "w": 1,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "ESPNFAN25233150",
-   "b": "Rohabhabibo",
-   "w": 2,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "espn98580191",
-   "b": "espn14211458",
-   "w": 0,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "espn14211458",
-   "b": "espn98580191",
-   "w": 4,
-   "l": 0,
-   "t": 0
-  },
-  {
-   "a": "silverandblack.27",
-   "b": "RPT0777",
-   "w": 0,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "RPT0777",
-   "b": "silverandblack.27",
-   "w": 4,
-   "l": 0,
-   "t": 0
-  },
-  {
-   "a": "espn19238790",
-   "b": "eyedocjj",
-   "w": 2,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "eyedocjj",
-   "b": "espn19238790",
-   "w": 2,
-   "l": 2,
-   "t": 0
-  },
-  {
-   "a": "funblood",
-   "b": "CBPainTrain",
-   "w": 4,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "CBPainTrain",
-   "b": "funblood",
-   "w": 3,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "kdoggs80",
-   "b": "Rohabhabibo",
-   "w": 4,
-   "l": 1,
-   "t": 0
-  },
-  {
-   "a": "Rohabhabibo",
-   "b": "kdoggs80",
-   "w": 1,
-   "l": 4,
-   "t": 0
-  },
-  {
-   "a": "ESPNFAN25233150",
-   "b": "espn98580191",
-   "w": 3,
-   "l": 0,
-   "t": 0
-  },
-  {
-   "a": "espn98580191",
-   "b": "ESPNFAN25233150",
-   "w": 0,
-   "l": 3,
-   "t": 0
-  },
-  {
-   "a": "espn14211458",
-   "b": "silverandblack.27",
+   "a": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "b": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
    "w": 5,
    "l": 2,
    "t": 0
   },
   {
-   "a": "silverandblack.27",
-   "b": "espn14211458",
+   "a": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "b": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
    "w": 2,
    "l": 5,
    "t": 0
   },
   {
-   "a": "RPT0777",
-   "b": "espn19238790",
+   "a": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "b": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
    "w": 2,
+   "l": 5,
+   "t": 0
+  },
+  {
+   "a": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "b": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "w": 5,
    "l": 2,
    "t": 0
   },
   {
-   "a": "espn19238790",
-   "b": "RPT0777",
-   "w": 2,
+   "a": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "b": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "w": 5,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "b": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "w": 3,
+   "l": 5,
+   "t": 0
+  },
+  {
+   "a": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "b": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "w": 4,
    "l": 2,
    "t": 0
   },
   {
-   "a": "eyedocjj",
-   "b": "funblood",
+   "a": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "b": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
    "w": 2,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{2DD58181-F630-4730-9581-81F630473005}",
+   "b": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "w": 4,
+   "l": 5,
+   "t": 0
+  },
+  {
+   "a": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "b": "{2DD58181-F630-4730-9581-81F630473005}",
+   "w": 5,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "b": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "w": 2,
+   "l": 8,
+   "t": 0
+  },
+  {
+   "a": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "b": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "w": 8,
    "l": 2,
    "t": 0
   },
   {
-   "a": "funblood",
-   "b": "eyedocjj",
-   "w": 2,
+   "a": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "b": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "w": 5,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "b": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "w": 4,
+   "l": 5,
+   "t": 0
+  },
+  {
+   "a": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "b": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "w": 3,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "b": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "w": 4,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "b": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "w": 1,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "b": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "w": 4,
+   "l": 1,
+   "t": 0
+  },
+  {
+   "a": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "b": "{2DD58181-F630-4730-9581-81F630473005}",
+   "w": 1,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{2DD58181-F630-4730-9581-81F630473005}",
+   "b": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "w": 4,
+   "l": 1,
+   "t": 0
+  },
+  {
+   "a": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "b": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "w": 3,
    "l": 2,
    "t": 0
   },
   {
-   "a": "CBPainTrain",
-   "b": "BobbyeddyB",
+   "a": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "b": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "w": 2,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "b": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "w": 4,
+   "l": 1,
+   "t": 0
+  },
+  {
+   "a": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "b": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "w": 1,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "b": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "w": 1,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "b": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "w": 4,
+   "l": 1,
+   "t": 0
+  },
+  {
+   "a": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "b": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "w": 2,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "b": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "w": 4,
+   "l": 2,
+   "t": 0
+  },
+  {
+   "a": "{2DD58181-F630-4730-9581-81F630473005}",
+   "b": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "w": 4,
+   "l": 1,
+   "t": 0
+  },
+  {
+   "a": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "b": "{2DD58181-F630-4730-9581-81F630473005}",
+   "w": 1,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "b": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "w": 1,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "b": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "w": 3,
+   "l": 1,
+   "t": 0
+  },
+  {
+   "a": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "b": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "w": 0,
+   "l": 5,
+   "t": 0
+  },
+  {
+   "a": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "b": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "w": 5,
+   "l": 0,
+   "t": 0
+  },
+  {
+   "a": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "b": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "w": 0,
+   "l": 5,
+   "t": 0
+  },
+  {
+   "a": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "b": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "w": 5,
+   "l": 0,
+   "t": 0
+  },
+  {
+   "a": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "b": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "w": 2,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "b": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "w": 3,
+   "l": 2,
+   "t": 0
+  },
+  {
+   "a": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "b": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "w": 4,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "b": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "w": 4,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "b": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "w": 4,
+   "l": 2,
+   "t": 0
+  },
+  {
+   "a": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+   "b": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "w": 2,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{E337209E-F336-4F94-9FFF-56759710208D}",
+   "b": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "w": 4,
+   "l": 0,
+   "t": 0
+  },
+  {
+   "a": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+   "b": "{E337209E-F336-4F94-9FFF-56759710208D}",
    "w": 0,
    "l": 4,
    "t": 0
   },
   {
-   "a": "BobbyeddyB",
-   "b": "CBPainTrain",
+   "a": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "b": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "w": 5,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "b": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "w": 3,
+   "l": 5,
+   "t": 0
+  },
+  {
+   "a": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "b": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "w": 2,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+   "b": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+   "w": 3,
+   "l": 2,
+   "t": 0
+  },
+  {
+   "a": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "b": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "w": 2,
+   "l": 3,
+   "t": 0
+  },
+  {
+   "a": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+   "b": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+   "w": 3,
+   "l": 2,
+   "t": 0
+  },
+  {
+   "a": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+   "b": "{2DD58181-F630-4730-9581-81F630473005}",
+   "w": 1,
+   "l": 4,
+   "t": 0
+  },
+  {
+   "a": "{2DD58181-F630-4730-9581-81F630473005}",
+   "b": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
    "w": 4,
-   "l": 0,
+   "l": 1,
    "t": 0
   }
  ],
@@ -1982,70 +2175,70 @@
    {
     "season": 2026,
     "period": 2,
-    "owner": "kdoggs80",
+    "owner": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
     "team": "Ugh...Yeah...What...Football!",
     "pts": 206.32
    },
    {
     "season": 2026,
     "period": 5,
-    "owner": "silverandblack.27",
+    "owner": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
     "team": "CMC Music Factory",
     "pts": 200.52
    },
    {
     "season": 2024,
     "period": 14,
-    "owner": "BobbyeddyB",
+    "owner": "{2DD58181-F630-4730-9581-81F630473005}",
     "team": "Lucero's Bail Bonds",
     "pts": 199.28
    },
    {
     "season": 2026,
     "period": 2,
-    "owner": "ESPNFAN25233150",
+    "owner": "{E337209E-F336-4F94-9FFF-56759710208D}",
     "team": "Paul's Perfect Team",
     "pts": 186.88
    },
    {
     "season": 2026,
     "period": 10,
-    "owner": "kdoggs80",
+    "owner": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
     "team": "Ugh...Yeah...What...Football!",
     "pts": 181.54
    },
    {
     "season": 2024,
     "period": 14,
-    "owner": "funblood",
+    "owner": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
     "team": "We call this the hail mary!",
     "pts": 181.4
    },
    {
     "season": 2025,
     "period": 4,
-    "owner": "silverandblack.27",
+    "owner": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
     "team": "65 Dolla Make You Holla",
     "pts": 180.68
    },
    {
     "season": 2026,
     "period": 8,
-    "owner": "BobbyeddyB",
+    "owner": "{2DD58181-F630-4730-9581-81F630473005}",
     "team": "Glass Joe",
     "pts": 179.98
    },
    {
     "season": 2025,
     "period": 11,
-    "owner": "BobbyeddyB",
+    "owner": "{2DD58181-F630-4730-9581-81F630473005}",
     "team": "Saja Boys",
     "pts": 179.58
    },
    {
     "season": 2026,
     "period": 5,
-    "owner": "RPT0777",
+    "owner": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
     "team": "Empty Nesters",
     "pts": 177.54
    }
@@ -2054,72 +2247,72 @@
    {
     "season": 2026,
     "period": 12,
-    "owner": "eyedocjj",
+    "owner": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
     "team": "Flex Luther",
     "pts": 52.4
    },
    {
     "season": 2024,
     "period": 3,
-    "owner": "silverandblack.27",
+    "owner": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
     "team": "The Replacements",
     "pts": 55.38
    },
    {
+    "season": 2022,
+    "period": 2,
+    "owner": "{E337209E-F336-4F94-9FFF-56759710208D}",
+    "team": "Team 2ITP 1ITS",
+    "pts": 55.48
+   },
+   {
+    "season": 2026,
+    "period": 13,
+    "owner": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+    "team": "This isnt the year!",
+    "pts": 59.5
+   },
+   {
     "season": 2024,
     "period": 1,
-    "owner": "Rohabhabibo",
+    "owner": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
     "team": "Hahaha nice name, i got nothing",
     "pts": 60.66
    },
    {
     "season": 2024,
     "period": 7,
-    "owner": "Rohabhabibo",
+    "owner": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
     "team": "Hahaha nice name, i got nothing",
     "pts": 60.74
    },
    {
     "season": 2025,
     "period": 11,
-    "owner": "Rohabhabibo",
+    "owner": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
     "team": "Maple Maulers",
     "pts": 62.8
    },
    {
     "season": 2026,
     "period": 8,
-    "owner": "eyedocjj",
+    "owner": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
     "team": "Flex Luther",
     "pts": 63.26
    },
    {
-    "season": 2023,
-    "period": 4,
-    "owner": "espn14211458",
-    "team": "3AM  No Limit",
-    "pts": 66.68
+    "season": 2022,
+    "period": 14,
+    "owner": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+    "team": "Team Hab",
+    "pts": 64.66
    },
    {
-    "season": 2026,
-    "period": 1,
-    "owner": "BobbyeddyB",
-    "team": "Glass Joe",
-    "pts": 66.86
-   },
-   {
-    "season": 2025,
-    "period": 2,
-    "owner": "CBPainTrain",
-    "team": "Rectify this",
-    "pts": 67.48
-   },
-   {
-    "season": 2023,
-    "period": 4,
-    "owner": "espn98580191",
-    "team": "ILM Matt Ulrich aka Chest",
-    "pts": 67.76
+    "season": 2022,
+    "period": 3,
+    "owner": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
+    "team": "The wolf of fantasy st",
+    "pts": 66.64
    }
   ],
   "blowouts": [
@@ -2127,8 +2320,8 @@
     "season": 2025,
     "period": 11,
     "playoff": false,
-    "a": "BobbyeddyB",
-    "b": "Rohabhabibo",
+    "a": "{2DD58181-F630-4730-9581-81F630473005}",
+    "b": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
     "a_pts": 179.58,
     "b_pts": 62.8,
     "margin": 116.78
@@ -2137,8 +2330,8 @@
     "season": 2026,
     "period": 2,
     "playoff": false,
-    "a": "CBPainTrain",
-    "b": "kdoggs80",
+    "a": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+    "b": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
     "a_pts": 91.82,
     "b_pts": 206.32,
     "margin": 114.5
@@ -2147,8 +2340,8 @@
     "season": 2026,
     "period": 10,
     "playoff": false,
-    "a": "silverandblack.27",
-    "b": "Rohabhabibo",
+    "a": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+    "b": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
     "a_pts": 176.46,
     "b_pts": 72.06,
     "margin": 104.4
@@ -2157,8 +2350,8 @@
     "season": 2026,
     "period": 10,
     "playoff": false,
-    "a": "kdoggs80",
-    "b": "eyedocjj",
+    "a": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+    "b": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
     "a_pts": 181.54,
     "b_pts": 85.92,
     "margin": 95.62
@@ -2167,8 +2360,8 @@
     "season": 2024,
     "period": 14,
     "playoff": false,
-    "a": "RPT0777",
-    "b": "BobbyeddyB",
+    "a": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+    "b": "{2DD58181-F630-4730-9581-81F630473005}",
     "a_pts": 107.6,
     "b_pts": 199.28,
     "margin": 91.68
@@ -2177,8 +2370,8 @@
     "season": 2024,
     "period": 8,
     "playoff": false,
-    "a": "CBPainTrain",
-    "b": "BobbyeddyB",
+    "a": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+    "b": "{2DD58181-F630-4730-9581-81F630473005}",
     "a_pts": 85.66,
     "b_pts": 174.42,
     "margin": 88.76
@@ -2187,18 +2380,28 @@
     "season": 2024,
     "period": 3,
     "playoff": false,
-    "a": "CBPainTrain",
-    "b": "RPT0777",
+    "a": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+    "b": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
     "a_pts": 91.72,
     "b_pts": 176.38,
     "margin": 84.66
    },
    {
+    "season": 2022,
+    "period": 2,
+    "playoff": false,
+    "a": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+    "b": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+    "a_pts": 86.74,
+    "b_pts": 170.82,
+    "margin": 84.08
+   },
+   {
     "season": 2026,
     "period": 2,
     "playoff": false,
-    "a": "silverandblack.27",
-    "b": "ESPNFAN25233150",
+    "a": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+    "b": "{E337209E-F336-4F94-9FFF-56759710208D}",
     "a_pts": 108.96,
     "b_pts": 186.88,
     "margin": 77.92
@@ -2207,21 +2410,11 @@
     "season": 2023,
     "period": 13,
     "playoff": false,
-    "a": "espn98580191",
-    "b": "CBPainTrain",
+    "a": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+    "b": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
     "a_pts": 170.86,
     "b_pts": 95.36,
     "margin": 75.5
-   },
-   {
-    "season": 2026,
-    "period": 1,
-    "playoff": false,
-    "a": "eyedocjj",
-    "b": "BobbyeddyB",
-    "a_pts": 140.16,
-    "b_pts": 66.86,
-    "margin": 73.3
    }
   ],
   "closest": [
@@ -2229,8 +2422,8 @@
     "season": 2024,
     "period": 9,
     "playoff": false,
-    "a": "RPT0777",
-    "b": "BobbyeddyB",
+    "a": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+    "b": "{2DD58181-F630-4730-9581-81F630473005}",
     "a_pts": 147.44,
     "b_pts": 147.4,
     "margin": 0.04
@@ -2239,8 +2432,8 @@
     "season": 2025,
     "period": 5,
     "playoff": false,
-    "a": "Rohabhabibo",
-    "b": "CBPainTrain",
+    "a": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+    "b": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
     "a_pts": 106.3,
     "b_pts": 106.02,
     "margin": 0.28
@@ -2249,18 +2442,28 @@
     "season": 2025,
     "period": 3,
     "playoff": false,
-    "a": "espn19238790",
-    "b": "CBPainTrain",
+    "a": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
+    "b": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
     "a_pts": 141.58,
     "b_pts": 142.02,
     "margin": 0.44
    },
    {
+    "season": 2022,
+    "period": 7,
+    "playoff": false,
+    "a": "{53F4BC7B-0787-473E-AE4D-63F40E343885}",
+    "b": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
+    "a_pts": 106.0,
+    "b_pts": 105.5,
+    "margin": 0.5
+   },
+   {
     "season": 2024,
     "period": 8,
     "playoff": false,
-    "a": "Rohabhabibo",
-    "b": "espn98580191",
+    "a": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+    "b": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
     "a_pts": 108.28,
     "b_pts": 107.78,
     "margin": 0.5
@@ -2269,8 +2472,8 @@
     "season": 2024,
     "period": 10,
     "playoff": false,
-    "a": "RPT0777",
-    "b": "espn98580191",
+    "a": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
+    "b": "{55998201-3D3F-40DC-8A2A-B2A207B4CF4B}",
     "a_pts": 107.38,
     "b_pts": 106.84,
     "margin": 0.54
@@ -2279,8 +2482,8 @@
     "season": 2024,
     "period": 15,
     "playoff": true,
-    "a": "silverandblack.27",
-    "b": "espn14211458",
+    "a": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+    "b": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
     "a_pts": 140.5,
     "b_pts": 139.84,
     "margin": 0.66
@@ -2289,79 +2492,69 @@
     "season": 2023,
     "period": 1,
     "playoff": false,
-    "a": "Rohabhabibo",
-    "b": "espn19238790",
+    "a": "{49B060DB-8F5A-4FA1-B060-DB8F5A8FA154}",
+    "b": "{30D5E2F7-7B9D-45D4-BD1A-C41F3923B81C}",
     "a_pts": 103.96,
     "b_pts": 103.22,
     "margin": 0.74
    },
    {
+    "season": 2022,
+    "period": 14,
+    "playoff": false,
+    "a": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+    "b": "{2DD58181-F630-4730-9581-81F630473005}",
+    "a_pts": 122.7,
+    "b_pts": 121.86,
+    "margin": 0.84
+   },
+   {
     "season": 2023,
     "period": 11,
     "playoff": false,
-    "a": "eyedocjj",
-    "b": "funblood",
+    "a": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
+    "b": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
     "a_pts": 130.68,
     "b_pts": 131.6,
     "margin": 0.92
-   },
-   {
-    "season": 2025,
-    "period": 1,
-    "playoff": false,
-    "a": "eyedocjj",
-    "b": "BobbyeddyB",
-    "a_pts": 134.02,
-    "b_pts": 133.06,
-    "margin": 0.96
-   },
-   {
-    "season": 2025,
-    "period": 12,
-    "playoff": false,
-    "a": "CBPainTrain",
-    "b": "funblood",
-    "a_pts": 99.02,
-    "b_pts": 98.04,
-    "margin": 0.98
    }
   ],
   "best_seasons_pf": [
    {
     "season": 2026,
-    "owner": "silverandblack.27",
-    "team": "CMC Music Factory",
-    "w": 9,
-    "l": 3,
+    "owner": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+    "team": "Ugh...Yeah...What...Football!",
+    "w": 8,
+    "l": 5,
     "t": 0,
-    "pf": 1739.2,
-    "pa": 1509.2,
-    "reg_rank": 1,
-    "final_rank": null,
+    "pf": 1883.5,
+    "pa": 1456.6,
+    "reg_rank": 5,
+    "final_rank": 0,
     "playoffs": false,
     "champion": false,
-    "allplay_pct": 0.803,
+    "allplay_pct": 0.72,
     "complete": false
    },
    {
     "season": 2026,
-    "owner": "kdoggs80",
-    "team": "Ugh...Yeah...What...Football!",
-    "w": 7,
-    "l": 5,
+    "owner": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+    "team": "CMC Music Factory",
+    "w": 9,
+    "l": 4,
     "t": 0,
-    "pf": 1724.7,
-    "pa": 1359.7,
-    "reg_rank": 5,
-    "final_rank": null,
+    "pf": 1835.0,
+    "pa": 1620.6,
+    "reg_rank": 2,
+    "final_rank": 0,
     "playoffs": false,
     "champion": false,
-    "allplay_pct": 0.697,
+    "allplay_pct": 0.762,
     "complete": false
    },
    {
     "season": 2024,
-    "owner": "kdoggs80",
+    "owner": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
     "team": "Ugh...Yeah...What...Football!",
     "w": 10,
     "l": 3,
@@ -2377,7 +2570,7 @@
    },
    {
     "season": 2024,
-    "owner": "BobbyeddyB",
+    "owner": "{2DD58181-F630-4730-9581-81F630473005}",
     "team": "Lucero's Bail Bonds",
     "w": 12,
     "l": 1,
@@ -2393,7 +2586,7 @@
    },
    {
     "season": 2025,
-    "owner": "BobbyeddyB",
+    "owner": "{2DD58181-F630-4730-9581-81F630473005}",
     "team": "Saja Boys",
     "w": 10,
     "l": 4,
@@ -2409,7 +2602,7 @@
    },
    {
     "season": 2023,
-    "owner": "BobbyeddyB",
+    "owner": "{2DD58181-F630-4730-9581-81F630473005}",
     "team": "De'Von Corleone",
     "w": 7,
     "l": 7,
@@ -2425,7 +2618,7 @@
    },
    {
     "season": 2023,
-    "owner": "kdoggs80",
+    "owner": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
     "team": "Ugh...Yeah...What...Football!",
     "w": 9,
     "l": 5,
@@ -2441,23 +2634,39 @@
    },
    {
     "season": 2026,
-    "owner": "espn14211458",
+    "owner": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
     "team": "3AM  No Limit",
     "w": 9,
-    "l": 3,
+    "l": 4,
     "t": 0,
-    "pf": 1550.8,
-    "pa": 1329.8,
-    "reg_rank": 2,
-    "final_rank": null,
+    "pf": 1696.2,
+    "pa": 1479.1,
+    "reg_rank": 3,
+    "final_rank": 0,
     "playoffs": false,
     "champion": false,
-    "allplay_pct": 0.636,
+    "allplay_pct": 0.65,
     "complete": false
    },
    {
+    "season": 2022,
+    "owner": "{2DD58181-F630-4730-9581-81F630473005}",
+    "team": "Kuhner Murray",
+    "w": 9,
+    "l": 5,
+    "t": 0,
+    "pf": 1808.7,
+    "pa": 1694.5,
+    "reg_rank": 3,
+    "final_rank": 5,
+    "playoffs": true,
+    "champion": false,
+    "allplay_pct": 0.721,
+    "complete": true
+   },
+   {
     "season": 2024,
-    "owner": "RPT0777",
+    "owner": "{D53121E0-6B29-4CB1-AEB4-8FE4D8012F26}",
     "team": "Lambeau Calrissian",
     "w": 10,
     "l": 3,
@@ -2469,22 +2678,6 @@
     "playoffs": true,
     "champion": false,
     "allplay_pct": 0.59,
-    "complete": true
-   },
-   {
-    "season": 2025,
-    "owner": "espn14211458",
-    "team": "3AM  No Limit",
-    "w": 10,
-    "l": 4,
-    "t": 0,
-    "pf": 1773.7,
-    "pa": 1692.7,
-    "reg_rank": 2,
-    "final_rank": 1,
-    "playoffs": true,
-    "champion": true,
-    "allplay_pct": 0.688,
     "complete": true
    }
   ]
