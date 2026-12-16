@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 10,
- "current_week": 14,
+ "current_week": 15,
  "stale": true,
  "league": "Kuhn and Friends",
  "scoring": {
@@ -170,18 +170,6 @@
      "match": ""
     },
     {
-     "name": "Shedeur Sanders",
-     "pos": "QB",
-     "team": "CLE",
-     "n": "shedeur sanders",
-     "pts": 6.83,
-     "inj": "NA",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
-    },
-    {
      "name": "Aidan O'Connell",
      "pos": "QB",
      "team": "LVR",
@@ -199,6 +187,18 @@
      "team": "NO",
      "n": "spencer rattler",
      "pts": 3.03,
+     "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
+    },
+    {
+     "name": "Carson Wentz",
+     "pos": "QB",
+     "team": "MIN",
+     "n": "carson wentz",
+     "pts": 3.0,
      "inj": "NA",
      "out": false,
      "rostered": false,
@@ -333,6 +333,18 @@
      "match": ""
     },
     {
+     "name": "Chris Rodriguez",
+     "pos": "RB",
+     "team": "JAC",
+     "n": "chris rodriguez",
+     "pts": 6.51,
+     "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
+    },
+    {
      "name": "Keaton Mitchell",
      "pos": "RB",
      "team": "LAC",
@@ -386,18 +398,6 @@
      "team": "GB",
      "n": "kaleb johnson",
      "pts": 5.13,
-     "inj": "NA",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
-    },
-    {
-     "name": "Lan Larison",
-     "pos": "RB",
-     "team": "NE",
-     "n": "lan larison",
-     "pts": 4.59,
      "inj": "NA",
      "out": false,
      "rostered": false,
@@ -484,6 +484,18 @@
      "match": ""
     },
     {
+     "name": "Germie Bernard",
+     "pos": "WR",
+     "team": "PIT",
+     "n": "germie bernard",
+     "pts": 10.32,
+     "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
+    },
+    {
      "name": "Ryan Flournoy",
      "pos": "WR",
      "team": "DAL",
@@ -520,6 +532,18 @@
      "match": ""
     },
     {
+     "name": "Konata Mumpfield",
+     "pos": "WR",
+     "team": "LAR",
+     "n": "konata mumpfield",
+     "pts": 8.31,
+     "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
+    },
+    {
      "name": "Nathaniel Dell",
      "pos": "WR",
      "team": "HOU",
@@ -538,6 +562,18 @@
      "n": "reggie virgil",
      "pts": 8.23,
      "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
+    },
+    {
+     "name": "Adonai Mitchell",
+     "pos": "WR",
+     "team": "NYJ",
+     "n": "adonai mitchell",
+     "pts": 8.12,
+     "inj": "Q",
      "out": false,
      "rostered": false,
      "owner": "",
@@ -578,42 +614,6 @@
      "rostered": false,
      "owner": "",
      "match": ""
-    },
-    {
-     "name": "Laquon Treadwell",
-     "pos": "WR",
-     "team": "IND",
-     "n": "laquon treadwell",
-     "pts": 7.39,
-     "inj": "NA",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
-    },
-    {
-     "name": "Demarcus Robinson",
-     "pos": "WR",
-     "team": "SF",
-     "n": "demarcus robinson",
-     "pts": 6.96,
-     "inj": "NA",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
-    },
-    {
-     "name": "Treylon Burks",
-     "pos": "WR",
-     "team": "WAS",
-     "n": "treylon burks",
-     "pts": 6.31,
-     "inj": "NA",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
     }
    ],
    "worst_of_mine": 9.06
@@ -640,6 +640,18 @@
      "team": "NE",
      "n": "hunter henry",
      "pts": 9.71,
+     "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
+    },
+    {
+     "name": "Darren Waller",
+     "pos": "TE",
+     "team": "CAR",
+     "n": "darren waller",
+     "pts": 8.32,
      "inj": "NA",
      "out": false,
      "rostered": false,
@@ -695,11 +707,11 @@
      "match": ""
     },
     {
-     "name": "Pat Freiermuth",
+     "name": "Tyler Higbee",
      "pos": "TE",
-     "team": "PIT",
-     "n": "pat freiermuth",
-     "pts": 7.91,
+     "team": "LAR",
+     "n": "tyler higbee",
+     "pts": 7.89,
      "inj": "NA",
      "out": false,
      "rostered": false,
@@ -707,11 +719,11 @@
      "match": ""
     },
     {
-     "name": "Tyler Higbee",
+     "name": "Dalton Schultz",
      "pos": "TE",
-     "team": "LAR",
-     "n": "tyler higbee",
-     "pts": 7.89,
+     "team": "HOU",
+     "n": "dalton schultz",
+     "pts": 7.72,
      "inj": "NA",
      "out": false,
      "rostered": false,
@@ -736,18 +748,6 @@
      "team": "PIT",
      "n": "darnell washington",
      "pts": 7.08,
-     "inj": "NA",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
-    },
-    {
-     "name": "AJ Barner",
-     "pos": "TE",
-     "team": "SEA",
-     "n": "aj barner",
-     "pts": 7.02,
      "inj": "NA",
      "out": false,
      "rostered": false,
@@ -834,18 +834,6 @@
      "match": ""
     },
     {
-     "name": "Spencer Shrader",
-     "pos": "K",
-     "team": "IND",
-     "n": "spencer shrader",
-     "pts": 9.1,
-     "inj": "NA",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
-    },
-    {
      "name": "Jake Moody",
      "pos": "K",
      "team": "ATL",
@@ -863,18 +851,6 @@
      "team": "CLE",
      "n": "andre szmyt",
      "pts": 8.43,
-     "inj": "NA",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
-    },
-    {
-     "name": "Cameron Dicker",
-     "pos": "K",
-     "team": "LAC",
-     "n": "cameron dicker",
-     "pts": 8.21,
      "inj": "NA",
      "out": false,
      "rostered": false,
@@ -935,6 +911,30 @@
      "team": "MIA",
      "n": "zane gonzalez",
      "pts": 7.44,
+     "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
+    },
+    {
+     "name": "Riley Patterson",
+     "pos": "K",
+     "team": "BAL",
+     "n": "riley patterson",
+     "pts": 7.41,
+     "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
+    },
+    {
+     "name": "Ryan Fitzgerald",
+     "pos": "K",
+     "team": "CAR",
+     "n": "ryan fitzgerald",
+     "pts": 7.3,
      "inj": "NA",
      "out": false,
      "rostered": false,

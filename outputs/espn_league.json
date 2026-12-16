@@ -244,78 +244,65 @@
      "pos": "RB",
      "team": "PIT",
      "espn_id": 4038815,
-     "slot": "BENCH",
+     "slot": "RB",
      "keeper": true,
      "keeper_price": 6,
      "acq": "DRAFT",
-     "inj": "QUESTIONABLE",
+     "inj": "ACTIVE",
      "season_pts": 217.3,
-     "last_pts": 0.3
+     "last_pts": 4.5
     },
     {
      "name": "Garrett Wilson",
      "pos": "WR",
      "team": "NYJ",
      "espn_id": 4569618,
-     "slot": "BENCH",
+     "slot": "WR",
      "keeper": true,
      "keeper_price": 23,
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 99.5,
-     "last_pts": null
-    },
-    {
-     "name": "Brandon Aubrey",
-     "pos": "K",
-     "team": "DAL",
-     "espn_id": 3953687,
-     "slot": "K",
-     "keeper": true,
-     "keeper_price": 3,
-     "acq": "DRAFT",
-     "inj": "ACTIVE",
-     "season_pts": 190.6,
-     "last_pts": 4.0
+     "last_pts": 9.6
     },
     {
      "name": "D'Andre Swift",
      "pos": "RB",
      "team": "CHI",
      "espn_id": 4259545,
-     "slot": "RB",
+     "slot": "BENCH",
      "keeper": true,
      "keeper_price": 11,
      "acq": "DRAFT",
-     "inj": "QUESTIONABLE",
+     "inj": "ACTIVE",
      "season_pts": 230.6,
-     "last_pts": 3.5
+     "last_pts": 0.0
     },
     {
      "name": "Quinshon Judkins",
      "pos": "RB",
      "team": "CLE",
      "espn_id": 4685702,
-     "slot": "FLEX",
+     "slot": "BENCH",
      "keeper": true,
      "keeper_price": 1,
      "acq": "DRAFT",
      "inj": "QUESTIONABLE",
      "season_pts": 169.8,
-     "last_pts": 10.4
+     "last_pts": 0.0
     },
     {
      "name": "Javonte Williams",
      "pos": "RB",
      "team": "DAL",
      "espn_id": 4361579,
-     "slot": "RB",
+     "slot": "BENCH",
      "keeper": true,
      "keeper_price": 13,
      "acq": "DRAFT",
-     "inj": "QUESTIONABLE",
+     "inj": "ACTIVE",
      "season_pts": 244.8,
-     "last_pts": 7.6
+     "last_pts": null
     },
     {
      "name": "Jared Goff",
@@ -328,20 +315,20 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 378.1,
-     "last_pts": 17.3
+     "last_pts": 29.8
     },
     {
      "name": "Dalton Kincaid",
      "pos": "TE",
      "team": "BUF",
      "espn_id": 4385690,
-     "slot": "BENCH",
+     "slot": "FLEX",
      "keeper": true,
      "keeper_price": 7,
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 126.1,
-     "last_pts": 14.1
+     "last_pts": 7.8
     },
     {
      "name": "Ollie Gordon II",
@@ -354,7 +341,7 @@
      "acq": "ADD",
      "inj": "QUESTIONABLE",
      "season_pts": 54.1,
-     "last_pts": 5.6
+     "last_pts": 0.0
     },
     {
      "name": "Brenton Strange",
@@ -365,7 +352,7 @@
      "keeper": false,
      "keeper_price": 0,
      "acq": "ADD",
-     "inj": "QUESTIONABLE",
+     "inj": "ACTIVE",
      "season_pts": 118.0,
      "last_pts": 0.0
     },
@@ -378,9 +365,9 @@
      "keeper": true,
      "keeper_price": 17,
      "acq": "ADD",
-     "inj": "ACTIVE",
+     "inj": "QUESTIONABLE",
      "season_pts": 112.8,
-     "last_pts": 10.8
+     "last_pts": 9.8
     },
     {
      "name": "KC Concepcion",
@@ -391,35 +378,22 @@
      "keeper": true,
      "keeper_price": 13,
      "acq": "ADD",
-     "inj": "QUESTIONABLE",
-     "season_pts": 129.8,
-     "last_pts": 17.4
-    },
-    {
-     "name": "Seth McGowan",
-     "pos": "RB",
-     "team": "IND",
-     "espn_id": 4686468,
-     "slot": "BENCH",
-     "keeper": false,
-     "keeper_price": 0,
-     "acq": "ADD",
-     "inj": "QUESTIONABLE",
-     "season_pts": 48.2,
-     "last_pts": null
+     "inj": "ACTIVE",
+     "season_pts": 146.7,
+     "last_pts": 16.9
     },
     {
      "name": "Tank Dell",
      "pos": "WR",
      "team": "HOU",
      "espn_id": 4366031,
-     "slot": "WR",
+     "slot": "BENCH",
      "keeper": true,
      "keeper_price": 15,
      "acq": "ADD",
      "inj": "QUESTIONABLE",
      "season_pts": 0.0,
-     "last_pts": 6.5
+     "last_pts": 6.0
     },
     {
      "name": "Geno Smith",
@@ -432,20 +406,46 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 229.9,
-     "last_pts": null
+     "last_pts": 15.4
     },
     {
-     "name": "Cardinals D/ST",
+     "name": "Raiders D/ST",
      "pos": "DST",
-     "team": "ARI",
-     "espn_id": -16022,
+     "team": "LVR",
+     "espn_id": -16013,
      "slot": "DST",
      "keeper": false,
      "keeper_price": 0,
      "acq": "ADD",
      "inj": null,
-     "season_pts": 58.0,
-     "last_pts": 2.5
+     "season_pts": 57.5,
+     "last_pts": 0.5
+    },
+    {
+     "name": "Spencer Shrader",
+     "pos": "K",
+     "team": "IND",
+     "espn_id": 4571557,
+     "slot": "K",
+     "keeper": false,
+     "keeper_price": 0,
+     "acq": "ADD",
+     "inj": "ACTIVE",
+     "season_pts": 57.0,
+     "last_pts": 9.0
+    },
+    {
+     "name": "Jaylen Wright",
+     "pos": "RB",
+     "team": "MIA",
+     "espn_id": 4682745,
+     "slot": "RB",
+     "keeper": false,
+     "keeper_price": 0,
+     "acq": "ADD",
+     "inj": "ACTIVE",
+     "season_pts": 49.2,
+     "last_pts": 14.7
     }
    ]
   },
@@ -479,7 +479,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 269.0,
-     "last_pts": 1.9
+     "last_pts": 27.6
     },
     {
      "name": "Luther Burden III",
@@ -492,7 +492,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 127.9,
-     "last_pts": 8.5
+     "last_pts": 14.1
     },
     {
      "name": "Bijan Robinson",
@@ -505,7 +505,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 373.8,
-     "last_pts": 15.2
+     "last_pts": 14.4
     },
     {
      "name": "Drake London",
@@ -518,20 +518,20 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 202.9,
-     "last_pts": 22.8
+     "last_pts": 26.6
     },
     {
      "name": "Justin Herbert",
      "pos": "QB",
      "team": "LAC",
      "espn_id": 4038941,
-     "slot": "BENCH",
+     "slot": "QB",
      "keeper": true,
      "keeper_price": 5,
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 353.9,
-     "last_pts": 7.0
+     "last_pts": 39.6
     },
     {
      "name": "David Montgomery",
@@ -544,7 +544,7 @@
      "acq": "DRAFT",
      "inj": "INJURY_RESERVE",
      "season_pts": 169.9,
-     "last_pts": 7.9
+     "last_pts": 0.0
     },
     {
      "name": "Khalil Shakir",
@@ -557,7 +557,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 167.4,
-     "last_pts": 20.0
+     "last_pts": 21.3
     },
     {
      "name": "Xavier Worthy",
@@ -570,46 +570,33 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 109.9,
-     "last_pts": 8.5
-    },
-    {
-     "name": "Chad Ryland",
-     "pos": "K",
-     "team": "ARI",
-     "espn_id": 4363538,
-     "slot": "K",
-     "keeper": false,
-     "keeper_price": 0,
-     "acq": "ADD",
-     "inj": "ACTIVE",
-     "season_pts": 130.0,
-     "last_pts": 16.0
+     "last_pts": 0.0
     },
     {
      "name": "J.J. McCarthy",
      "pos": "QB",
      "team": "NYG",
      "espn_id": 4433970,
-     "slot": "QB",
+     "slot": "BENCH",
      "keeper": true,
      "keeper_price": 5,
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 161.4,
-     "last_pts": 20.0
+     "last_pts": 15.1
     },
     {
      "name": "Devin Singletary",
      "pos": "RB",
      "team": "NYG",
      "espn_id": 4040761,
-     "slot": "RB",
+     "slot": "BENCH",
      "keeper": true,
      "keeper_price": 8,
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 108.8,
-     "last_pts": 11.2
+     "last_pts": 1.3
     },
     {
      "name": "Chargers D/ST",
@@ -622,33 +609,20 @@
      "acq": "ADD",
      "inj": null,
      "season_pts": 87.5,
-     "last_pts": 4.0
-    },
-    {
-     "name": "Darren Waller",
-     "pos": "TE",
-     "team": "CAR",
-     "espn_id": 2576925,
-     "slot": "TE",
-     "keeper": false,
-     "keeper_price": 0,
-     "acq": "ADD",
-     "inj": "QUESTIONABLE",
-     "season_pts": 88.7,
-     "last_pts": 12.1
+     "last_pts": 11.5
     },
     {
      "name": "Samaje Perine",
      "pos": "RB",
      "team": "CIN",
      "espn_id": 3116389,
-     "slot": "BENCH",
+     "slot": "RB",
      "keeper": false,
      "keeper_price": 0,
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 79.9,
-     "last_pts": 6.7
+     "last_pts": 3.1
     },
     {
      "name": "Kenny Gainwell",
@@ -662,6 +636,32 @@
      "inj": "INJURY_RESERVE",
      "season_pts": 222.3,
      "last_pts": 0.0
+    },
+    {
+     "name": "Pat Freiermuth",
+     "pos": "TE",
+     "team": "PIT",
+     "espn_id": 4361411,
+     "slot": "TE",
+     "keeper": false,
+     "keeper_price": 0,
+     "acq": "ADD",
+     "inj": "ACTIVE",
+     "season_pts": 113.6,
+     "last_pts": 9.2
+    },
+    {
+     "name": "Cameron Dicker",
+     "pos": "K",
+     "team": "LAC",
+     "espn_id": 4362081,
+     "slot": "K",
+     "keeper": true,
+     "keeper_price": 1,
+     "acq": "ADD",
+     "inj": "ACTIVE",
+     "season_pts": 170.0,
+     "last_pts": 5.0
     }
    ]
   },
@@ -682,7 +682,7 @@
      "acq": "DRAFT",
      "inj": "QUESTIONABLE",
      "season_pts": 187.4,
-     "last_pts": 11.1
+     "last_pts": 16.5
     },
     {
      "name": "De'Von Achane",
@@ -708,7 +708,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 227.2,
-     "last_pts": 4.5
+     "last_pts": 15.3
     },
     {
      "name": "Derrick Henry",
@@ -721,7 +721,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 282.5,
-     "last_pts": null
+     "last_pts": 8.6
     },
     {
      "name": "Jayden Daniels",
@@ -732,9 +732,9 @@
      "keeper": true,
      "keeper_price": 14,
      "acq": "DRAFT",
-     "inj": "QUESTIONABLE",
+     "inj": "ACTIVE",
      "season_pts": 135.3,
-     "last_pts": 0.4
+     "last_pts": 16.7
     },
     {
      "name": "Jaylen Waddle",
@@ -747,7 +747,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 194.1,
-     "last_pts": 10.6
+     "last_pts": 9.7
     },
     {
      "name": "Parker Washington",
@@ -772,8 +772,8 @@
      "keeper_price": 2,
      "acq": "DRAFT",
      "inj": "ACTIVE",
-     "season_pts": 129.3,
-     "last_pts": 16.3
+     "season_pts": 140.2,
+     "last_pts": 10.9
     },
     {
      "name": "Kaelon Black",
@@ -785,8 +785,8 @@
      "keeper_price": 5,
      "acq": "DRAFT",
      "inj": "ACTIVE",
-     "season_pts": 60.5,
-     "last_pts": 4.1
+     "season_pts": 73.5,
+     "last_pts": 13.0
     },
     {
      "name": "Caleb Douglas",
@@ -797,9 +797,9 @@
      "keeper": true,
      "keeper_price": 1,
      "acq": "DRAFT",
-     "inj": "ACTIVE",
-     "season_pts": 94.6,
-     "last_pts": 11.0
+     "inj": "QUESTIONABLE",
+     "season_pts": 107.0,
+     "last_pts": 12.4
     },
     {
      "name": "Denzel Boston",
@@ -811,8 +811,8 @@
      "keeper_price": 18,
      "acq": "ADD",
      "inj": "QUESTIONABLE",
-     "season_pts": 108.2,
-     "last_pts": 2.9
+     "season_pts": 111.4,
+     "last_pts": 3.2
     },
     {
      "name": "Kirk Cousins",
@@ -825,7 +825,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 129.5,
-     "last_pts": 26.7
+     "last_pts": 7.5
     },
     {
      "name": "Antonio Williams",
@@ -836,7 +836,7 @@
      "keeper": true,
      "keeper_price": 15,
      "acq": "ADD",
-     "inj": "OUT",
+     "inj": "QUESTIONABLE",
      "season_pts": 101.0,
      "last_pts": 0.0
     },
@@ -851,7 +851,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 0.0,
-     "last_pts": null
+     "last_pts": 19.0
     },
     {
      "name": "Chig Okonkwo",
@@ -864,7 +864,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 124.0,
-     "last_pts": 3.2
+     "last_pts": 4.2
     },
     {
      "name": "Giants D/ST",
@@ -877,7 +877,7 @@
      "acq": "ADD",
      "inj": null,
      "season_pts": 62.5,
-     "last_pts": 1.5
+     "last_pts": -1.0
     }
    ]
   },
@@ -898,7 +898,7 @@
      "acq": "DRAFT",
      "inj": "QUESTIONABLE",
      "season_pts": 367.9,
-     "last_pts": 23.5
+     "last_pts": 0.0
     },
     {
      "name": "Cam Skattebo",
@@ -909,9 +909,9 @@
      "keeper": true,
      "keeper_price": 8,
      "acq": "DRAFT",
-     "inj": "QUESTIONABLE",
+     "inj": "ACTIVE",
      "season_pts": 128.7,
-     "last_pts": 0.0
+     "last_pts": 6.2
     },
     {
      "name": "Drake Maye",
@@ -931,13 +931,13 @@
      "pos": "RB",
      "team": "ARI",
      "espn_id": 4870808,
-     "slot": "BENCH",
+     "slot": "RB",
      "keeper": true,
      "keeper_price": 38,
      "acq": "DRAFT",
      "inj": "INJURY_RESERVE",
      "season_pts": 53.4,
-     "last_pts": 0.0
+     "last_pts": null
     },
     {
      "name": "Tetairoa McMillan",
@@ -950,7 +950,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 212.4,
-     "last_pts": 22.4
+     "last_pts": 18.1
     },
     {
      "name": "Carnell Tate",
@@ -962,8 +962,8 @@
      "keeper_price": 10,
      "acq": "DRAFT",
      "inj": "ACTIVE",
-     "season_pts": 145.9,
-     "last_pts": 30.7
+     "season_pts": 169.1,
+     "last_pts": 23.2
     },
     {
      "name": "Tee Higgins",
@@ -974,48 +974,35 @@
      "keeper": true,
      "keeper_price": 12,
      "acq": "DRAFT",
-     "inj": "QUESTIONABLE",
+     "inj": "ACTIVE",
      "season_pts": 211.6,
-     "last_pts": 0.0
+     "last_pts": 7.6
     },
     {
      "name": "Aaron Jones Sr.",
      "pos": "RB",
      "team": "MIN",
      "espn_id": 3042519,
-     "slot": "RB",
+     "slot": "BENCH",
      "keeper": true,
      "keeper_price": 17,
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 119.7,
-     "last_pts": 16.8
-    },
-    {
-     "name": "Mark Andrews",
-     "pos": "TE",
-     "team": "BAL",
-     "espn_id": 3116365,
-     "slot": "BENCH",
-     "keeper": true,
-     "keeper_price": 3,
-     "acq": "DRAFT",
-     "inj": "ACTIVE",
-     "season_pts": 131.0,
-     "last_pts": null
+     "last_pts": 9.7
     },
     {
      "name": "Kyle Pitts Sr.",
      "pos": "TE",
      "team": "ATL",
      "espn_id": 4360248,
-     "slot": "TE",
+     "slot": "BENCH",
      "keeper": true,
      "keeper_price": 4,
      "acq": "ADD",
      "inj": "QUESTIONABLE",
      "season_pts": 210.8,
-     "last_pts": 7.4
+     "last_pts": 6.8
     },
     {
      "name": "Tyler Allgeier",
@@ -1028,20 +1015,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 123.0,
-     "last_pts": 21.8
-    },
-    {
-     "name": "Chiefs D/ST",
-     "pos": "DST",
-     "team": "KC",
-     "espn_id": -16012,
-     "slot": "DST",
-     "keeper": false,
-     "keeper_price": 0,
-     "acq": "ADD",
-     "inj": null,
-     "season_pts": 74.0,
-     "last_pts": 6.5
+     "last_pts": null
     },
     {
      "name": "Cam Ward",
@@ -1054,7 +1028,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 230.7,
-     "last_pts": 30.1
+     "last_pts": 25.5
     },
     {
      "name": "Cairo Santos",
@@ -1067,7 +1041,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 132.0,
-     "last_pts": 10.0
+     "last_pts": 14.0
     },
     {
      "name": "Sam Darnold",
@@ -1080,20 +1054,46 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 305.4,
-     "last_pts": 6.3
+     "last_pts": 39.4
     },
     {
-     "name": "Malachi Fields",
-     "pos": "WR",
-     "team": "NYG",
-     "espn_id": 4682648,
+     "name": "Cade Otton",
+     "pos": "TE",
+     "team": "TB",
+     "espn_id": 4243331,
+     "slot": "TE",
+     "keeper": false,
+     "keeper_price": 0,
+     "acq": "ADD",
+     "inj": "ACTIVE",
+     "season_pts": 122.2,
+     "last_pts": 21.5
+    },
+    {
+     "name": "Eagles D/ST",
+     "pos": "DST",
+     "team": "PHI",
+     "espn_id": -16021,
+     "slot": "DST",
+     "keeper": true,
+     "keeper_price": 2,
+     "acq": "ADD",
+     "inj": null,
+     "season_pts": 103.0,
+     "last_pts": 2.0
+    },
+    {
+     "name": "Isiah Pacheco",
+     "pos": "RB",
+     "team": "DET",
+     "espn_id": 4361529,
      "slot": "BENCH",
      "keeper": false,
      "keeper_price": 0,
      "acq": "ADD",
      "inj": "ACTIVE",
-     "season_pts": 95.9,
-     "last_pts": 4.4
+     "season_pts": 87.3,
+     "last_pts": 8.7
     }
    ]
   },
@@ -1114,20 +1114,20 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 314.6,
-     "last_pts": 29.2
+     "last_pts": 15.0
     },
     {
      "name": "Rashee Rice",
      "pos": "WR",
      "team": "KC",
      "espn_id": 4428331,
-     "slot": "WR",
+     "slot": "BENCH",
      "keeper": true,
      "keeper_price": 32,
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 150.1,
-     "last_pts": 9.2
+     "last_pts": 5.5
     },
     {
      "name": "Joe Burrow",
@@ -1138,9 +1138,9 @@
      "keeper": true,
      "keeper_price": 6,
      "acq": "DRAFT",
-     "inj": "QUESTIONABLE",
+     "inj": "ACTIVE",
      "season_pts": 173.5,
-     "last_pts": 11.2
+     "last_pts": 15.7
     },
     {
      "name": "George Kittle",
@@ -1153,7 +1153,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 161.5,
-     "last_pts": 14.8
+     "last_pts": 11.0
     },
     {
      "name": "Bucky Irving",
@@ -1164,48 +1164,48 @@
      "keeper": true,
      "keeper_price": 1,
      "acq": "DRAFT",
-     "inj": "ACTIVE",
+     "inj": "QUESTIONABLE",
      "season_pts": 139.5,
-     "last_pts": 20.8
+     "last_pts": 9.8
     },
     {
      "name": "Dylan Sampson",
      "pos": "RB",
      "team": "CLE",
      "espn_id": 5081397,
-     "slot": "BENCH",
+     "slot": "RB",
      "keeper": true,
      "keeper_price": 5,
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 88.6,
-     "last_pts": 10.1
+     "last_pts": 16.1
     },
     {
      "name": "Matthew Golden",
      "pos": "WR",
      "team": "GB",
      "espn_id": 4701936,
-     "slot": "FLEX",
+     "slot": "WR",
      "keeper": true,
      "keeper_price": 10,
      "acq": "DRAFT",
-     "inj": "QUESTIONABLE",
+     "inj": "ACTIVE",
      "season_pts": 70.0,
-     "last_pts": 25.6
+     "last_pts": 25.4
     },
     {
      "name": "Zach Charbonnet",
      "pos": "RB",
      "team": "SEA",
      "espn_id": 4426385,
-     "slot": "RB",
+     "slot": "FLEX",
      "keeper": true,
      "keeper_price": 11,
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 181.4,
-     "last_pts": 26.5
+     "last_pts": 16.9
     },
     {
      "name": "Braelon Allen",
@@ -1218,20 +1218,20 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 16.3,
-     "last_pts": null
+     "last_pts": 8.3
     },
     {
      "name": "Steelers D/ST",
      "pos": "DST",
      "team": "PIT",
      "espn_id": -16023,
-     "slot": "BENCH",
+     "slot": "DST",
      "keeper": true,
      "keeper_price": 1,
      "acq": "ADD",
      "inj": null,
      "season_pts": 96.0,
-     "last_pts": 6.5
+     "last_pts": 2.0
     },
     {
      "name": "Alvin Kamara",
@@ -1256,8 +1256,8 @@
      "keeper_price": 0,
      "acq": "ADD",
      "inj": "ACTIVE",
-     "season_pts": 62.6,
-     "last_pts": null
+     "season_pts": 67.5,
+     "last_pts": 4.9
     },
     {
      "name": "DeMario Douglas",
@@ -1270,20 +1270,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 95.8,
-     "last_pts": 12.6
-    },
-    {
-     "name": "Buccaneers D/ST",
-     "pos": "DST",
-     "team": "TB",
-     "espn_id": -16027,
-     "slot": "DST",
-     "keeper": false,
-     "keeper_price": 0,
-     "acq": "ADD",
-     "inj": null,
-     "season_pts": 73.5,
-     "last_pts": 8.0
+     "last_pts": 8.1
     },
     {
      "name": "Evan McPherson",
@@ -1296,7 +1283,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 137.0,
-     "last_pts": 4.0
+     "last_pts": 16.0
     },
     {
      "name": "Lamar Jackson",
@@ -1309,7 +1296,20 @@
      "acq": "ADD",
      "inj": "INJURY_RESERVE",
      "season_pts": 266.9,
-     "last_pts": null
+     "last_pts": 0.0
+    },
+    {
+     "name": "Jaguars D/ST",
+     "pos": "DST",
+     "team": "JAC",
+     "espn_id": -16030,
+     "slot": "BENCH",
+     "keeper": true,
+     "keeper_price": 4,
+     "acq": "ADD",
+     "inj": null,
+     "season_pts": 117.0,
+     "last_pts": 7.5
     }
    ]
   },
@@ -1337,13 +1337,13 @@
      "pos": "QB",
      "team": "LAR",
      "espn_id": 12483,
-     "slot": "QB",
+     "slot": "BENCH",
      "keeper": true,
      "keeper_price": 6,
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 453.4,
-     "last_pts": 12.2
+     "last_pts": 7.0
     },
     {
      "name": "Brock Bowers",
@@ -1356,7 +1356,7 @@
      "acq": "DRAFT",
      "inj": "QUESTIONABLE",
      "season_pts": 176.2,
-     "last_pts": null
+     "last_pts": 8.5
     },
     {
      "name": "Christian McCaffrey",
@@ -1369,7 +1369,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 416.6,
-     "last_pts": 24.8
+     "last_pts": 13.6
     },
     {
      "name": "Zay Flowers",
@@ -1380,22 +1380,22 @@
      "keeper": true,
      "keeper_price": 13,
      "acq": "DRAFT",
-     "inj": "ACTIVE",
+     "inj": "QUESTIONABLE",
      "season_pts": 246.3,
-     "last_pts": null
+     "last_pts": 19.8
     },
     {
      "name": "Dak Prescott",
      "pos": "QB",
      "team": "DAL",
      "espn_id": 2577417,
-     "slot": "BENCH",
+     "slot": "QB",
      "keeper": true,
      "keeper_price": 4,
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 385.8,
-     "last_pts": 12.8
+     "last_pts": null
     },
     {
      "name": "Mike Evans",
@@ -1408,7 +1408,7 @@
      "acq": "DRAFT",
      "inj": "QUESTIONABLE",
      "season_pts": 84.8,
-     "last_pts": 9.4
+     "last_pts": 2.8
     },
     {
      "name": "DK Metcalf",
@@ -1421,7 +1421,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 187.2,
-     "last_pts": 9.9
+     "last_pts": 12.1
     },
     {
      "name": "Jaylen Warren",
@@ -1434,7 +1434,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 217.1,
-     "last_pts": 11.7
+     "last_pts": 9.4
     },
     {
      "name": "Chuba Hubbard",
@@ -1447,7 +1447,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 126.4,
-     "last_pts": 13.2
+     "last_pts": 39.5
     },
     {
      "name": "Deebo Samuel Sr.",
@@ -1460,7 +1460,7 @@
      "acq": "DRAFT",
      "inj": "QUESTIONABLE",
      "season_pts": 188.2,
-     "last_pts": 0.0
+     "last_pts": 14.2
     },
     {
      "name": "Michael Mayer",
@@ -1473,7 +1473,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 73.8,
-     "last_pts": null
+     "last_pts": 5.7
     },
     {
      "name": "Jake Bates",
@@ -1486,7 +1486,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 152.0,
-     "last_pts": 8.0
+     "last_pts": 9.0
     },
     {
      "name": "Mack Hollins",
@@ -1499,7 +1499,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 113.4,
-     "last_pts": 9.2
+     "last_pts": 3.4
     },
     {
      "name": "Vikings D/ST",
@@ -1512,20 +1512,20 @@
      "acq": "ADD",
      "inj": null,
      "season_pts": 100.5,
-     "last_pts": 4.5
+     "last_pts": 8.5
     },
     {
-     "name": "Dalton Schultz",
-     "pos": "TE",
-     "team": "HOU",
-     "espn_id": 3117256,
+     "name": "Shedeur Sanders",
+     "pos": "QB",
+     "team": "CLE",
+     "espn_id": 4432762,
      "slot": "BENCH",
-     "keeper": false,
-     "keeper_price": 0,
+     "keeper": true,
+     "keeper_price": 3,
      "acq": "ADD",
      "inj": "ACTIVE",
-     "season_pts": 177.7,
-     "last_pts": 1.5
+     "season_pts": 109.9,
+     "last_pts": 17.7
     }
    ]
   },
@@ -1546,7 +1546,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 188.5,
-     "last_pts": null
+     "last_pts": 6.4
     },
     {
      "name": "Omarion Hampton",
@@ -1559,7 +1559,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 135.7,
-     "last_pts": 4.9
+     "last_pts": 12.9
     },
     {
      "name": "Caleb Williams",
@@ -1572,7 +1572,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 380.2,
-     "last_pts": 27.2
+     "last_pts": 21.9
     },
     {
      "name": "Jadarian Price",
@@ -1598,7 +1598,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 146.1,
-     "last_pts": 29.9
+     "last_pts": 10.3
     },
     {
      "name": "A.J. Brown",
@@ -1624,7 +1624,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 146.7,
-     "last_pts": 7.8
+     "last_pts": 16.2
     },
     {
      "name": "Blake Corum",
@@ -1637,7 +1637,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 122.2,
-     "last_pts": 13.0
+     "last_pts": 12.1
     },
     {
      "name": "Josh Downs",
@@ -1650,7 +1650,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 137.4,
-     "last_pts": 16.6
+     "last_pts": 3.7
     },
     {
      "name": "Jordyn Tyson",
@@ -1662,8 +1662,8 @@
      "keeper_price": 1,
      "acq": "DRAFT",
      "inj": "ACTIVE",
-     "season_pts": 39.6,
-     "last_pts": 5.8
+     "season_pts": 51.2,
+     "last_pts": 11.6
     },
     {
      "name": "Jordan Love",
@@ -1676,7 +1676,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 289.1,
-     "last_pts": 30.8
+     "last_pts": 35.3
     },
     {
      "name": "Tyler Bass",
@@ -1689,7 +1689,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 0.0,
-     "last_pts": 7.0
+     "last_pts": 4.0
     },
     {
      "name": "Bengals D/ST",
@@ -1702,7 +1702,7 @@
      "acq": "ADD",
      "inj": null,
      "season_pts": 65.0,
-     "last_pts": 2.0
+     "last_pts": 12.0
     },
     {
      "name": "Bears D/ST",
@@ -1715,7 +1715,7 @@
      "acq": "ADD",
      "inj": null,
      "season_pts": 87.5,
-     "last_pts": 10.0
+     "last_pts": 1.0
     },
     {
      "name": "Makai Lemon",
@@ -1727,8 +1727,8 @@
      "keeper_price": 0,
      "acq": "ADD",
      "inj": "ACTIVE",
-     "season_pts": 96.2,
-     "last_pts": 5.1
+     "season_pts": 104.9,
+     "last_pts": 8.7
     },
     {
      "name": "Sam Roush",
@@ -1740,8 +1740,8 @@
      "keeper_price": 1,
      "acq": "ADD",
      "inj": "ACTIVE",
-     "season_pts": 21.6,
-     "last_pts": 0.0
+     "season_pts": 25.4,
+     "last_pts": 3.8
     }
    ]
   },
@@ -1756,13 +1756,13 @@
      "pos": "RB",
      "team": "LAR",
      "espn_id": 4430737,
-     "slot": "RB",
+     "slot": "BENCH",
      "keeper": true,
      "keeper_price": 12,
      "acq": "DRAFT",
      "inj": "QUESTIONABLE",
      "season_pts": 265.3,
-     "last_pts": 2.5
+     "last_pts": 3.5
     },
     {
      "name": "Jameson Williams",
@@ -1775,20 +1775,20 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 219.9,
-     "last_pts": 3.4
+     "last_pts": 31.5
     },
     {
      "name": "Ashton Jeanty",
      "pos": "RB",
      "team": "LVR",
      "espn_id": 4890973,
-     "slot": "BENCH",
+     "slot": "RB",
      "keeper": true,
      "keeper_price": 66,
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 246.1,
-     "last_pts": null
+     "last_pts": 12.5
     },
     {
      "name": "Josh Jacobs",
@@ -1801,7 +1801,7 @@
      "acq": "DRAFT",
      "inj": "QUESTIONABLE",
      "season_pts": 239.1,
-     "last_pts": 10.7
+     "last_pts": 18.1
     },
     {
      "name": "DJ Moore",
@@ -1814,7 +1814,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 173.2,
-     "last_pts": 7.5
+     "last_pts": 21.0
     },
     {
      "name": "Woody Marks",
@@ -1827,7 +1827,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 151.1,
-     "last_pts": 7.9
+     "last_pts": 8.5
     },
     {
      "name": "Devaughn Vele",
@@ -1840,7 +1840,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 66.3,
-     "last_pts": 12.0
+     "last_pts": 6.1
     },
     {
      "name": "Bryce Young",
@@ -1853,7 +1853,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 279.0,
-     "last_pts": 24.2
+     "last_pts": 36.2
     },
     {
      "name": "Keenan Allen",
@@ -1866,20 +1866,20 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 182.7,
-     "last_pts": 22.9
+     "last_pts": 5.9
     },
     {
      "name": "Bills D/ST",
      "pos": "DST",
      "team": "BUF",
      "espn_id": -16002,
-     "slot": "BENCH",
+     "slot": "DST",
      "keeper": false,
      "keeper_price": 0,
      "acq": "ADD",
      "inj": null,
      "season_pts": 89.0,
-     "last_pts": 3.0
+     "last_pts": -2.0
     },
     {
      "name": "Justice Hill",
@@ -1892,7 +1892,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 65.2,
-     "last_pts": null
+     "last_pts": 12.9
     },
     {
      "name": "Patrick Mahomes",
@@ -1903,9 +1903,9 @@
      "keeper": true,
      "keeper_price": 18,
      "acq": "TRADE",
-     "inj": "ACTIVE",
+     "inj": "QUESTIONABLE",
      "season_pts": 340.7,
-     "last_pts": 15.2
+     "last_pts": 20.9
     },
     {
      "name": "Chase Brown",
@@ -1918,7 +1918,7 @@
      "acq": "TRADE",
      "inj": "ACTIVE",
      "season_pts": 282.6,
-     "last_pts": 10.3
+     "last_pts": 21.0
     },
     {
      "name": "Sam LaPorta",
@@ -1931,20 +1931,20 @@
      "acq": "TRADE",
      "inj": "ACTIVE",
      "season_pts": 106.9,
-     "last_pts": 5.3
+     "last_pts": 5.8
     },
     {
      "name": "Packers D/ST",
      "pos": "DST",
      "team": "GB",
      "espn_id": -16009,
-     "slot": "DST",
+     "slot": "BENCH",
      "keeper": true,
      "keeper_price": 1,
      "acq": "ADD",
      "inj": null,
      "season_pts": 65.0,
-     "last_pts": 7.0
+     "last_pts": 0.0
     },
     {
      "name": "Dominic Zvada",
@@ -1956,8 +1956,8 @@
      "keeper_price": 0,
      "acq": "ADD",
      "inj": "ACTIVE",
-     "season_pts": 113.0,
-     "last_pts": 5.0
+     "season_pts": 117.0,
+     "last_pts": 4.0
     }
    ]
   },
@@ -1976,9 +1976,9 @@
      "keeper": true,
      "keeper_price": 34,
      "acq": "DRAFT",
-     "inj": "QUESTIONABLE",
+     "inj": "ACTIVE",
      "season_pts": 57.1,
-     "last_pts": 4.7
+     "last_pts": 13.6
     },
     {
      "name": "Breece Hall",
@@ -1991,7 +1991,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 211.7,
-     "last_pts": null
+     "last_pts": 8.6
     },
     {
      "name": "DeVonta Smith",
@@ -2002,9 +2002,9 @@
      "keeper": true,
      "keeper_price": 20,
      "acq": "DRAFT",
-     "inj": "QUESTIONABLE",
+     "inj": "ACTIVE",
      "season_pts": 201.8,
-     "last_pts": 16.0
+     "last_pts": 0.0
     },
     {
      "name": "Rams D/ST",
@@ -2017,7 +2017,7 @@
      "acq": "DRAFT",
      "inj": null,
      "season_pts": 103.5,
-     "last_pts": 5.0
+     "last_pts": 0.5
     },
     {
      "name": "Tucker Kraft",
@@ -2028,9 +2028,9 @@
      "keeper": true,
      "keeper_price": 11,
      "acq": "DRAFT",
-     "inj": "ACTIVE",
+     "inj": "INJURY_RESERVE",
      "season_pts": 117.2,
-     "last_pts": 3.7
+     "last_pts": 8.7
     },
     {
      "name": "Rhamondre Stevenson",
@@ -2043,7 +2043,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 181.8,
-     "last_pts": 15.6
+     "last_pts": 7.5
     },
     {
      "name": "Malik Washington",
@@ -2069,7 +2069,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 180.9,
-     "last_pts": 17.2
+     "last_pts": 18.0
     },
     {
      "name": "Jonathon Brooks",
@@ -2082,7 +2082,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 0.0,
-     "last_pts": 2.8
+     "last_pts": 14.9
     },
     {
      "name": "Tre' Harris",
@@ -2095,7 +2095,7 @@
      "acq": "DRAFT",
      "inj": "QUESTIONABLE",
      "season_pts": 69.4,
-     "last_pts": 2.9
+     "last_pts": 0.0
     },
     {
      "name": "Bo Nix",
@@ -2108,7 +2108,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 367.8,
-     "last_pts": 28.4
+     "last_pts": 20.2
     },
     {
      "name": "Chris Godwin Jr.",
@@ -2119,9 +2119,9 @@
      "keeper": true,
      "keeper_price": 5,
      "acq": "ADD",
-     "inj": "QUESTIONABLE",
+     "inj": "ACTIVE",
      "season_pts": 83.0,
-     "last_pts": 6.4
+     "last_pts": 0.0
     },
     {
      "name": "Chase McLaughlin",
@@ -2134,7 +2134,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 157.0,
-     "last_pts": 10.0
+     "last_pts": 3.0
     },
     {
      "name": "Panthers D/ST",
@@ -2147,7 +2147,7 @@
      "acq": "ADD",
      "inj": null,
      "season_pts": 83.0,
-     "last_pts": 2.0
+     "last_pts": 1.5
     },
     {
      "name": "Dallas Goedert",
@@ -2173,7 +2173,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 207.6,
-     "last_pts": 17.6
+     "last_pts": 15.1
     }
    ]
   },
@@ -2188,26 +2188,26 @@
      "pos": "WR",
      "team": "DAL",
      "espn_id": 4426354,
-     "slot": "BENCH",
+     "slot": "FLEX",
      "keeper": true,
      "keeper_price": 12,
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 291.9,
-     "last_pts": 5.3
+     "last_pts": null
     },
     {
      "name": "Emeka Egbuka",
      "pos": "WR",
      "team": "TB",
      "espn_id": 4567750,
-     "slot": "WR",
+     "slot": "BENCH",
      "keeper": true,
      "keeper_price": 25,
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 195.7,
-     "last_pts": 10.7
+     "last_pts": 8.9
     },
     {
      "name": "Jonathan Taylor",
@@ -2220,7 +2220,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 363.3,
-     "last_pts": null
+     "last_pts": 23.5
     },
     {
      "name": "Ka'imi Fairbairn",
@@ -2233,20 +2233,20 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 194.0,
-     "last_pts": 4.0
+     "last_pts": 15.0
     },
     {
      "name": "Saquon Barkley",
      "pos": "RB",
      "team": "PHI",
      "espn_id": 3929630,
-     "slot": "RB",
+     "slot": "BENCH",
      "keeper": true,
      "keeper_price": 61,
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 233.3,
-     "last_pts": 23.8
+     "last_pts": 6.1
     },
     {
      "name": "Trevor Lawrence",
@@ -2257,22 +2257,22 @@
      "keeper": true,
      "keeper_price": 4,
      "acq": "DRAFT",
-     "inj": "ACTIVE",
+     "inj": "QUESTIONABLE",
      "season_pts": 411.2,
-     "last_pts": 13.6
+     "last_pts": 11.2
     },
     {
      "name": "Bhayshul Tuten",
      "pos": "RB",
      "team": "JAC",
      "espn_id": 4882093,
-     "slot": "FLEX",
+     "slot": "RB",
      "keeper": true,
      "keeper_price": 8,
      "acq": "DRAFT",
      "inj": "QUESTIONABLE",
      "season_pts": 89.6,
-     "last_pts": 0.0
+     "last_pts": 13.9
     },
     {
      "name": "Isaiah Likely",
@@ -2285,7 +2285,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 62.7,
-     "last_pts": 18.7
+     "last_pts": 19.6
     },
     {
      "name": "Christian Watson",
@@ -2296,48 +2296,22 @@
      "keeper": true,
      "keeper_price": 14,
      "acq": "DRAFT",
-     "inj": "QUESTIONABLE",
+     "inj": "ACTIVE",
      "season_pts": 132.4,
-     "last_pts": 20.3
+     "last_pts": 16.8
     },
     {
      "name": "Jalen Coker",
      "pos": "WR",
      "team": "CAR",
      "espn_id": 4695883,
-     "slot": "BENCH",
+     "slot": "WR",
      "keeper": true,
      "keeper_price": 2,
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 91.4,
-     "last_pts": 2.0
-    },
-    {
-     "name": "Chris Rodriguez Jr.",
-     "pos": "RB",
-     "team": "JAC",
-     "espn_id": 4362619,
-     "slot": "BENCH",
-     "keeper": true,
-     "keeper_price": 2,
-     "acq": "ADD",
-     "inj": "ACTIVE",
-     "season_pts": 92.0,
-     "last_pts": 3.2
-    },
-    {
-     "name": "Adonai Mitchell",
-     "pos": "WR",
-     "team": "NYJ",
-     "espn_id": 4597500,
-     "slot": "BENCH",
-     "keeper": true,
-     "keeper_price": 10,
-     "acq": "ADD",
-     "inj": "ACTIVE",
-     "season_pts": 88.9,
-     "last_pts": null
+     "last_pts": 17.0
     },
     {
      "name": "49ers D/ST",
@@ -2350,7 +2324,7 @@
      "acq": "ADD",
      "inj": null,
      "season_pts": 64.0,
-     "last_pts": 2.5
+     "last_pts": 9.0
     },
     {
      "name": "Brandon Aiyuk",
@@ -2366,30 +2340,56 @@
      "last_pts": null
     },
     {
-     "name": "Joe Milton III",
-     "pos": "QB",
-     "team": "PHI",
-     "espn_id": 4360698,
+     "name": "Pat Bryant",
+     "pos": "WR",
+     "team": "DEN",
+     "espn_id": 4600981,
      "slot": "BENCH",
-     "keeper": false,
-     "keeper_price": 0,
+     "keeper": true,
+     "keeper_price": 11,
      "acq": "ADD",
      "inj": "ACTIVE",
-     "season_pts": 15.3,
-     "last_pts": 15.8
+     "season_pts": 74.8,
+     "last_pts": 17.9
     },
     {
-     "name": "Jake Elliott",
-     "pos": "K",
-     "team": "PHI",
-     "espn_id": 3050478,
+     "name": "Browns D/ST",
+     "pos": "DST",
+     "team": "CLE",
+     "espn_id": -16005,
+     "slot": "BENCH",
+     "keeper": true,
+     "keeper_price": 2,
+     "acq": "ADD",
+     "inj": null,
+     "season_pts": 103.5,
+     "last_pts": 7.5
+    },
+    {
+     "name": "Sione Vaki",
+     "pos": "RB",
+     "team": "DET",
+     "espn_id": 4912274,
      "slot": "BENCH",
      "keeper": false,
      "keeper_price": 0,
      "acq": "ADD",
+     "inj": "QUESTIONABLE",
+     "season_pts": 0.4,
+     "last_pts": 6.4
+    },
+    {
+     "name": "Brandon Aubrey",
+     "pos": "K",
+     "team": "DAL",
+     "espn_id": 3953687,
+     "slot": "BENCH",
+     "keeper": true,
+     "keeper_price": 3,
+     "acq": "ADD",
      "inj": "ACTIVE",
-     "season_pts": 116.0,
-     "last_pts": 8.0
+     "season_pts": 190.6,
+     "last_pts": null
     }
    ]
   },
@@ -2410,7 +2410,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 360.9,
-     "last_pts": 5.2
+     "last_pts": 42.1
     },
     {
      "name": "Kenneth Walker III",
@@ -2423,20 +2423,20 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 191.9,
-     "last_pts": 19.0
+     "last_pts": 10.5
     },
     {
      "name": "CeeDee Lamb",
      "pos": "WR",
      "team": "DAL",
      "espn_id": 4241389,
-     "slot": "BENCH",
+     "slot": "WR",
      "keeper": true,
      "keeper_price": 65,
      "acq": "DRAFT",
-     "inj": "QUESTIONABLE",
+     "inj": "ACTIVE",
      "season_pts": 200.9,
-     "last_pts": 20.9
+     "last_pts": null
     },
     {
      "name": "Josh Allen",
@@ -2449,7 +2449,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 427.6,
-     "last_pts": 26.7
+     "last_pts": 44.1
     },
     {
      "name": "Seahawks D/ST",
@@ -2462,20 +2462,20 @@
      "acq": "DRAFT",
      "inj": null,
      "season_pts": 151.5,
-     "last_pts": 9.0
+     "last_pts": 12.0
     },
     {
      "name": "Tony Pollard",
      "pos": "RB",
      "team": "TEN",
      "espn_id": 3916148,
-     "slot": "FLEX",
+     "slot": "RB",
      "keeper": true,
      "keeper_price": 15,
      "acq": "DRAFT",
-     "inj": "ACTIVE",
+     "inj": "QUESTIONABLE",
      "season_pts": 188.8,
-     "last_pts": 11.7
+     "last_pts": 24.8
     },
     {
      "name": "Emmett Johnson",
@@ -2487,8 +2487,8 @@
      "keeper_price": 2,
      "acq": "DRAFT",
      "inj": "ACTIVE",
-     "season_pts": 145.8,
-     "last_pts": 6.0
+     "season_pts": 146.2,
+     "last_pts": 0.4
     },
     {
      "name": "Will Reichard",
@@ -2501,20 +2501,20 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 160.0,
-     "last_pts": 14.0
+     "last_pts": 6.0
     },
     {
      "name": "Jordan Mason",
      "pos": "RB",
      "team": "MIN",
      "espn_id": 4360569,
-     "slot": "RB",
+     "slot": "BENCH",
      "keeper": true,
      "keeper_price": 16,
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 129.9,
-     "last_pts": 11.5
+     "last_pts": 11.0
     },
     {
      "name": "Texans D/ST",
@@ -2527,7 +2527,7 @@
      "acq": "ADD",
      "inj": null,
      "season_pts": 132.5,
-     "last_pts": 6.0
+     "last_pts": 3.5
     },
     {
      "name": "Fernando Mendoza",
@@ -2539,21 +2539,8 @@
      "keeper_price": 15,
      "acq": "ADD",
      "inj": "ACTIVE",
-     "season_pts": 60.0,
-     "last_pts": null
-    },
-    {
-     "name": "Germie Bernard",
-     "pos": "WR",
-     "team": "PIT",
-     "espn_id": 4685261,
-     "slot": "BENCH",
-     "keeper": true,
-     "keeper_price": 2,
-     "acq": "ADD",
-     "inj": "ACTIVE",
-     "season_pts": 85.9,
-     "last_pts": 1.3
+     "season_pts": 70.3,
+     "last_pts": 10.3
     },
     {
      "name": "Trey McBride",
@@ -2566,20 +2553,20 @@
      "acq": "TRADE",
      "inj": "ACTIVE",
      "season_pts": 315.9,
-     "last_pts": 14.4
+     "last_pts": null
     },
     {
      "name": "Justin Jefferson",
      "pos": "WR",
      "team": "MIN",
      "espn_id": 4262921,
-     "slot": "WR",
+     "slot": "FLEX",
      "keeper": true,
      "keeper_price": 52,
      "acq": "TRADE",
      "inj": "ACTIVE",
      "season_pts": 201.5,
-     "last_pts": 40.9
+     "last_pts": 15.3
     },
     {
      "name": "Josh Cameron",
@@ -2591,21 +2578,34 @@
      "keeper_price": 7,
      "acq": "ADD",
      "inj": "ACTIVE",
-     "season_pts": 70.7,
-     "last_pts": 3.5
+     "season_pts": 80.6,
+     "last_pts": 9.9
     },
     {
-     "name": "Konata Mumpfield",
-     "pos": "WR",
-     "team": "LAR",
-     "espn_id": 4710855,
+     "name": "AJ Barner",
+     "pos": "TE",
+     "team": "SEA",
+     "espn_id": 4576297,
      "slot": "BENCH",
      "keeper": true,
-     "keeper_price": 2,
+     "keeper_price": 61,
      "acq": "ADD",
      "inj": "ACTIVE",
-     "season_pts": 25.2,
-     "last_pts": 6.3
+     "season_pts": 147.3,
+     "last_pts": 2.0
+    },
+    {
+     "name": "Terry McLaurin",
+     "pos": "WR",
+     "team": "WAS",
+     "espn_id": 3121422,
+     "slot": "BENCH",
+     "keeper": true,
+     "keeper_price": 10,
+     "acq": "ADD",
+     "inj": "INJURY_RESERVE",
+     "season_pts": 114.2,
+     "last_pts": 0.0
     }
    ]
   },
@@ -2639,7 +2639,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 305.2,
-     "last_pts": 14.3
+     "last_pts": 26.7
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -2652,7 +2652,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 324.0,
-     "last_pts": 12.1
+     "last_pts": 25.2
     },
     {
      "name": "Travis Etienne Jr.",
@@ -2665,7 +2665,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 253.9,
-     "last_pts": 13.4
+     "last_pts": 14.9
     },
     {
      "name": "Mike Washington Jr.",
@@ -2677,8 +2677,8 @@
      "keeper_price": 7,
      "acq": "DRAFT",
      "inj": "ACTIVE",
-     "season_pts": 47.4,
-     "last_pts": null
+     "season_pts": 53.2,
+     "last_pts": 5.8
     },
     {
      "name": "Brock Purdy",
@@ -2691,7 +2691,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 229.4,
-     "last_pts": 37.3
+     "last_pts": 23.5
     },
     {
      "name": "Jordan Addison",
@@ -2704,7 +2704,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 135.1,
-     "last_pts": 6.1
+     "last_pts": 10.0
     },
     {
      "name": "Travis Kelce",
@@ -2717,20 +2717,20 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 193.2,
-     "last_pts": 6.4
+     "last_pts": 23.0
     },
     {
      "name": "Stefon Diggs",
      "pos": "WR",
      "team": "WAS",
      "espn_id": 2976212,
-     "slot": "WR",
+     "slot": "BENCH",
      "keeper": true,
      "keeper_price": 11,
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 210.3,
-     "last_pts": 6.0
+     "last_pts": 8.8
     },
     {
      "name": "J.K. Dobbins",
@@ -2743,7 +2743,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 115.9,
-     "last_pts": null
+     "last_pts": 10.7
     },
     {
      "name": "Jacory Croskey-Merritt",
@@ -2756,7 +2756,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 142.3,
-     "last_pts": 11.9
+     "last_pts": 14.4
     },
     {
      "name": "C.J. Stroud",
@@ -2769,7 +2769,7 @@
      "acq": "DRAFT",
      "inj": "ACTIVE",
      "season_pts": 254.5,
-     "last_pts": 14.8
+     "last_pts": 16.3
     },
     {
      "name": "Broncos D/ST",
@@ -2782,7 +2782,7 @@
      "acq": "ADD",
      "inj": null,
      "season_pts": 111.0,
-     "last_pts": 7.0
+     "last_pts": 0.5
     },
     {
      "name": "Cam Little",
@@ -2795,20 +2795,20 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 166.0,
-     "last_pts": 3.0
+     "last_pts": 9.0
     },
     {
      "name": "Jakobi Meyers",
      "pos": "WR",
      "team": "JAC",
      "espn_id": 3916433,
-     "slot": "BENCH",
+     "slot": "WR",
      "keeper": true,
      "keeper_price": 5,
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 176.8,
-     "last_pts": 17.3
+     "last_pts": 23.8
     },
     {
      "name": "Courtland Sutton",
@@ -2821,7 +2821,7 @@
      "acq": "ADD",
      "inj": "ACTIVE",
      "season_pts": 219.7,
-     "last_pts": 0.0
+     "last_pts": 5.5
     }
    ]
   }
