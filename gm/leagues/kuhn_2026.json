@@ -166,7 +166,7 @@
      "name": "Rico Dowdle",
      "pos": "RB",
      "nfl_team": "PIT",
-     "slot": "RB",
+     "slot": "FLEX",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 6.0,
@@ -194,7 +194,7 @@
      "name": "D'Andre Swift",
      "pos": "RB",
      "nfl_team": "CHI",
-     "slot": "BENCH",
+     "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 21.0,
@@ -222,7 +222,7 @@
      "name": "Javonte Williams",
      "pos": "RB",
      "nfl_team": "DAL",
-     "slot": "BENCH",
+     "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 49.0,
@@ -250,7 +250,7 @@
      "name": "Dalton Kincaid",
      "pos": "TE",
      "nfl_team": "BUF",
-     "slot": "FLEX",
+     "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 9.0,
@@ -298,7 +298,7 @@
       "price": 17.0,
       "source": "espn_keeper_value"
      },
-     "injury": "QUESTIONABLE",
+     "injury": "ACTIVE",
      "times_kept": 0
     },
     {
@@ -312,7 +312,7 @@
       "price": 13.0,
       "source": "espn_keeper_value"
      },
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "times_kept": 0
     },
     {
@@ -376,13 +376,13 @@
      "name": "Jaylen Wright",
      "pos": "RB",
      "nfl_team": "MIA",
-     "slot": "RB",
+     "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
       "price": 0.0,
       "source": "espn_keeper_value"
      },
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "times_kept": 0
     }
    ]
@@ -412,7 +412,7 @@
       "price": 11.0,
       "source": "auction"
      },
-     "injury": "OUT",
+     "injury": "ACTIVE",
      "times_kept": 1
     },
     {
@@ -454,7 +454,7 @@
       "price": 69.0,
       "source": "auction"
      },
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "times_kept": 1
     },
     {
@@ -468,7 +468,7 @@
       "price": 43.0,
       "source": "auction"
      },
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "times_kept": 1
     },
     {
@@ -580,7 +580,7 @@
       "price": 0.0,
       "source": "espn_keeper_value"
      },
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "times_kept": 0
     },
     {
@@ -608,7 +608,7 @@
       "price": 0.0,
       "source": "espn_keeper_value"
      },
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "times_kept": 0
     },
     {
@@ -652,7 +652,7 @@
       "price": 4.0,
       "source": "auction"
      },
-     "injury": "QUESTIONABLE",
+     "injury": "ACTIVE",
      "times_kept": 1
     },
     {
@@ -736,7 +736,7 @@
       "price": 24.0,
       "source": "auction"
      },
-     "injury": "QUESTIONABLE",
+     "injury": "ACTIVE",
      "times_kept": 0
     },
     {
@@ -778,7 +778,7 @@
       "price": 1.0,
       "source": "auction"
      },
-     "injury": "QUESTIONABLE",
+     "injury": "ACTIVE",
      "times_kept": 0
     },
     {
@@ -792,7 +792,7 @@
       "price": 18.0,
       "source": "espn_keeper_value"
      },
-     "injury": "QUESTIONABLE",
+     "injury": "ACTIVE",
      "times_kept": 0
     },
     {
@@ -892,7 +892,7 @@
       "price": 45.0,
       "source": "auction"
      },
-     "injury": "QUESTIONABLE",
+     "injury": "ACTIVE",
      "times_kept": 3
     },
     {
@@ -900,7 +900,7 @@
      "name": "Cam Skattebo",
      "pos": "RB",
      "nfl_team": "NYG",
-     "slot": "BENCH",
+     "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 8.0,
@@ -928,7 +928,7 @@
      "name": "Jeremiyah Love",
      "pos": "RB",
      "nfl_team": "ARI",
-     "slot": "RB",
+     "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 38.0,
@@ -956,13 +956,13 @@
      "name": "Carnell Tate",
      "pos": "WR",
      "nfl_team": "TEN",
-     "slot": "WR",
+     "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 10.0,
       "source": "auction"
      },
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "times_kept": 0
     },
     {
@@ -970,7 +970,7 @@
      "name": "Tee Higgins",
      "pos": "WR",
      "nfl_team": "CIN",
-     "slot": "FLEX",
+     "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 27.0,
@@ -984,13 +984,13 @@
      "name": "Aaron Jones Sr.",
      "pos": "RB",
      "nfl_team": "MIN",
-     "slot": "BENCH",
+     "slot": "FLEX",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 6.0,
       "source": "auction"
      },
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "times_kept": 0
     },
     {
@@ -998,7 +998,7 @@
      "name": "Kyle Pitts Sr.",
      "pos": "TE",
      "nfl_team": "ATL",
-     "slot": "BENCH",
+     "slot": "TE",
      "acquired": "ADD",
      "keeper_cost": {
       "price": 4.0,
@@ -1068,7 +1068,7 @@
      "name": "Cade Otton",
      "pos": "TE",
      "nfl_team": "TB",
-     "slot": "TE",
+     "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
       "price": 0.0,
@@ -1102,7 +1102,7 @@
       "price": 0.0,
       "source": "espn_keeper_value"
      },
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "times_kept": 1
     }
    ]
@@ -1140,7 +1140,7 @@
      "name": "Rashee Rice",
      "pos": "WR",
      "nfl_team": "KC",
-     "slot": "BENCH",
+     "slot": "FLEX",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 32.0,
@@ -1160,7 +1160,7 @@
       "price": 6.0,
       "source": "auction"
      },
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "times_kept": 1
     },
     {
@@ -1182,13 +1182,13 @@
      "name": "Bucky Irving",
      "pos": "RB",
      "nfl_team": "TB",
-     "slot": "RB",
+     "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 34.0,
       "source": "auction"
      },
-     "injury": "QUESTIONABLE",
+     "injury": "DOUBTFUL",
      "times_kept": 1
     },
     {
@@ -1196,7 +1196,7 @@
      "name": "Dylan Sampson",
      "pos": "RB",
      "nfl_team": "CLE",
-     "slot": "RB",
+     "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 1.0,
@@ -1224,13 +1224,13 @@
      "name": "Zach Charbonnet",
      "pos": "RB",
      "nfl_team": "SEA",
-     "slot": "FLEX",
+     "slot": "RB",
      "acquired": "ADD",
      "keeper_cost": {
       "price": 11.0,
       "source": "espn_keeper_value"
      },
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "times_kept": 0
     },
     {
@@ -1238,7 +1238,7 @@
      "name": "Braelon Allen",
      "pos": "RB",
      "nfl_team": "NYJ",
-     "slot": "BENCH",
+     "slot": "RB",
      "acquired": "ADD",
      "keeper_cost": {
       "price": 30.0,
@@ -1252,7 +1252,7 @@
      "name": "Steelers D/ST",
      "pos": "DST",
      "nfl_team": "PIT",
-     "slot": "DST",
+     "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
       "price": 1.0,
@@ -1260,20 +1260,6 @@
      },
      "injury": null,
      "times_kept": 0
-    },
-    {
-     "player_id": "3054850",
-     "name": "Alvin Kamara",
-     "pos": "RB",
-     "nfl_team": "NO",
-     "slot": "BENCH",
-     "acquired": "ADD",
-     "keeper_cost": {
-      "price": 12.0,
-      "source": "espn_keeper_value"
-     },
-     "injury": "ACTIVE",
-     "times_kept": 1
     },
     {
      "player_id": "4723820",
@@ -1284,20 +1270,6 @@
      "acquired": "ADD",
      "keeper_cost": {
       "price": 0.0,
-      "source": "espn_keeper_value"
-     },
-     "injury": "ACTIVE",
-     "times_kept": 0
-    },
-    {
-     "player_id": "4427095",
-     "name": "DeMario Douglas",
-     "pos": "WR",
-     "nfl_team": "NE",
-     "slot": "BENCH",
-     "acquired": "ADD",
-     "keeper_cost": {
-      "price": 21.0,
       "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
@@ -1343,6 +1315,34 @@
       "source": "espn_keeper_value"
      },
      "injury": null,
+     "times_kept": 0
+    },
+    {
+     "player_id": "-16008",
+     "name": "Lions D/ST",
+     "pos": "DST",
+     "nfl_team": "DET",
+     "slot": "DST",
+     "acquired": "ADD",
+     "keeper_cost": {
+      "price": 0.0,
+      "source": "espn_keeper_value"
+     },
+     "injury": null,
+     "times_kept": 0
+    },
+    {
+     "player_id": "4601080",
+     "name": "Raheim Sanders",
+     "pos": "RB",
+     "nfl_team": "CLE",
+     "slot": "BENCH",
+     "acquired": "ADD",
+     "keeper_cost": {
+      "price": 0.0,
+      "source": "espn_keeper_value"
+     },
+     "injury": "ACTIVE",
      "times_kept": 0
     }
    ]
@@ -1400,7 +1400,7 @@
       "price": 19.0,
       "source": "auction"
      },
-     "injury": "QUESTIONABLE",
+     "injury": "ACTIVE",
      "times_kept": 2
     },
     {
@@ -1428,7 +1428,7 @@
       "price": 31.0,
       "source": "auction"
      },
-     "injury": "QUESTIONABLE",
+     "injury": "ACTIVE",
      "times_kept": 1
     },
     {
@@ -1718,7 +1718,7 @@
      "name": "Josh Downs",
      "pos": "WR",
      "nfl_team": "KC",
-     "slot": "WR",
+     "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 9.0,
@@ -1732,13 +1732,13 @@
      "name": "Jordyn Tyson",
      "pos": "WR",
      "nfl_team": "NO",
-     "slot": "BENCH",
+     "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 1.0,
       "source": "auction"
      },
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "times_kept": 0
     },
     {
@@ -1774,7 +1774,7 @@
      "name": "Bengals D/ST",
      "pos": "DST",
      "nfl_team": "CIN",
-     "slot": "BENCH",
+     "slot": "DST",
      "acquired": "ADD",
      "keeper_cost": {
       "price": 0.0,
@@ -1788,7 +1788,7 @@
      "name": "Bears D/ST",
      "pos": "DST",
      "nfl_team": "CHI",
-     "slot": "DST",
+     "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
       "price": 9.0,
@@ -1852,7 +1852,7 @@
       "price": 12.0,
       "source": "auction"
      },
-     "injury": "QUESTIONABLE",
+     "injury": "ACTIVE",
      "times_kept": 3
     },
     {
@@ -2006,7 +2006,7 @@
       "price": 4.0,
       "source": "auction"
      },
-     "injury": "QUESTIONABLE",
+     "injury": "ACTIVE",
      "times_kept": 0
     },
     {
@@ -2020,7 +2020,7 @@
       "price": 6.0,
       "source": "auction"
      },
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "times_kept": 2
     },
     {
@@ -2100,7 +2100,7 @@
      "name": "Breece Hall",
      "pos": "RB",
      "nfl_team": "NYJ",
-     "slot": "BENCH",
+     "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 22.0,
@@ -2156,13 +2156,13 @@
      "name": "Rhamondre Stevenson",
      "pos": "RB",
      "nfl_team": "NE",
-     "slot": "RB",
+     "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 19.0,
       "source": "auction"
      },
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "times_kept": 0
     },
     {
@@ -2288,7 +2288,7 @@
       "price": 1.0,
       "source": "espn_keeper_value"
      },
-     "injury": "QUESTIONABLE",
+     "injury": "ACTIVE",
      "times_kept": 0
     },
     {
@@ -2326,7 +2326,7 @@
      "name": "George Pickens",
      "pos": "WR",
      "nfl_team": "DAL",
-     "slot": "FLEX",
+     "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 12.0,
@@ -2340,7 +2340,7 @@
      "name": "Emeka Egbuka",
      "pos": "WR",
      "nfl_team": "TB",
-     "slot": "BENCH",
+     "slot": "FLEX",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 25.0,
@@ -2388,7 +2388,7 @@
       "price": 51.0,
       "source": "auction"
      },
-     "injury": "ACTIVE",
+     "injury": "INJURY_RESERVE",
      "times_kept": 1
     },
     {
@@ -2444,7 +2444,7 @@
       "price": 27.0,
       "source": "auction"
      },
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "times_kept": 0
     },
     {
@@ -2452,7 +2452,7 @@
      "name": "Jalen Coker",
      "pos": "WR",
      "nfl_team": "CAR",
-     "slot": "WR",
+     "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 2.0,
@@ -2518,20 +2518,6 @@
      "times_kept": 0
     },
     {
-     "player_id": "4912274",
-     "name": "Sione Vaki",
-     "pos": "RB",
-     "nfl_team": "DET",
-     "slot": "BENCH",
-     "acquired": "ADD",
-     "keeper_cost": {
-      "price": 0.0,
-      "source": "espn_keeper_value"
-     },
-     "injury": "QUESTIONABLE",
-     "times_kept": 0
-    },
-    {
      "player_id": "3953687",
      "name": "Brandon Aubrey",
      "pos": "K",
@@ -2544,6 +2530,20 @@
      },
      "injury": "ACTIVE",
      "times_kept": 0
+    },
+    {
+     "player_id": "4429084",
+     "name": "Anthony Richardson Sr.",
+     "pos": "QB",
+     "nfl_team": "IND",
+     "slot": "BENCH",
+     "acquired": "ADD",
+     "keeper_cost": {
+      "price": 0.0,
+      "source": "espn_keeper_value"
+     },
+     "injury": "ACTIVE",
+     "times_kept": 1
     }
    ]
   },
@@ -2559,7 +2559,7 @@
    "points_for": 2051.3,
    "points_against": 1574.7,
    "playoff_seed": 3,
-   "faab_remaining": 12.0,
+   "faab_remaining": 9.0,
    "roster": [
     {
      "player_id": "4430878",
@@ -2594,7 +2594,7 @@
      "name": "CeeDee Lamb",
      "pos": "WR",
      "nfl_team": "DAL",
-     "slot": "WR",
+     "slot": "FLEX",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 50.0,
@@ -2642,7 +2642,7 @@
       "price": 7.0,
       "source": "auction"
      },
-     "injury": "QUESTIONABLE",
+     "injury": "ACTIVE",
      "times_kept": 0
     },
     {
@@ -2734,7 +2734,7 @@
      "name": "Justin Jefferson",
      "pos": "WR",
      "nfl_team": "MIN",
-     "slot": "FLEX",
+     "slot": "WR",
      "acquired": "TRADE",
      "keeper_cost": {
       "price": 52.0,
@@ -2742,20 +2742,6 @@
      },
      "injury": "ACTIVE",
      "times_kept": 1
-    },
-    {
-     "player_id": "4879194",
-     "name": "Josh Cameron",
-     "pos": "WR",
-     "nfl_team": "JAC",
-     "slot": "BENCH",
-     "acquired": "ADD",
-     "keeper_cost": {
-      "price": 7.0,
-      "source": "espn_keeper_value"
-     },
-     "injury": "ACTIVE",
-     "times_kept": 0
     },
     {
      "player_id": "4576297",
@@ -2784,6 +2770,20 @@
      },
      "injury": "INJURY_RESERVE",
      "times_kept": 1
+    },
+    {
+     "player_id": "5220680",
+     "name": "Ted Hurst III",
+     "pos": "WR",
+     "nfl_team": "TB",
+     "slot": "BENCH",
+     "acquired": "ADD",
+     "keeper_cost": {
+      "price": 3.0,
+      "source": "espn_keeper_value"
+     },
+     "injury": "ACTIVE",
+     "times_kept": 0
     }
    ]
   },
@@ -2799,7 +2799,7 @@
    "points_for": 1745.76,
    "points_against": 1568.38,
    "playoff_seed": 5,
-   "faab_remaining": 88.0,
+   "faab_remaining": 10.0,
    "roster": [
     {
      "player_id": "16800",
@@ -2840,7 +2840,7 @@
       "price": 53.0,
       "source": "auction"
      },
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "times_kept": 2
     },
     {
@@ -2848,24 +2848,10 @@
      "name": "Travis Etienne Jr.",
      "pos": "RB",
      "nfl_team": "NO",
-     "slot": "FLEX",
+     "slot": "RB",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 29.0,
-      "source": "auction"
-     },
-     "injury": "ACTIVE",
-     "times_kept": 0
-    },
-    {
-     "player_id": "4686658",
-     "name": "Mike Washington Jr.",
-     "pos": "RB",
-     "nfl_team": "LVR",
-     "slot": "BENCH",
-     "acquired": "DRAFT",
-     "keeper_cost": {
-      "price": 7.0,
       "source": "auction"
      },
      "injury": "ACTIVE",
@@ -2918,13 +2904,13 @@
      "name": "Stefon Diggs",
      "pos": "WR",
      "nfl_team": "WAS",
-     "slot": "BENCH",
+     "slot": "WR",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 8.0,
       "source": "auction"
      },
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "times_kept": 0
     },
     {
@@ -2946,7 +2932,7 @@
      "name": "Jacory Croskey-Merritt",
      "pos": "RB",
      "nfl_team": "WAS",
-     "slot": "RB",
+     "slot": "BENCH",
      "acquired": "DRAFT",
      "keeper_cost": {
       "price": 9.0,
@@ -3002,7 +2988,7 @@
      "name": "Jakobi Meyers",
      "pos": "WR",
      "nfl_team": "JAC",
-     "slot": "WR",
+     "slot": "BENCH",
      "acquired": "ADD",
      "keeper_cost": {
       "price": 5.0,
@@ -3020,6 +3006,20 @@
      "acquired": "ADD",
      "keeper_cost": {
       "price": 18.0,
+      "source": "espn_keeper_value"
+     },
+     "injury": "ACTIVE",
+     "times_kept": 0
+    },
+    {
+     "player_id": "4430871",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "nfl_team": "TB",
+     "slot": "FLEX",
+     "acquired": "ADD",
+     "keeper_cost": {
+      "price": 78.0,
       "source": "espn_keeper_value"
      },
      "injury": "ACTIVE",
@@ -3473,6 +3473,36 @@
    "week": 15,
    "home": "11",
    "away": "8"
+  },
+  {
+   "week": 16,
+   "home": "4",
+   "away": "7"
+  },
+  {
+   "week": 16,
+   "home": "5",
+   "away": "13"
+  },
+  {
+   "week": 16,
+   "home": "14",
+   "away": "12"
+  },
+  {
+   "week": 16,
+   "home": "9",
+   "away": "3"
+  },
+  {
+   "week": 16,
+   "home": "2",
+   "away": "8"
+  },
+  {
+   "week": 16,
+   "home": "1",
+   "away": "11"
   }
  ]
 }

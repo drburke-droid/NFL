@@ -96,7 +96,7 @@
    "points_against": 1689.68,
    "playoff_seed": 2,
    "faab_spent": 85,
-   "acquisitions": 23,
+   "acquisitions": 25,
    "trades": 0
   },
   {
@@ -171,7 +171,7 @@
    "points_against": 1660.54,
    "playoff_seed": 6,
    "faab_spent": 100,
-   "acquisitions": 29,
+   "acquisitions": 30,
    "trades": 0
   },
   {
@@ -185,8 +185,8 @@
    "points_for": 2051.3,
    "points_against": 1574.7,
    "playoff_seed": 3,
-   "faab_spent": 88,
-   "acquisitions": 13,
+   "faab_spent": 91,
+   "acquisitions": 14,
    "trades": 1
   },
   {
@@ -200,8 +200,8 @@
    "points_for": 1745.76,
    "points_against": 1568.38,
    "playoff_seed": 5,
-   "faab_spent": 12,
-   "acquisitions": 9,
+   "faab_spent": 90,
+   "acquisitions": 10,
    "trades": 0
   }
  ],
@@ -966,7 +966,7 @@
    "matchup_period": 15,
    "home_team_id": 4,
    "away_team_id": null,
-   "home_points": 0.0,
+   "home_points": 123.96,
    "away_points": null,
    "winner": "UNDECIDED",
    "playoff_tier": "WINNERS_BRACKET"
@@ -975,25 +975,25 @@
    "matchup_period": 15,
    "home_team_id": 7,
    "away_team_id": 14,
-   "home_points": 0.0,
-   "away_points": 0.0,
-   "winner": "UNDECIDED",
+   "home_points": 147.64,
+   "away_points": 111.28,
+   "winner": "HOME",
    "playoff_tier": "WINNERS_BRACKET"
   },
   {
    "matchup_period": 15,
    "home_team_id": 13,
    "away_team_id": 12,
-   "home_points": 0.0,
-   "away_points": 0.0,
-   "winner": "UNDECIDED",
+   "home_points": 151.24,
+   "away_points": 92.3,
+   "winner": "HOME",
    "playoff_tier": "WINNERS_BRACKET"
   },
   {
    "matchup_period": 15,
    "home_team_id": 5,
    "away_team_id": null,
-   "home_points": 0.0,
+   "home_points": 103.88,
    "away_points": null,
    "winner": "UNDECIDED",
    "playoff_tier": "WINNERS_BRACKET"
@@ -1002,24 +1002,78 @@
    "matchup_period": 15,
    "home_team_id": 9,
    "away_team_id": 2,
-   "home_points": 0.0,
-   "away_points": 0.0,
-   "winner": "UNDECIDED",
+   "home_points": 141.5,
+   "away_points": 104.54,
+   "winner": "HOME",
    "playoff_tier": "LOSERS_CONSOLATION_LADDER"
   },
   {
    "matchup_period": 15,
    "home_team_id": 3,
    "away_team_id": 1,
-   "home_points": 0.0,
-   "away_points": 0.0,
-   "winner": "UNDECIDED",
+   "home_points": 110.48,
+   "away_points": 83.18,
+   "winner": "HOME",
    "playoff_tier": "LOSERS_CONSOLATION_LADDER"
   },
   {
    "matchup_period": 15,
    "home_team_id": 11,
    "away_team_id": 8,
+   "home_points": 106.74,
+   "away_points": 124.44,
+   "winner": "AWAY",
+   "playoff_tier": "LOSERS_CONSOLATION_LADDER"
+  },
+  {
+   "matchup_period": 16,
+   "home_team_id": 4,
+   "away_team_id": 7,
+   "home_points": 0.0,
+   "away_points": 0.0,
+   "winner": "UNDECIDED",
+   "playoff_tier": "WINNERS_BRACKET"
+  },
+  {
+   "matchup_period": 16,
+   "home_team_id": 5,
+   "away_team_id": 13,
+   "home_points": 0.0,
+   "away_points": 0.0,
+   "winner": "UNDECIDED",
+   "playoff_tier": "WINNERS_BRACKET"
+  },
+  {
+   "matchup_period": 16,
+   "home_team_id": 14,
+   "away_team_id": 12,
+   "home_points": 0.0,
+   "away_points": 0.0,
+   "winner": "UNDECIDED",
+   "playoff_tier": "WINNERS_CONSOLATION_LADDER"
+  },
+  {
+   "matchup_period": 16,
+   "home_team_id": 9,
+   "away_team_id": 3,
+   "home_points": 0.0,
+   "away_points": 0.0,
+   "winner": "UNDECIDED",
+   "playoff_tier": "LOSERS_CONSOLATION_LADDER"
+  },
+  {
+   "matchup_period": 16,
+   "home_team_id": 2,
+   "away_team_id": 8,
+   "home_points": 0.0,
+   "away_points": 0.0,
+   "winner": "UNDECIDED",
+   "playoff_tier": "LOSERS_CONSOLATION_LADDER"
+  },
+  {
+   "matchup_period": 16,
+   "home_team_id": 1,
+   "away_team_id": 11,
    "home_points": 0.0,
    "away_points": 0.0,
    "winner": "UNDECIDED",

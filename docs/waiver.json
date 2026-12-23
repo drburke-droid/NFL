@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 10,
- "current_week": 15,
+ "current_week": 16,
  "stale": true,
  "league": "Kuhn and Friends",
  "scoring": {
@@ -223,18 +223,6 @@
      "match": "name"
     },
     {
-     "name": "Alvin Kamara",
-     "pos": "RB",
-     "team": "NO",
-     "n": "alvin kamara",
-     "pts": 9.16,
-     "inj": "NA",
-     "out": false,
-     "rostered": true,
-     "owner": "Glass Joe",
-     "match": "name"
-    },
-    {
      "name": "Dylan Sampson",
      "pos": "RB",
      "team": "CLE",
@@ -266,6 +254,18 @@
      "team": "WAS",
      "n": "rachaad white",
      "pts": 10.46,
+     "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
+    },
+    {
+     "name": "Alvin Kamara",
+     "pos": "RB",
+     "team": "NO",
+     "n": "alvin kamara",
+     "pts": 9.16,
      "inj": "NA",
      "out": false,
      "rostered": false,
@@ -357,6 +357,18 @@
      "match": ""
     },
     {
+     "name": "Mike Washington Jr.",
+     "pos": "RB",
+     "team": "LVR",
+     "n": "mike washington",
+     "pts": 6.28,
+     "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
+    },
+    {
      "name": "Ty Johnson",
      "pos": "RB",
      "team": "BUF",
@@ -374,30 +386,6 @@
      "team": "GB",
      "n": "marshawn lloyd",
      "pts": 5.65,
-     "inj": "NA",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
-    },
-    {
-     "name": "Tyjae Spears",
-     "pos": "RB",
-     "team": "TEN",
-     "n": "tyjae spears",
-     "pts": 5.16,
-     "inj": "Q",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
-    },
-    {
-     "name": "Kaleb Johnson",
-     "pos": "RB",
-     "team": "GB",
-     "n": "kaleb johnson",
-     "pts": 5.13,
      "inj": "NA",
      "out": false,
      "rostered": false,
@@ -446,18 +434,6 @@
      "match": "name"
     },
     {
-     "name": "Demario Douglas",
-     "pos": "WR",
-     "team": "NE",
-     "n": "demario douglas",
-     "pts": 10.09,
-     "inj": "NA",
-     "out": false,
-     "rostered": true,
-     "owner": "Glass Joe",
-     "match": "name"
-    },
-    {
      "name": "Omar Cooper Jr.",
      "pos": "WR",
      "team": "NYJ",
@@ -489,6 +465,18 @@
      "team": "PIT",
      "n": "germie bernard",
      "pts": 10.32,
+     "inj": "NA",
+     "out": false,
+     "rostered": false,
+     "owner": "",
+     "match": ""
+    },
+    {
+     "name": "Demario Douglas",
+     "pos": "WR",
+     "team": "NE",
+     "n": "demario douglas",
+     "pts": 10.09,
      "inj": "NA",
      "out": false,
      "rostered": false,
@@ -597,18 +585,6 @@
      "team": "BUF",
      "n": "keon coleman",
      "pts": 7.51,
-     "inj": "NA",
-     "out": false,
-     "rostered": false,
-     "owner": "",
-     "match": ""
-    },
-    {
-     "name": "Xavier Hutchinson",
-     "pos": "WR",
-     "team": "HOU",
-     "n": "xavier hutchinson",
-     "pts": 7.43,
      "inj": "NA",
      "out": false,
      "rostered": false,
