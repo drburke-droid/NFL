@@ -1,6 +1,6 @@
 {
  "league_id": 1211359110,
- "pulled": "2026-12-23T22:28Z",
+ "pulled": "2026-12-30T23:10Z",
  "seasons": {
   "2022": {
    "teams": [
@@ -4679,7 +4679,7 @@
      "streak": "WIN 1",
      "playoff_seed": 1,
      "final_rank": 0,
-     "moves": 16,
+     "moves": 21,
      "trades": 0
     },
     {
@@ -4697,7 +4697,7 @@
      "streak": "LOSS 1",
      "playoff_seed": 2,
      "final_rank": 0,
-     "moves": 25,
+     "moves": 26,
      "trades": 0
     },
     {
@@ -4807,7 +4807,7 @@
      "streak": "WIN 2",
      "playoff_seed": 3,
      "final_rank": 0,
-     "moves": 14,
+     "moves": 15,
      "trades": 1
     },
     {
@@ -5653,22 +5653,76 @@
      "period": 16,
      "home": 4,
      "away": 7,
-     "home_pts": 0.0,
-     "away_pts": 0.0,
-     "winner": "UNDECIDED",
+     "home_pts": 105.0,
+     "away_pts": 111.98,
+     "winner": "AWAY",
      "tier": "WINNERS_BRACKET"
     },
     {
      "period": 16,
      "home": 5,
      "away": 13,
+     "home_pts": 137.18,
+     "away_pts": 137.74,
+     "winner": "AWAY",
+     "tier": "WINNERS_BRACKET"
+    },
+    {
+     "period": 16,
+     "home": 14,
+     "away": 12,
+     "home_pts": 99.14,
+     "away_pts": 145.2,
+     "winner": "AWAY",
+     "tier": "WINNERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 9,
+     "away": 3,
+     "home_pts": 87.08,
+     "away_pts": 68.02,
+     "winner": "HOME",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 2,
+     "away": 8,
+     "home_pts": 91.62,
+     "away_pts": 94.6,
+     "winner": "AWAY",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 16,
+     "home": 1,
+     "away": 11,
+     "home_pts": 103.5,
+     "away_pts": 96.34,
+     "winner": "HOME",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 13,
+     "away": 7,
      "home_pts": 0.0,
      "away_pts": 0.0,
      "winner": "UNDECIDED",
      "tier": "WINNERS_BRACKET"
     },
     {
-     "period": 16,
+     "period": 17,
+     "home": 4,
+     "away": 5,
+     "home_pts": 0.0,
+     "away_pts": 0.0,
+     "winner": "UNDECIDED",
+     "tier": "WINNERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
      "home": 14,
      "away": 12,
      "home_pts": 0.0,
@@ -5677,17 +5731,8 @@
      "tier": "WINNERS_CONSOLATION_LADDER"
     },
     {
-     "period": 16,
+     "period": 17,
      "home": 9,
-     "away": 3,
-     "home_pts": 0.0,
-     "away_pts": 0.0,
-     "winner": "UNDECIDED",
-     "tier": "LOSERS_CONSOLATION_LADDER"
-    },
-    {
-     "period": 16,
-     "home": 2,
      "away": 8,
      "home_pts": 0.0,
      "away_pts": 0.0,
@@ -5695,8 +5740,17 @@
      "tier": "LOSERS_CONSOLATION_LADDER"
     },
     {
-     "period": 16,
-     "home": 1,
+     "period": 17,
+     "home": 3,
+     "away": 1,
+     "home_pts": 0.0,
+     "away_pts": 0.0,
+     "winner": "UNDECIDED",
+     "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+     "period": 17,
+     "home": 2,
      "away": 11,
      "home_pts": 0.0,
      "away_pts": 0.0,

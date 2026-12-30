@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 10,
- "schedule_week": 16,
- "generated": "2026-12-23T22:31+00:00",
+ "schedule_week": 17,
+ "generated": "2026-12-30T23:12+00:00",
  "steps": {
   "espn": "ok",
   "history": "ok",
@@ -21,13 +21,13 @@
  "errors": {
   "fan projections": [
    "FFA weekly files: 68 ((2023, 1) .. (2026, 10))",
-   "  2026 box scores: 5,029 rows",
-   "  Odds API events: 32 (credits left 316)",
-   "  schedule: 18 weeks; week 16 runs Fri 12/25 .. Tue 12/29",
-   "week 16: 16 games in this send (kickoffs Fri 01:15Z .. Tue 01:15Z)",
+   "  2026 box scores: 5,379 rows",
+   "  Odds API events: 16 (credits left 284)",
+   "  schedule: 18 weeks; week 17 runs Fri 01/01 .. Tue 01/05",
+   "week 17: 16 games in this send (kickoffs Fri 01:16Z .. Tue 01:16Z)",
    "history: 17,141 player-weeks with FFA baseline + actual, {2023: 18, 2024: 20, 2025: 20}",
    "  baseline MAE vs actual 4.217",
-   "no FFA file for 2026 wk16 \u2014 drop raw_stats_2026_wk16.csv in /home/runner/work/NFL/NFL/data/ffanalytics/FFAn_weekly"
+   "no FFA file for 2026 wk17 \u2014 drop raw_stats_2026_wk17.csv in /home/runner/work/NFL/NFL/data/ffanalytics/FFAn_weekly"
   ],
   "props watch": [
    "    led.loc[i, \"result\"] = \"win\" if win else (\"push\" if y == r.line else \"loss\")",

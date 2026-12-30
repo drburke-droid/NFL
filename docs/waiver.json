@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 10,
- "current_week": 16,
+ "current_week": 17,
  "stale": true,
  "league": "Kuhn and Friends",
  "scoring": {
@@ -245,6 +245,18 @@
      "rostered": true,
      "owner": "Glass Joe",
      "match": "name"
+    },
+    {
+     "name": "Emanuel Wilson",
+     "pos": "RB",
+     "team": "SEA",
+     "n": "emanuel wilson",
+     "pts": 2.19,
+     "inj": "NA",
+     "out": false,
+     "rostered": true,
+     "owner": "Glass Joe",
+     "match": "name"
     }
    ],
    "free": [
@@ -393,7 +405,7 @@
      "match": ""
     }
    ],
-   "worst_of_mine": 8.18
+   "worst_of_mine": 2.19
   },
   "WR": {
    "mine": [
@@ -623,11 +635,11 @@
      "match": ""
     },
     {
-     "name": "Darren Waller",
+     "name": "Kyle Pitts",
      "pos": "TE",
-     "team": "CAR",
-     "n": "darren waller",
-     "pts": 8.32,
+     "team": "ATL",
+     "n": "kyle pitts",
+     "pts": 9.13,
      "inj": "NA",
      "out": false,
      "rostered": false,
@@ -635,11 +647,11 @@
      "match": ""
     },
     {
-     "name": "Juwan Johnson",
+     "name": "Darren Waller",
      "pos": "TE",
-     "team": "NO",
-     "n": "juwan johnson",
-     "pts": 8.31,
+     "team": "CAR",
+     "n": "darren waller",
+     "pts": 8.32,
      "inj": "NA",
      "out": false,
      "rostered": false,

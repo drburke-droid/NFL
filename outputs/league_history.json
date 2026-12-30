@@ -23,7 +23,7 @@
    "luck_wins": 0.9,
    "playoffs": 5,
    "po_w": 2,
-   "po_l": 3,
+   "po_l": 4,
    "titles": 1,
    "runner_up": 0,
    "last": 0,
@@ -46,7 +46,7 @@
    "luck_wins": 1.9,
    "playoffs": 4,
    "po_w": 2,
-   "po_l": 2,
+   "po_l": 3,
    "titles": 1,
    "runner_up": 0,
    "last": 1,
@@ -114,7 +114,7 @@
    "allplay_pct": 0.629,
    "luck_wins": -5.4,
    "playoffs": 3,
-   "po_w": 2,
+   "po_w": 3,
    "po_l": 2,
    "titles": 0,
    "runner_up": 1,
@@ -160,7 +160,7 @@
    "allplay_pct": 0.547,
    "luck_wins": -1.7,
    "playoffs": 4,
-   "po_w": 5,
+   "po_w": 6,
    "po_l": 3,
    "titles": 0,
    "runner_up": 1,
@@ -4585,6 +4585,26 @@
    "a_pts": 151.24,
    "b_pts": 92.3,
    "margin": 58.94
+  },
+  {
+   "season": 2026,
+   "period": 16,
+   "playoff": true,
+   "a": "{9B275EA5-639B-4E09-A15E-D9DFCD8CC109}",
+   "b": "{891DD468-5C24-4DE0-BEED-5A28B66AECDA}",
+   "a_pts": 111.98,
+   "b_pts": 105.0,
+   "margin": 6.98
+  },
+  {
+   "season": 2026,
+   "period": 16,
+   "playoff": true,
+   "a": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+   "b": "{2DD58181-F630-4730-9581-81F630473005}",
+   "a_pts": 137.74,
+   "b_pts": 137.18,
+   "margin": 0.56
   }
  ],
  "league": "Kuhn and Friends",
@@ -6769,6 +6789,16 @@
     "margin": 0.54
    },
    {
+    "season": 2026,
+    "period": 16,
+    "playoff": true,
+    "a": "{BD8ADD9B-9953-4100-8CD5-AD29AB5B7FD0}",
+    "b": "{2DD58181-F630-4730-9581-81F630473005}",
+    "a_pts": 137.74,
+    "b_pts": 137.18,
+    "margin": 0.56
+   },
+   {
     "season": 2024,
     "period": 15,
     "playoff": true,
@@ -6797,16 +6827,6 @@
     "a_pts": 122.7,
     "b_pts": 121.86,
     "margin": 0.84
-   },
-   {
-    "season": 2023,
-    "period": 11,
-    "playoff": false,
-    "a": "{98674927-4B97-41C3-B10A-87AF9FA18D9D}",
-    "b": "{1CDAD1D1-7DAF-460A-8171-307D577AF4B5}",
-    "a_pts": 131.6,
-    "b_pts": 130.68,
-    "margin": 0.92
    }
   ],
   "best_seasons_pf": [
